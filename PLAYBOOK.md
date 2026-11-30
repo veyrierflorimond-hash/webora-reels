@@ -9,7 +9,7 @@ de bout en bout. Langue des contenus : **français, tutoiement**.
 |---|---|
 | Agence | **Webora** — création de sites vitrines et boutiques pour artisans et indépendants |
 | Instagram | **@webora.agence** |
-| Publication | **Buffer** (connecteur Buffer) : organisation « My organization » id **`6b0de5ae885702045e94e231`**, canal Instagram @webora.agence (id via `list_channels`), fuseau **Europe/Paris**. Formule gratuite : **10 posts programmés au maximum en même temps** (un jour = Reel + story = 2 posts) |
+| Publication | **Buffer** (connecteur Buffer) : organisation « My organization » id **`6b0de5ae885702045e94e231`**, canal Instagram @webora.agence id **`6b0de65a8541f09ecbfccd5a`**, fuseau **Europe/Paris**. Formule gratuite : **10 posts programmés au maximum en même temps** (un jour = Reel + story = 2 posts) |
 | Metricool | brand / blogId **8213553** : ne sert plus qu'aux **statistiques** (revue du lundi), plus aucune programmation |
 | Dépôt | `veyrierflorimond-hash/webora-reels` (public) — vidéos servies via `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/<chemin>` |
 | Voix | Speko, clone **« Webora - voix IA dynamique »**, fournisseur `cartesia`, voice id **`0d3527fd-ceda-4a51-98d4-1849a3358d02`** |
@@ -165,21 +165,6 @@ Hashtags (5, choisir selon la cible) :
 7. Reporter les `id` Buffer dans `history.json` (`buffer_id` pour le Reel, `story_buffer_id` pour la story), commit + push.
    Pas de carrousel.
 8. Prévenir l'utilisateur (message court) : sujet, date de publication (Reel 10:00 + story 12:30), liens des posts Buffer s'ils existent, la vidéo jointe.
-
-### Migration Metricool → Buffer (à faire une seule fois, dès que Buffer est connecté)
-
-Florimond a demandé le 30/11/2026 de passer aussi sur Buffer les Reels déjà programmés dans Metricool.
-Au début d'une exécution, si le connecteur Buffer est disponible et que `getScheduledPosts` (brandId 8213553)
-montre encore des Reels **à venir, non publiés et non brouillons** :
-1. pour chacun, créer le même Reel dans Buffer (même date et heure, même texte, vidéo = le lien raw GitHub du
-   fichier indiqué dans `history.json`, jamais le lien static.metricool.com) et vérifier avec `get_post` ;
-   ajouter aussi la **story** de ce jour-là à 12:30 (même vidéo, sans texte) si l'heure n'est pas passée ;
-2. seulement ensuite, le retirer de Metricool avec `updateScheduledPost` en `draft: true`
-   (pas d'outil de suppression) ;
-3. dans `history.json`, ajouter `buffer_id` et passer `metricool_id` en `metricool_id_retire` ; commit + push ;
-4. un Reel dont l'heure est déjà passée n'est pas touché.
-Ne jamais retirer un Reel de Metricool tant que sa copie Buffer n'est pas confirmée. Quand plus rien n'est
-programmé dans Metricool, supprimer cette sous-section.
 
 Si le connecteur Buffer n'est pas disponible dans la session : préparer et pousser le Reel quand même, **ne rien
 programmer** (ni Buffer ni Metricool) et prévenir l'utilisateur de reconnecter Buffer.

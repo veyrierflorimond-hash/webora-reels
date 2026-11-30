@@ -242,7 +242,6 @@
   "topic": "« Instagram me suffit » : le client cherche sur Google et ne voit jamais ton Instagram ; garde Insta et ajoute un site (visible Google, réalisations rangées, demandes de devis)",
   "hook": "Ton Instagram est top. Ton client ne le verra jamais.",
   "video": "videos/2026-11-29_instagram_suffit.mp4",
-  "metricool_id": 441855828,
   "format": "reel",
   "interfaces": [
    "hook",
@@ -252,7 +251,10 @@
    "cta"
   ],
   "music_variant": 4,
-  "status": "déplacé du 29/11 au mar. 1/12 ; story retirée"
+  "status": "déplacé du 29/11 au mar. 1/12 ; story retirée ; migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon",
+  "buffer_id": "6b0de6dd2128b55f67253892",
+  "story_buffer_id": "6b0de6f249dd3e89407f6405",
+  "metricool_id_retire": 441855828
  },
  {
   "date": "2026-11-29",
@@ -272,14 +274,17 @@
   "topic": "Ton devis était le meilleur mais le client a choisi l'autre : avant de signer il compare sur Google, l'autre montre chantiers et services, toi rien → il doute ; avec un site il est rassuré",
   "hook": "Ton devis était le meilleur. Il a choisi l'autre.",
   "video": "videos/2026-12-02_devis_compare.mp4",
-  "metricool_id": 443087710,
   "interfaces": [
    "hook",
    "search",
    "compare",
    "site",
    "cta"
-  ]
+  ],
+  "buffer_id": "6b0de6f32b6c8125686909d9",
+  "story_buffer_id": "6b0de6f32985a8970760504c",
+  "metricool_id_retire": 443087710,
+  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon"
  },
  {
   "date": "2026-12-03",
@@ -289,14 +294,17 @@
   "topic": "RDV pris ailleurs le soir : à 22h l'institut est fermé, la cliente appelle/écrit sans réponse, cherche sur Google et réserve chez une autre ; avec un site elle voit les prestations et demande son RDV même institut fermé",
   "hook": "Elle voulait venir chez toi. Elle a réservé ailleurs.",
   "video": "videos/2026-12-03_rdv_soir.mp4",
-  "metricool_id": 444349258,
   "interfaces": [
    "hook",
    "phone",
    "search",
    "site",
    "cta"
-  ]
+  ],
+  "buffer_id": "6b0de6f426969558971fd778",
+  "story_buffer_id": "6b0de6f52b6c812568690aac",
+  "metricool_id_retire": 444349258,
+  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon"
  },
  {
   "date": "2026-12-04",
@@ -306,7 +314,6 @@
   "topic": "« Vous avez un site ? » : le client veut voir tes réalisations avant d'appeler, tu n'as que des photos dans ton téléphone, il regarde le site d'un autre et l'appelle ; avec un site tu envoies ton lien et il demande un devis",
   "hook": "Vous avez un site ? Et là, silence.",
   "video": "videos/2026-12-04_vous_avez_un_site.mp4",
-  "metricool_id": 447701917,
   "interfaces": [
    "hook",
    "chat",
@@ -314,6 +321,10 @@
    "solution",
    "cta"
   ],
-  "music_variant": 7
+  "music_variant": 7,
+  "buffer_id": "6b0de6f626969558971fd840",
+  "story_buffer_id": "6b0de6f62128b55f67254578",
+  "metricool_id_retire": 447701917,
+  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon"
  }
 ]
