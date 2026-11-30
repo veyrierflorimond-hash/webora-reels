@@ -14,7 +14,7 @@ de bout en bout. Langue des contenus : **français, tutoiement**.
 | Dépôt | `veyrierflorimond-hash/webora-reels` (public) — vidéos servies via `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/<chemin>` |
 | Voix | Speko, clone **« Webora - voix IA dynamique »**, fournisseur `cartesia`, voice id **`0d3527fd-ceda-4a51-98d4-1849a3358d02`** |
 | Couleurs | bleu pétrole `#04485B`, turquoise `#26B6C4`, blanc cassé `#F7F8F2` (déjà dans le moteur) |
-| Rythme | **un Reel par jour à 10:00 (heure de Paris), 7 jours sur 7**, week-end compris. Pas de story, pas de carrousel (décidé par Florimond le 30/11/2026 avec le passage à Buffer) |
+| Rythme | **chaque jour, 7 jours sur 7** (week-end compris) : **un Reel à 10:00** + **la même vidéo en story à 12:30** (heure de Paris). Pas de carrousel (décidé par Florimond le 30/11/2026 avec le passage à Buffer) |
 
 Cibles : artisans du bâtiment (plombier, électricien, maçon, couvreur, menuisier, peintre, paysagiste…),
 métiers de la beauté et du bien-être (esthéticienne, prothésiste ongulaire, spa, centre de soins, coiffeur…),
@@ -157,9 +157,11 @@ Hashtags (5, choisir selon la cible) :
 5. Buffer `create_post` sur le canal Instagram : type **Reel**, vidéo = le lien raw, texte = la description,
    programmé le `<jour>` à **10:00 Europe/Paris**, partage dans le fil activé, et **contenu généré par IA** déclaré
    si Buffer le propose. Relire le post renvoyé (`get_post`) : date, type Reel et vidéo corrects.
-6. Reporter l'`id` Buffer du Reel dans `history.json` (`buffer_id`), commit + push.
-7. Pas de story, pas de carrousel.
-8. Prévenir l'utilisateur (message court) : sujet, date de publication, lien du post dans Buffer s'il existe, la vidéo jointe.
+6. **Story** : programmer la même vidéo (même lien raw) en **story** Instagram dans Buffer le même jour à **12:30 Europe/Paris**,
+   **sans texte**. Relire avec `get_post`.
+7. Reporter les `id` Buffer dans `history.json` (`buffer_id` pour le Reel, `story_buffer_id` pour la story), commit + push.
+   Pas de carrousel.
+8. Prévenir l'utilisateur (message court) : sujet, date de publication (Reel 10:00 + story 12:30), liens des posts Buffer s'ils existent, la vidéo jointe.
 
 ### Migration Metricool → Buffer (à faire une seule fois, dès que Buffer est connecté)
 
@@ -168,6 +170,7 @@ Au début d'une exécution, si le connecteur Buffer est disponible et que `getSc
 montre encore des Reels **à venir, non publiés et non brouillons** :
 1. pour chacun, créer le même Reel dans Buffer (même date et heure, même texte, vidéo = le lien raw GitHub du
    fichier indiqué dans `history.json`, jamais le lien static.metricool.com) et vérifier avec `get_post` ;
+   ajouter aussi la **story** de ce jour-là à 12:30 (même vidéo, sans texte) si l'heure n'est pas passée ;
 2. seulement ensuite, le retirer de Metricool avec `updateScheduledPost` en `draft: true`
    (pas d'outil de suppression) ;
 3. dans `history.json`, ajouter `buffer_id` et passer `metricool_id` en `metricool_id_retire` ; commit + push ;
@@ -177,6 +180,8 @@ programmé dans Metricool, supprimer cette sous-section.
 
 Si le connecteur Buffer n'est pas disponible dans la session : préparer et pousser le Reel quand même, **ne rien
 programmer** (ni Buffer ni Metricool) et prévenir l'utilisateur de reconnecter Buffer.
+
+Les stories ne passent **jamais** par Metricool (limite de 20 publications par mois).
 
 Si une étape échoue (voix non conforme après 2 essais, rendu cassé, Buffer en erreur) :
 **ne rien programmer**, prévenir l'utilisateur avec l'erreur exacte.
