@@ -9,7 +9,7 @@ de bout en bout. Langue des contenus : **français, tutoiement**.
 |---|---|
 | Agence | **Webora** — création de sites vitrines et boutiques pour artisans et indépendants |
 | Instagram | **@webora.agence** |
-| Publication | **Buffer** (connecteur Buffer, canal Instagram @webora.agence), fuseau **Europe/Paris** — depuis le 30/11/2026, pas de limite de publications |
+| Publication | **Buffer** (connecteur Buffer) : organisation « My organization » id **`6b0de5ae885702045e94e231`**, canal Instagram @webora.agence (id via `list_channels`), fuseau **Europe/Paris**. Formule gratuite : **10 posts programmés au maximum en même temps** (un jour = Reel + story = 2 posts) |
 | Metricool | brand / blogId **8213553** : ne sert plus qu'aux **statistiques** (revue du lundi), plus aucune programmation |
 | Dépôt | `veyrierflorimond-hash/webora-reels` (public) — vidéos servies via `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/<chemin>` |
 | Voix | Speko, clone **« Webora - voix IA dynamique »**, fournisseur `cartesia`, voice id **`0d3527fd-ceda-4a51-98d4-1849a3358d02`** |
@@ -154,7 +154,10 @@ Hashtags (5, choisir selon la cible) :
 3. `git add videos/… scenarios/… history.json && git commit && git push` (branche `main`).
 4. Vérifier le lien : `curl -sIL https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/videos/<fichier>`
    → 200 + `content-length` = taille du fichier.
-5. Buffer `create_post` sur le canal Instagram : type **Reel**, vidéo = le lien raw, texte = la description,
+0. Avant de programmer : compter les posts Buffer au statut `scheduled` ; s'il n'y a pas la place pour 2 posts de plus (limite 10),
+   ne rien programmer, garder le Reel prêt dans GitHub et prévenir l'utilisateur.
+5. Buffer `create_post` (`schedulingType: automatic`, `mode: customScheduled`, `dueAt` avec +01:00 l'hiver / +02:00 l'été,
+   `metadata.instagram`: `type: reel`, `shouldShareToFeed: true`, `isAiGenerated: true`) sur le canal Instagram : type **Reel**, vidéo = le lien raw, texte = la description,
    programmé le `<jour>` à **10:00 Europe/Paris**, partage dans le fil activé, et **contenu généré par IA** déclaré
    si Buffer le propose. Relire le post renvoyé (`get_post`) : date, type Reel et vidéo corrects.
 6. **Story** : programmer la même vidéo (même lien raw) en **story** Instagram dans Buffer le même jour à **12:30 Europe/Paris**,
