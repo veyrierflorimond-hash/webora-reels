@@ -9,11 +9,12 @@ de bout en bout. Langue des contenus : **français, tutoiement**.
 |---|---|
 | Agence | **Webora** — création de sites vitrines et boutiques pour artisans et indépendants |
 | Instagram | **@webora.agence** |
-| Metricool | brand / blogId **8213553**, fuseau **Europe/Paris** |
+| Publication | **Buffer** (connecteur Buffer, canal Instagram @webora.agence), fuseau **Europe/Paris** — depuis le 30/11/2026, pas de limite de publications |
+| Metricool | brand / blogId **8213553** : ne sert plus qu'aux **statistiques** (revue du lundi), plus aucune programmation |
 | Dépôt | `veyrierflorimond-hash/webora-reels` (public) — vidéos servies via `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/<chemin>` |
 | Voix | Speko, clone **« Webora - voix IA dynamique »**, fournisseur `cartesia`, voice id **`0d3527fd-ceda-4a51-98d4-1849a3358d02`** |
 | Couleurs | bleu pétrole `#04485B`, turquoise `#26B6C4`, blanc cassé `#F7F8F2` (déjà dans le moteur) |
-| Publication | **du lundi au vendredi uniquement : un Reel à 10:00** (heure de Paris). Plus de story ni de carrousel, rien le week-end (décidé par Florimond le 25/11/2026 : forfait Metricool limité à 20 publications par mois) |
+| Rythme | **un Reel par jour à 10:00 (heure de Paris), 7 jours sur 7**, week-end compris. Pas de story, pas de carrousel (décidé par Florimond le 30/11/2026 avec le passage à Buffer) |
 
 Cibles : artisans du bâtiment (plombier, électricien, maçon, couvreur, menuisier, peintre, paysagiste…),
 métiers de la beauté et du bien-être (esthéticienne, prothésiste ongulaire, spa, centre de soins, coiffeur…),
@@ -146,35 +147,44 @@ Hashtags (5, choisir selon la cible) :
 
 ## 7. Publier
 
-1. Vérifier dans Metricool (`getScheduledPosts`, brandId 8213553, Europe/Paris) le **prochain jour ouvré libre**
-   (lundi à vendredi) à partir de demain ; ignorer les posts en brouillon (`draft: true`) ; jamais de week-end,
-   jamais deux Reels le même jour.
-2. Ajouter à `history.json` : `{"date", "slug", "audience", "topic", "hook", "video", "metricool_id", "interfaces"}`
+1. Vérifier dans **Buffer** (posts programmés du canal Instagram) le **prochain jour libre** à partir de demain,
+   **7 jours sur 7** ; ignorer les brouillons / idées ; jamais deux Reels le même jour.
+2. Ajouter à `history.json` : `{"date", "slug", "audience", "topic", "hook", "video", "buffer_id", "interfaces"}`
    (`interfaces` = liste des types de scènes dans l'ordre, pour varier d'un Reel à l'autre).
 3. `git add videos/… scenarios/… history.json && git commit && git push` (branche `main`).
 4. Vérifier le lien : `curl -sIL https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/videos/<fichier>`
    → 200 + `content-length` = taille du fichier.
-5. `createScheduledPost` (blogId 8213553), date `<jour>T10:00:00+01:00` (ou +02:00 l'été), `info` :
-```json
-{"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
- "media": ["<lien raw>"], "mediaAltText": [], "videoCoverMilliseconds": 1500,
- "providers": [{"network": "instagram"}],
- "publicationDate": {"dateTime": "<jour>T10:00:00", "timezone": "Europe/Paris"},
- "shortener": false, "smartLinkData": {"ids": []}, "text": "<description>",
- "instagramData": {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": true}}
-```
-6. ~~**Story**~~ (**supprimée depuis le 25/11/2026**, ne plus programmer) : programmer la même vidéo en story le même jour à **12:30** — `createScheduledPost` avec le même
-   `media`, **sans `text`**, `"instagramData": {"type": "STORY", "isAiGenerated": true}`, sans `videoCoverMilliseconds`.
-7. Reporter l'`id` Metricool du Reel dans `history.json`, commit + push.
-8. ~~Carrousel du jour~~ : **supprimé depuis le 25/11/2026** (voir section 9).
-9. Prévenir l'utilisateur (message court) : sujet, date de publication, lien `plannerUrl`, la vidéo jointe.
+5. Buffer `create_post` sur le canal Instagram : type **Reel**, vidéo = le lien raw, texte = la description,
+   programmé le `<jour>` à **10:00 Europe/Paris**, partage dans le fil activé, et **contenu généré par IA** déclaré
+   si Buffer le propose. Relire le post renvoyé (`get_post`) : date, type Reel et vidéo corrects.
+6. Reporter l'`id` Buffer du Reel dans `history.json` (`buffer_id`), commit + push.
+7. Pas de story, pas de carrousel.
+8. Prévenir l'utilisateur (message court) : sujet, date de publication, lien du post dans Buffer s'il existe, la vidéo jointe.
 
-Si une étape échoue (voix non conforme après 2 essais, rendu cassé, Metricool en erreur) :
+### Migration Metricool → Buffer (à faire une seule fois, dès que Buffer est connecté)
+
+Florimond a demandé le 30/11/2026 de passer aussi sur Buffer les Reels déjà programmés dans Metricool.
+Au début d'une exécution, si le connecteur Buffer est disponible et que `getScheduledPosts` (brandId 8213553)
+montre encore des Reels **à venir, non publiés et non brouillons** :
+1. pour chacun, créer le même Reel dans Buffer (même date et heure, même texte, vidéo = le lien raw GitHub du
+   fichier indiqué dans `history.json`, jamais le lien static.metricool.com) et vérifier avec `get_post` ;
+2. seulement ensuite, le retirer de Metricool avec `updateScheduledPost` en `draft: true`
+   (pas d'outil de suppression) ;
+3. dans `history.json`, ajouter `buffer_id` et passer `metricool_id` en `metricool_id_retire` ; commit + push ;
+4. un Reel dont l'heure est déjà passée n'est pas touché.
+Ne jamais retirer un Reel de Metricool tant que sa copie Buffer n'est pas confirmée. Quand plus rien n'est
+programmé dans Metricool, supprimer cette sous-section.
+
+Si le connecteur Buffer n'est pas disponible dans la session : préparer et pousser le Reel quand même, **ne rien
+programmer** (ni Buffer ni Metricool) et prévenir l'utilisateur de reconnecter Buffer.
+
+Si une étape échoue (voix non conforme après 2 essais, rendu cassé, Buffer en erreur) :
 **ne rien programmer**, prévenir l'utilisateur avec l'erreur exacte.
 
 ## 8. Revue hebdomadaire (le lundi)
 
-1. Metricool `getAnalyticsDataByMetrics` sur les Reels des 7 derniers jours (vues, portée, partages,
+1. Metricool (statistiques uniquement) `getAnalyticsDataByMetrics` sur les Reels des 7 derniers jours
+   (ou les statistiques Buffer `get_aggregated_post_metrics` si Metricool ne remonte plus les données) (vues, portée, partages,
    enregistrements, commentaires). `getAnalyticsAvailableMetrics` (network instagram, connector reels)
    pour obtenir les identifiants de métriques.
 2. vidIQ `vidiq_instagram_tiktok_outlier_search` (5 crédits) sur 1 ou 2 requêtes de la niche, ex. :
