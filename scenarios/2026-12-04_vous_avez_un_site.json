@@ -1,0 +1,12 @@
+{"scenes": [
+ {"type": "hook", "lines": ["« Vous avez", "un *site* ? »", "Et là…", "silence."], "voice": "../work/2026-12-04/v0.wav"},
+ {"type": "chat", "lines": ["Il veut voir", "ton *travail* :"], "contact": "Nouveau client", "status": "en ligne",
+  "messages": [{"at": 0.4, "text": "Bonjour, vous avez un site ?"},
+               {"at": 0.8, "text": "Pour voir vos réalisations"},
+               {"at": 3.7, "from": "moi", "text": "Non, je vous envoie des photos"}],
+  "alert": {"at": 4.6, "text": "Vu · sans réponse"}, "voice": "../work/2026-12-04/v1.wav"},
+ {"type": "statement", "bg": "dark", "size": 86, "lines": ["Pendant ce temps,", "il regarde", "le site", "d'un *autre*."], "pill": "C'est lui qu'il appelle.", "voice": "../work/2026-12-04/v2.wav"},
+ {"type": "solution", "title": "Avec ton *site* :", "checks": ["Un lien à envoyer", "Tes réalisations en photos", "Demande de devis 24h/24"],
+  "notif": {"at": 4.6, "title": "Nouvelle demande de devis", "body": "Envoyée depuis ton site"}, "voice": "../work/2026-12-04/v3.wav"},
+ {"type": "cta", "lines": ["La prochaine fois,", "réponds", "*oui*."], "voice": "../work/2026-12-04/v4.wav"}
+]}

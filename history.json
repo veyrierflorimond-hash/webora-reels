@@ -297,5 +297,23 @@
    "site",
    "cta"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "format": "reel",
+  "slug": "vous_avez_un_site",
+  "audience": "tous",
+  "topic": "« Vous avez un site ? » : le client veut voir tes réalisations avant d'appeler, tu n'as que des photos dans ton téléphone, il regarde le site d'un autre et l'appelle ; avec un site tu envoies ton lien et il demande un devis",
+  "hook": "Vous avez un site ? Et là, silence.",
+  "video": "videos/2026-12-04_vous_avez_un_site.mp4",
+  "metricool_id": null,
+  "interfaces": [
+   "hook",
+   "chat",
+   "statement",
+   "solution",
+   "cta"
+  ],
+  "music_variant": 7
  }
 ]
