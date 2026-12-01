@@ -1,0 +1,13 @@
+{"scenes": [
+ {"type": "hook", "lines": ["Ton", "portable", "ne *sonne*", "plus ?"], "voice": "../work/2026-12-05/v0.wav"},
+ {"type": "statement", "bg": "dark", "size": 80, "lines": ["Le *bouche-à-oreille*,", "ça marche…", "jusqu'au jour", "où ça s'arrête."], "voice": "../work/2026-12-05/v1.wav"},
+ {"type": "search", "lines": ["Les nouveaux clients", "cherchent sur *Google* :"], "query": "couvreur près de chez moi",
+  "cards": [{"at": 2.4, "name": "Toiture Moreau", "url": "www.toiture-moreau.fr", "rating": "4,8 · 32 avis"},
+            {"at": 2.9, "name": "Couverture Lefèvre", "url": "www.couverture-lefevre.fr", "rating": "4,6 · 19 avis"}],
+  "ghost_at": 4.3, "voice": "../work/2026-12-05/v2.wav"},
+ {"type": "site", "lines": ["Avec ton *site*,", "de nouveaux clients :"], "name": "Ton entreprise", "url": "www.ton-entreprise.fr",
+  "tagline": "Couverture et zinguerie", "button": "Demander un devis", "gallery": ["Toitures", "Avant / après", "Gouttières"],
+  "click_at": 4.6, "notif": {"at": 5.0, "title": "Nouvelle demande de devis", "body": "Réfection de toiture"},
+  "voice": "../work/2026-12-05/v3.wav"},
+ {"type": "cta", "lines": ["Le bouche-à-oreille", "ne suffit", "*plus*."], "voice": "../work/2026-12-05/v4.wav"}
+]}

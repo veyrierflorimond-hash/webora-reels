@@ -326,5 +326,24 @@
   "story_buffer_id": "6b0de6f62128b55f67254578",
   "metricool_id_retire": 447701917,
   "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "reel",
+  "slug": "bouche_a_oreille",
+  "audience": "batiment",
+  "topic": "Le bouche-à-oreille qui ne suffit plus : ton portable ne sonne plus, les nouveaux clients cherchent « couvreur près de chez moi » sur Google et tu n'y es pas ; avec un site tu es visible, tes chantiers parlent pour toi et de nouveaux clients demandent un devis",
+  "hook": "Ton portable ne sonne plus ?",
+  "video": "videos/2026-12-05_bouche_a_oreille.mp4",
+  "interfaces": [
+   "hook",
+   "statement",
+   "search",
+   "site",
+   "cta"
+  ],
+  "music_variant": 2,
+  "buffer_id": null,
+  "story_buffer_id": null
  }
 ]
