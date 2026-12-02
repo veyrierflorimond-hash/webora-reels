@@ -9,7 +9,7 @@ de bout en bout. Langue des contenus : **français, tutoiement**.
 |---|---|
 | Agence | **Webora** — création de sites vitrines et boutiques pour artisans et indépendants |
 | Instagram | **@webora.agence** |
-| Publication | **Buffer** (connecteur Buffer) : organisation « My organization » id **`6b0de5ae885702045e94e231`**, canal Instagram @webora.agence id **`6b0de65a8541f09ecbfccd5a`**, fuseau **Europe/Paris**. Formule gratuite : 3 canaux maximum et **10 posts programmés au maximum en même temps par canal** (Instagram : un jour = Reel + story = 2 posts). TikTok à ajouter dès que Florimond l'aura branché (voir section 7, 5 bis) |
+| Publication | **Buffer** (connecteur Buffer) : organisation « My organization » id **`6b0de5ae885702045e94e231`**, canal Instagram @webora.agence id **`6b0de65a8541f09ecbfccd5a`**, fuseau **Europe/Paris**. Formule gratuite : 3 canaux maximum et **10 posts programmés au maximum en même temps par canal** (Instagram : un jour = Reel + story = 2 posts). canal **TikTok** webora.agence id **`6b10a0758541f09ecb24c5ac`** (branché le 02/12/2026) : le Reel y part aussi à 10:00 (section 7, 5 bis). Les stories TikTok, c'est Florimond qui s'en occupe lui-même |
 | Metricool | brand / blogId **8213553** : ne sert plus qu'aux **statistiques** (revue du lundi), plus aucune programmation |
 | Dépôt | `veyrierflorimond-hash/webora-reels` (public) — vidéos servies via `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/<chemin>` |
 | Voix | Speko, clone **« Webora - voix IA dynamique »**, fournisseur `cartesia`, voice id **`0d3527fd-ceda-4a51-98d4-1849a3358d02`** |
@@ -164,7 +164,8 @@ Hashtags (5, choisir selon la cible) :
    le même jour à **10:00 Europe/Paris** : `create_post` sur le canal TikTok, `schedulingType: automatic`, `mode: customScheduled`,
    texte = la même description (mêmes 5 hashtags), `metadata.tiktok`: `isAiGenerated: true`. Relire avec `get_post`.
    La limite de 10 posts programmés est **par canal** : vérifier la place sur le canal TikTok séparément.
-   Reporter l'id dans `history.json` (`tiktok_buffer_id`). Pas de story sur TikTok.
+   Reporter l'id dans `history.json` (`tiktok_buffer_id`). Pas de story sur TikTok (Buffer ne le permet pas ; Florimond les fait lui-même).
+   Si la publication TikTok échoue, garder quand même le Reel + la story Instagram et le signaler dans le message final.
 6. **Story** : programmer la même vidéo (même lien raw) en **story** Instagram dans Buffer le même jour à **12:30 Europe/Paris**,
    **sans texte**. Relire avec `get_post`.
 7. Reporter les `id` Buffer dans `history.json` (`buffer_id` pour le Reel, `story_buffer_id` pour la story), commit + push.

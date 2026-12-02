@@ -304,7 +304,8 @@
   "buffer_id": "6b0de6f426969558971fd778",
   "story_buffer_id": "6b0de6f52b6c812568690aac",
   "metricool_id_retire": 444349258,
-  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon"
+  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon",
+  "tiktok_buffer_id": "6b10a0c637ad1221ca0b7a41"
  },
  {
   "date": "2026-12-04",
@@ -325,7 +326,8 @@
   "buffer_id": "6b0de6f626969558971fd840",
   "story_buffer_id": "6b0de6f62128b55f67254578",
   "metricool_id_retire": 447701917,
-  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon"
+  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon",
+  "tiktok_buffer_id": "6b10a0c79016108ad1ff540a"
  },
  {
   "date": "2026-12-05",
@@ -344,7 +346,8 @@
   ],
   "music_variant": 2,
   "buffer_id": "6b0ec58841a1bafe838b15b3",
-  "story_buffer_id": "6b0ec58c716219449db71db2"
+  "story_buffer_id": "6b0ec58c716219449db71db2",
+  "tiktok_buffer_id": "6b10a0c837ad1221ca0b7ace"
  },
  {
   "date": "2026-12-06",
@@ -363,6 +366,7 @@
   ],
   "music_variant": 4,
   "buffer_id": "6b1016fb863c1dfcfa57b1bb",
-  "story_buffer_id": "6b1016ff93c76912d4a5e3bf"
+  "story_buffer_id": "6b1016ff93c76912d4a5e3bf",
+  "tiktok_buffer_id": "6b10a0c95a3ee983ae2261ee"
  }
 ]
