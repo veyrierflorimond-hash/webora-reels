@@ -1,0 +1,13 @@
+{"scenes": [
+ {"type": "hook", "lines": ["Son cadeau", "de *Noël* ?", "Acheté", "ailleurs."], "voice": "../work/2026-12-06/v0.wav"},
+ {"type": "search", "lines": ["Elle veut offrir", "un *soin* :"], "query": "bon cadeau soin visage",
+  "cards": [{"at": 2.85, "name": "Institut Éclat", "url": "www.institut-eclat.fr", "rating": "4,9 · 38 avis"},
+            {"at": 3.2, "name": "Spa Les Lilas", "url": "www.spa-leslilas.fr", "rating": "4,7 · 24 avis"}],
+  "ghost_at": 3.5, "voice": "../work/2026-12-06/v1.wav"},
+ {"type": "statement", "bg": "dark", "lines": ["Elle offre", "le soin", "d'une *autre*."], "pill": "Une cliente perdue.", "voice": "../work/2026-12-06/v2.wav"},
+ {"type": "site", "lines": ["Avec ton *site*,", "même pour Noël :"], "name": "Ton institut", "url": "www.ton-institut.fr",
+  "tagline": "Soins visage, ongles, bien-être", "button": "Offrir un soin", "gallery": ["Soins visage", "Ongles", "Bons cadeaux"],
+  "click_at": 3.6, "notif": {"at": 4.2, "title": "Nouvelle demande", "body": "Bon cadeau · soin du visage"},
+  "voice": "../work/2026-12-06/v3.wav"},
+ {"type": "cta", "lines": ["Noël approche.", "Sois *visible*", "sur Google."], "voice": "../work/2026-12-06/v4.wav"}
+]}

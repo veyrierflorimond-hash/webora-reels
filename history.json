@@ -345,5 +345,22 @@
   "music_variant": 2,
   "buffer_id": "6b0ec58841a1bafe838b15b3",
   "story_buffer_id": "6b0ec58c716219449db71db2"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "reel",
+  "slug": "bon_cadeau_noel",
+  "audience": "beaute",
+  "topic": "Bon cadeau de Noël acheté ailleurs : une cliente veut offrir un soin, cherche « bon cadeau soin visage » sur Google, ne te trouve pas et offre le soin d'une autre (cliente perdue) ; avec un site tes soins sont visibles et elle te demande son bon cadeau en un clic",
+  "hook": "Son cadeau de Noël ? Acheté ailleurs.",
+  "video": "videos/2026-12-06_bon_cadeau_noel.mp4",
+  "interfaces": [
+   "hook",
+   "search",
+   "statement",
+   "site",
+   "cta"
+  ],
+  "music_variant": 4
  }
 ]
