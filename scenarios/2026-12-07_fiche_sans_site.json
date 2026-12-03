@@ -1,0 +1,89 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Il clique sur",
+    "« *Site web* »…",
+    "Rien."
+   ],
+   "voice": "../work/2026-12-07/v0.wav"
+  },
+  {
+   "type": "search",
+   "lines": [
+    "Il t'a *trouvé*",
+    "sur Google :"
+   ],
+   "query": "peintre près de chez moi",
+   "cards": [
+    {
+     "at": 1.6,
+     "name": "Peinture Moreau",
+     "url": "www.peinture-moreau.fr",
+     "rating": "4,6 · 21 avis"
+    },
+    {
+     "at": 2.0,
+     "name": "Ton entreprise",
+     "url": "Aucun site web",
+     "rating": "4,8 · 9 avis"
+    }
+   ],
+   "alert": {
+    "at": 4.0,
+    "text": "Il appelle l'autre."
+   },
+   "voice": "../work/2026-12-07/v1.wav"
+  },
+  {
+   "type": "compare",
+   "lines": [
+    "Ce qu'il *voit* :"
+   ],
+   "left_title": "Sans site",
+   "right_title": "Avec un site",
+   "rows": [
+    {
+     "at": 1.7,
+     "left": "Pas de photos",
+     "right": "Tes réalisations"
+    },
+    {
+     "at": 2.6,
+     "left": "Pas de services",
+     "right": "Tes services"
+    },
+    {
+     "at": 3.8,
+     "left": "Il hésite",
+     "right": "Il te fait confiance"
+    }
+   ],
+   "voice": "../work/2026-12-07/v2.wav"
+  },
+  {
+   "type": "solution",
+   "checks": [
+    "Tes réalisations en photos",
+    "Tes services détaillés",
+    "Un devis en un clic"
+   ],
+   "notif": {
+    "at": 3.8,
+    "title": "Nouvelle demande de devis",
+    "body": "Peinture salon et couloir"
+   },
+   "voice": "../work/2026-12-07/v3.wav"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Ne laisse plus",
+    "tes clients",
+    "*repartir*."
+   ],
+   "voice": "../work/2026-12-07/v4.wav"
+  }
+ ]
+}

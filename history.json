@@ -368,5 +368,22 @@
   "buffer_id": "6b1016fb863c1dfcfa57b1bb",
   "story_buffer_id": "6b1016ff93c76912d4a5e3bf",
   "tiktok_buffer_id": "6b10a0c95a3ee983ae2261ee"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "reel",
+  "slug": "fiche_sans_site",
+  "audience": "tous",
+  "topic": "Il te trouve sur Google mais tu n'as pas de site : pas de photos, pas de services, il hésite et clique sur l'autre ; avec un site il voit ton travail et te demande un devis en un clic",
+  "hook": "Il clique sur « Site web »… Rien.",
+  "video": "videos/2026-12-07_fiche_sans_site.mp4",
+  "interfaces": [
+   "hook",
+   "search",
+   "compare",
+   "solution",
+   "cta"
+  ],
+  "music_variant": 8
  }
 ]
