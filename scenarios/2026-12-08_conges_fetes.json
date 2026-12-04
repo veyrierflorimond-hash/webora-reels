@@ -1,0 +1,89 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tu fermes",
+    "pour les",
+    "*fêtes* ?"
+   ],
+   "voice": "../work/2026-12-08/v0.wav"
+  },
+  {
+   "type": "phone",
+   "lines": [
+    "Pendant tes *congés*,",
+    "ça appelle."
+   ],
+   "clock": "10:12",
+   "date": "lundi 28 décembre",
+   "notifs": [
+    {
+     "at": 3.5,
+     "kind": "call",
+     "title": "Appel manqué",
+     "body": "06 •• •• •• 53"
+    },
+    {
+     "at": 4.3,
+     "kind": "call",
+     "title": "Appel manqué",
+     "body": "06 •• •• •• 53"
+    },
+    {
+     "at": 5.0,
+     "kind": "msg",
+     "title": "Messagerie",
+     "body": "Bonjour, un devis pour janvier ?"
+    }
+   ],
+   "voice": "../work/2026-12-08/v1.wav"
+  },
+  {
+   "type": "statement",
+   "bg": "dark",
+   "lines": [
+    "En janvier,",
+    "il a *signé*",
+    "ailleurs."
+   ],
+   "pill": "Avec un autre.",
+   "voice": "../work/2026-12-08/v2.wav"
+  },
+  {
+   "type": "site",
+   "lines": [
+    "Avec ton *site*,",
+    "même en congés :"
+   ],
+   "name": "Ton entreprise",
+   "url": "www.ton-entreprise.fr",
+   "tagline": "Rénovation intérieure et extérieure",
+   "button": "Demander un devis",
+   "gallery": [
+    "Salle de bain",
+    "Toiture",
+    "Avant / après"
+   ],
+   "click_at": 3.2,
+   "notif": {
+    "at": 3.6,
+    "title": "Nouvelle demande de devis",
+    "body": "Rénovation cuisine · janvier"
+   },
+   "voice": "../work/2026-12-08/v3.wav"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Tu reviens,",
+    "les demandes",
+    "*t'attendent*."
+   ],
+   "voice": "../work/2026-12-08/v4.wav"
+  }
+ ],
+ "music": {
+  "variant": 5
+ }
+}

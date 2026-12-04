@@ -388,5 +388,22 @@
   "buffer_id": "6b11689066903f573abc1aac",
   "story_buffer_id": "6b11689750865cf057391e2a",
   "tiktok_status": "non programmé (publication TikTok refusée par le contrôle d'autorisation de la session du 03/12)"
+ },
+ {
+  "date": "2026-12-08",
+  "format": "reel",
+  "slug": "conges_fetes",
+  "audience": "batiment",
+  "topic": "Fermé pour les fêtes : pendant tes congés les clients préparent leurs travaux de janvier, appellent, tombent sur la messagerie et signent avec un autre ; avec un site ils voient tes chantiers et envoient leur demande de devis même pendant tes congés",
+  "hook": "Tu fermes pour les fêtes ?",
+  "video": "videos/2026-12-08_conges_fetes.mp4",
+  "interfaces": [
+   "hook",
+   "phone",
+   "statement",
+   "site",
+   "cta"
+  ],
+  "music_variant": 5
  }
 ]
