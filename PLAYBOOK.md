@@ -166,6 +166,9 @@ Hashtags (5, choisir selon la cible) :
    La limite de 10 posts programmés est **par canal** : vérifier la place sur le canal TikTok séparément.
    Reporter l'id dans `history.json` (`tiktok_buffer_id`). Pas de story sur TikTok (Buffer ne le permet pas ; Florimond les fait lui-même).
    Si la publication TikTok échoue, garder quand même le Reel + la story Instagram et le signaler dans le message final.
+   **Rattrapage TikTok (décidé par Florimond le 04/12/2026)** : les anciens Reels jamais publiés sur TikTok passent à 15:00 et 18:00
+   (liste dans `tiktok_backlog.json`). Le nouveau Reel du jour à 10:00 (Instagram + TikTok) reste **prioritaire** : s'il manque
+   une place sur le canal TikTok, c'est le rattrapage qui glisse d'un jour, jamais le Reel de 10:00.
 6. **Story** : programmer la même vidéo (même lien raw) en **story** Instagram dans Buffer le même jour à **12:30 Europe/Paris**,
    **sans texte**. Relire avec `get_post`.
 7. Reporter les `id` Buffer dans `history.json` (`buffer_id` pour le Reel, `story_buffer_id` pour la story), commit + push.
