@@ -8,7 +8,9 @@
   "video": "videos/2026-11-20_introuvable_google.mp4",
   "metricool_id": 434041887,
   "format": "reel",
-  "story_metricool_id": 434050620
+  "story_metricool_id": 434050620,
+  "tiktok_buffer_id": "6b12c69189e9db001884729e",
+  "tiktok_at": "2026-12-04 15:00"
  },
  {
   "date": "2026-11-21",
@@ -19,7 +21,9 @@
   "video": "videos/2026-11-21_chantier_loupe.mp4",
   "metricool_id": 434042182,
   "format": "reel",
-  "story_metricool_id": 434050638
+  "story_metricool_id": 434050638,
+  "tiktok_buffer_id": "6b12c6a4b8335b08b406e925",
+  "tiktok_at": "2026-12-04 18:00"
  },
  {
   "date": "2026-11-22",
@@ -31,7 +35,9 @@
   "metricool_id": 436704499,
   "format": "reel",
   "story_metricool_id": 436704724,
-  "music_variant": 1
+  "music_variant": 1,
+  "tiktok_buffer_id": "6b12c6a560279ccfc2a4a074",
+  "tiktok_at": "2026-12-05 15:00"
  },
  {
   "date": "2026-11-20",
@@ -78,7 +84,9 @@
    "solution",
    "cta"
   ],
-  "music_variant": 2
+  "music_variant": 2,
+  "tiktok_buffer_id": "6b12c6ba52f78f3bb226bede",
+  "tiktok_at": "2026-12-05 18:00"
  },
  {
   "date": "2026-11-23",
@@ -106,7 +114,9 @@
    "solution",
    "cta"
   ],
-  "music_variant": 3
+  "music_variant": 3,
+  "tiktok_buffer_id": "6b12c6ba52f78f3bb226bf39",
+  "tiktok_at": "2026-12-06 15:00"
  },
  {
   "date": "2026-11-24",
@@ -134,7 +144,9 @@
    "site",
    "cta"
   ],
-  "music_variant": 0
+  "music_variant": 0,
+  "tiktok_buffer_id": "6b12c6bbb8335b08b406f388",
+  "tiktok_at": "2026-12-06 18:00"
  },
  {
   "date": "2026-11-25",
@@ -164,7 +176,9 @@
    "cta"
   ],
   "music_variant": 4,
-  "status": "story retirée (brouillon), Reel maintenu"
+  "status": "story retirée (brouillon), Reel maintenu",
+  "tiktok_buffer_id": "6b12c6bc9968a0dd869ba1fa",
+  "tiktok_at": "2026-12-07 15:00"
  },
  {
   "date": "2026-11-26",
@@ -194,7 +208,9 @@
    "cta"
   ],
   "music_variant": 5,
-  "status": "story retirée (brouillon), Reel maintenu"
+  "status": "story retirée (brouillon), Reel maintenu",
+  "tiktok_buffer_id": "6b12c6bd9968a0dd869ba276",
+  "tiktok_at": "2026-12-07 18:00"
  },
  {
   "date": "2026-11-27",
@@ -223,7 +239,8 @@
    "cta"
   ],
   "music_variant": 2,
-  "status": "déplacé du 28/11 au lun. 30/11 ; story retirée"
+  "status": "déplacé du 28/11 au lun. 30/11 ; story retirée",
+  "tiktok_status": "rattrapage TikTok prévu le 2026-12-08 15:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
  },
  {
   "date": "2026-11-28",
@@ -254,7 +271,8 @@
   "status": "déplacé du 29/11 au mar. 1/12 ; story retirée ; migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon",
   "buffer_id": "6b0de6dd2128b55f67253892",
   "story_buffer_id": "6b0de6f249dd3e89407f6405",
-  "metricool_id_retire": 441855828
+  "metricool_id_retire": 441855828,
+  "tiktok_status": "rattrapage TikTok prévu le 2026-12-08 18:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
  },
  {
   "date": "2026-11-29",
@@ -284,7 +302,8 @@
   "buffer_id": "6b0de6f32b6c8125686909d9",
   "story_buffer_id": "6b0de6f32985a8970760504c",
   "metricool_id_retire": 443087710,
-  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon"
+  "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon",
+  "tiktok_status": "rattrapage TikTok prévu le 2026-12-09 15:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
  },
  {
   "date": "2026-12-03",
@@ -387,7 +406,7 @@
   "music_variant": 8,
   "buffer_id": "6b11689066903f573abc1aac",
   "story_buffer_id": "6b11689750865cf057391e2a",
-  "tiktok_status": "non programmé (publication TikTok refusée par le contrôle d'autorisation de la session du 03/12)"
+  "tiktok_status": "rattrapage TikTok prévu le 2026-12-09 18:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
  },
  {
   "date": "2026-12-08",
@@ -407,6 +426,6 @@
   "music_variant": 5,
   "buffer_id": "6b12b9fab4aacbb22058b41e",
   "story_buffer_id": "6b12ba0189e9db00187d453e",
-  "tiktok_status": "non programmé (publication TikTok refusée par le contrôle d'autorisation de la session du 04/12)"
+  "tiktok_status": "rattrapage TikTok prévu le 2026-12-10 15:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
  }
 ]

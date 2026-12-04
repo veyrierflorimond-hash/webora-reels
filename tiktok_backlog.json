@@ -1,0 +1,25 @@
+{
+ "note": "Rattrapage TikTok demandé par Florimond le 04/12/2026 : 13 anciens Reels à 15:00 et 18:00 chaque jour. Texte = la description Instagram du même Reel (Buffer). Les 8 premiers sont programmés ; ceux-ci restent à programmer dès qu'il y a de la place (10 posts max par canal).",
+ "pending": [
+  {
+   "video": "videos/2026-11-28_questions_repetees.mp4",
+   "due": "2026-12-08T15:00:00+01:00"
+  },
+  {
+   "video": "videos/2026-11-29_instagram_suffit.mp4",
+   "due": "2026-12-08T18:00:00+01:00"
+  },
+  {
+   "video": "videos/2026-12-02_devis_compare.mp4",
+   "due": "2026-12-09T15:00:00+01:00"
+  },
+  {
+   "video": "videos/2026-12-07_fiche_sans_site.mp4",
+   "due": "2026-12-09T18:00:00+01:00"
+  },
+  {
+   "video": "videos/2026-12-08_conges_fetes.mp4",
+   "due": "2026-12-10T15:00:00+01:00"
+  }
+ ]
+}
