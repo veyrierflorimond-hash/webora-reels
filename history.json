@@ -240,7 +240,8 @@
   ],
   "music_variant": 2,
   "status": "déplacé du 28/11 au lun. 30/11 ; story retirée",
-  "tiktok_status": "rattrapage TikTok prévu le 2026-12-08 15:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
+  "tiktok_buffer_id": "6b144802b4760ec00efb6159",
+  "tiktok_at": "2026-12-08 15:00"
  },
  {
   "date": "2026-11-28",
@@ -272,7 +273,8 @@
   "buffer_id": "6b0de6dd2128b55f67253892",
   "story_buffer_id": "6b0de6f249dd3e89407f6405",
   "metricool_id_retire": 441855828,
-  "tiktok_status": "rattrapage TikTok prévu le 2026-12-08 18:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
+  "tiktok_buffer_id": "6b1448021c202fc1dc077ba8",
+  "tiktok_at": "2026-12-08 18:00"
  },
  {
   "date": "2026-11-29",
@@ -303,7 +305,8 @@
   "story_buffer_id": "6b0de6f32985a8970760504c",
   "metricool_id_retire": 443087710,
   "status": "migré sur Buffer le 30/11 (Reel 10:00 + story 12:30), Metricool passé en brouillon",
-  "tiktok_status": "rattrapage TikTok prévu le 2026-12-09 15:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
+  "tiktok_buffer_id": "6b1448031835e1e9e9cb6bc0",
+  "tiktok_at": "2026-12-09 15:00"
  },
  {
   "date": "2026-12-03",
@@ -406,7 +409,8 @@
   "music_variant": 8,
   "buffer_id": "6b11689066903f573abc1aac",
   "story_buffer_id": "6b11689750865cf057391e2a",
-  "tiktok_status": "rattrapage TikTok prévu le 2026-12-09 18:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
+  "tiktok_buffer_id": "6b144804917a597feb3ed320",
+  "tiktok_at": "2026-12-09 18:00"
  },
  {
   "date": "2026-12-08",
@@ -446,6 +450,7 @@
   "music_variant": 10,
   "buffer_id": "6b140b66a0f36ef161daef7a",
   "story_buffer_id": "6b140b722a341611cd5a785e",
-  "tiktok_status": "non programmé : publication TikTok refusée par le contrôle d'autorisations de la tâche planifiée (05/12)"
+  "tiktok_buffer_id": "6b1448011c202fc1dc077b4a",
+  "tiktok_at": "2026-12-09 10:00"
  }
 ]
