@@ -1,0 +1,11 @@
+{"scenes": [
+ {"type": "hook", "lines": ["Elle habite", "à *deux rues*", "de chez", "toi."], "voice": "../work/2026-12-09/v0.wav"},
+ {"type": "search", "lines": ["Elle cherche", "sur *Google* :"], "query": "onglerie près de moi",
+  "cards": [{"at": 2.8, "name": "Nail Studio Léa", "url": "www.nailstudio-lea.fr", "rating": "4,8 · 41 avis"},
+            {"at": 3.15, "name": "Institut Belle Main", "url": "www.institut-bellemain.fr", "rating": "4,7 · 29 avis"}],
+  "ghost_at": 4.3, "voice": "../work/2026-12-09/v1.wav"},
+ {"type": "statement", "bg": "dark", "lines": ["Elle réserve", "chez une", "*autre*."], "pill": "Sans savoir que tu existes.", "voice": "../work/2026-12-09/v2.wav"},
+ {"type": "solution", "title": "Avec ton *site* :", "checks": ["Visible sur Google", "Tes poses en photos", "Demande de RDV 24h/24"],
+  "notif": {"at": 5.1, "title": "Nouvelle demande de RDV", "body": "Envoyée depuis ton site"}, "voice": "../work/2026-12-09/v3.wav"},
+ {"type": "cta", "lines": ["Ta prochaine", "cliente est", "*juste à côté*."], "voice": "../work/2026-12-09/v4.wav"}
+]}
