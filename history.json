@@ -430,7 +430,8 @@
   "music_variant": 5,
   "buffer_id": "6b12b9fab4aacbb22058b41e",
   "story_buffer_id": "6b12ba0189e9db00187d453e",
-  "tiktok_status": "rattrapage TikTok prévu le 2026-12-10 15:00 (à programmer quand une place se libère, voir tiktok_backlog.json)"
+  "tiktok_buffer_id": "6b15996e53f3e69d92d30eb3",
+  "tiktok_at": "2026-12-10 15:00"
  },
  {
   "date": "2026-12-09",
@@ -471,7 +472,8 @@
   "music_variant": 4,
   "buffer_id": "6b155cf0b4760ec00e7ecb50",
   "story_buffer_id": "6b155cfb1835e1e9e94f4260",
-  "tiktok_buffer_id": null,
-  "tiktok_note": "Publication TikTok refusée par la session (autorisation) le 06/12 : à programmer"
+  "tiktok_buffer_id": "6b15996d0b3f568c37c27e86",
+  "tiktok_note": "Publication TikTok refusée par la session (autorisation) le 06/12 : à programmer",
+  "tiktok_at": "2026-12-10 10:00"
  }
 ]

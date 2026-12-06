@@ -1,9 +1,5 @@
 {
  "note": "Rattrapage TikTok demandé par Florimond le 04/12/2026 : 13 anciens Reels à 15:00 et 18:00 chaque jour. Texte = la description Instagram du même Reel (Buffer). Les 8 premiers sont programmés ; ceux-ci restent à programmer dès qu'il y a de la place (10 posts max par canal).",
- "pending": [
-  {
-   "video": "videos/2026-12-08_conges_fetes.mp4",
-   "due": "2026-12-10T15:00:00+01:00"
-  }
- ]
+ "pending": [],
+ "done": "Rattrapage terminé le 06/12/2026 : les 13 Reels sont programmés sur TikTok."
 }
