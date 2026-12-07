@@ -475,5 +475,22 @@
   "tiktok_buffer_id": "6b15996d0b3f568c37c27e86",
   "tiktok_note": "Publication TikTok refusée par la session (autorisation) le 06/12 : à programmer",
   "tiktok_at": "2026-12-10 10:00"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "camion_google",
+  "audience": "batiment",
+  "topic": "Il a vu ton camion, il a appelé un autre : ton nom est écrit sur ton camion garé devant le chantier, le voisin le tape le soir sur Google, ne trouve ni site ni photos, seulement les concurrents, et les appelle ; avec un site ton nom mène à tes chantiers, tes services et une demande de devis",
+  "hook": "Il a vu ton camion. Il a appelé un autre.",
+  "video": "videos/2026-12-11_camion_google.mp4",
+  "buffer_id": null,
+  "interfaces": [
+   "hook",
+   "statement",
+   "search",
+   "solution",
+   "cta"
+  ],
+  "format": "reel"
  }
 ]

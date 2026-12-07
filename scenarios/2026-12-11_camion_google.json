@@ -1,0 +1,11 @@
+{"scenes": [
+ {"type": "hook", "lines": ["Il a vu", "ton camion.", "Il a appelé", "*un autre*."], "voice": "../work/2026-12-11/v0.wav"},
+ {"type": "statement", "bg": "dark", "lines": ["Ton nom", "est écrit", "sur ton *camion*."], "pill": "Il le note.", "voice": "../work/2026-12-11/v1.wav"},
+ {"type": "search", "lines": ["Le soir, il tape", "ton nom sur *Google* :"], "query": "Durand Électricité",
+  "cards": [{"at": 1.6, "name": "Électricité Bernard", "url": "www.electricite-bernard.fr", "rating": "4,8 · 34 avis"},
+            {"at": 1.95, "name": "Martin Élec", "url": "www.martin-elec.fr", "rating": "4,7 · 21 avis"}],
+  "ghost_at": 2.4, "voice": "../work/2026-12-11/v2.wav"},
+ {"type": "solution", "checks": ["Ton nom trouvé sur Google", "Tes chantiers en photos", "Tous tes services"],
+  "notif": {"at": 4.1, "title": "Nouvelle demande de devis", "body": "Rénovation électrique"}, "voice": "../work/2026-12-11/v3.wav"},
+ {"type": "cta", "lines": ["Ton camion", "fait ta pub.", "Ton *site*, le reste."], "voice": "../work/2026-12-11/v4.wav"}
+]}
