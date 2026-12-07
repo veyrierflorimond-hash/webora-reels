@@ -483,7 +483,7 @@
   "topic": "Il a vu ton camion, il a appelé un autre : ton nom est écrit sur ton camion garé devant le chantier, le voisin le tape le soir sur Google, ne trouve ni site ni photos, seulement les concurrents, et les appelle ; avec un site ton nom mène à tes chantiers, tes services et une demande de devis",
   "hook": "Il a vu ton camion. Il a appelé un autre.",
   "video": "videos/2026-12-11_camion_google.mp4",
-  "buffer_id": null,
+  "buffer_id": "6b16ae82bdbc5be186d26fc7",
   "interfaces": [
    "hook",
    "statement",
@@ -491,6 +491,8 @@
    "solution",
    "cta"
   ],
-  "format": "reel"
+  "format": "reel",
+  "story_buffer_id": "6b16ae8b8c7ac14f0dcb6506",
+  "tiktok_buffer_id": "6b16ae8c0ca02bf033a21321"
  }
 ]
