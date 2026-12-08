@@ -510,6 +510,9 @@
    "site",
    "cta"
   ],
-  "music_variant": 3
+  "music_variant": 3,
+  "buffer_id": "6b17ffd08f612b1e7b6acb9a",
+  "story_buffer_id": "6b17ffdbd5fd0a7c529fa088",
+  "status": "Reel 10:00 + story 12:30 programmés sur Buffer ; TikTok non programmé (action refusée par le contrôle d'autorisations de la tâche)"
  }
 ]
