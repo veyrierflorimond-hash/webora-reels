@@ -494,5 +494,22 @@
   "format": "reel",
   "story_buffer_id": "6b16ae8b8c7ac14f0dcb6506",
   "tiktok_buffer_id": "6b16ae8c0ca02bf033a21321"
+ },
+ {
+  "date": "2026-12-12",
+  "format": "reel",
+  "slug": "coiffeur_ouvert",
+  "audience": "beaute",
+  "topic": "Ton salon était ouvert mais elle ne le savait pas : samedi matin une cliente cherche « coiffeur ouvert samedi », voit deux salons avec leurs horaires mais pas toi, t'écrit sur Instagram pendant que tu es avec une cliente et réserve ailleurs ; avec un site tes horaires, prestations et réalisations sont sur Google et elle demande son RDV en un clic",
+  "hook": "Ton salon était ouvert. Elle ne le savait pas.",
+  "video": "videos/2026-12-12_coiffeur_ouvert.mp4",
+  "interfaces": [
+   "hook",
+   "search",
+   "chat",
+   "site",
+   "cta"
+  ],
+  "music_variant": 3
  }
 ]
