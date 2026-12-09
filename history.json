@@ -513,7 +513,8 @@
   "music_variant": 3,
   "buffer_id": "6b17ffd08f612b1e7b6acb9a",
   "story_buffer_id": "6b17ffdbd5fd0a7c529fa088",
-  "status": "Reel 10:00 + story 12:30 programmés sur Buffer ; TikTok non programmé (action refusée par le contrôle d'autorisations de la tâche)"
+  "status": "Reel 10:00 + story 12:30 programmés sur Buffer ; TikTok non programmé (action refusée par le contrôle d'autorisations de la tâche)",
+  "tiktok_buffer_id": "6b195180dbd5153a0d8fcef5"
  },
  {
   "date": "2026-12-13",
@@ -522,13 +523,15 @@
   "topic": "Zone d'intervention invisible : le client qui habite à côté ne te trouve pas sur Google",
   "hook": "Il vit à 10 minutes. Il ne t'a jamais trouvé.",
   "video": "videos/2026-12-13_client_a_cote.mp4",
-  "buffer_id": null,
+  "buffer_id": "6b19516c0364404755e24ac8",
   "interfaces": [
    "hook",
    "statement",
    "search",
    "compare",
    "cta"
-  ]
+  ],
+  "story_buffer_id": "6b195175adeb549163f03874",
+  "tiktok_buffer_id": "6b195176adeb549163f039f1"
  }
 ]
