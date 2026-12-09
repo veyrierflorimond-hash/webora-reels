@@ -7,6 +7,10 @@
     "duree_s": 63,
     "uploadId": "b512361a-2234-4bc2-912a-4341d2a518ba",
     "postId": "57706859-d8c7-4043-88bf-dc4d0619b768",
-    "status": "draft"
+    "status": "scheduled",
+    "revision": "cadbd6d5-cedc9ad4-ef4ecc29",
+    "valide_par_florimond": true,
+    "youtube_publicationId": "3a298e4a-45fa-4679-9108-0384b91abe4b",
+    "youtube": "done"
   }
 ]

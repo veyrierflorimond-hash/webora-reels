@@ -108,17 +108,38 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
 - Un seul message (SendUserMessage) : pour chaque vidéo, le numéro, la date de publication, le sujet, la durée, et la
   description ; puis envoyer les MP4 (SendUserFile). Terminer par : « Réponds "ok pour tout", ou "ok sauf 2, 5" pour que
   je refasse certaines vidéos. Tant que tu n'as pas répondu, rien n'est publié. »
-- Quand il valide : `vidiq_social_post_publish` pour chaque brouillon validé (avec sa `revision`), puis vérifier le
-  résultat de chaque destination. Mettre `status: "scheduled"` dans `history.json`, commit + push.
+- Quand il valide : `vidiq_social_post_publish` pour chaque brouillon validé (avec sa `revision`) en passant
+  `publicationIds` = **seulement les destinations TikTok et Instagram**, puis vérifier le résultat de chaque destination.
+  **YouTube n'est pas publié ici** : le forfait gratuit vidIQ n'autorise que **3 envois YouTube par jour** (remis à zéro
+  à minuit heure du Pacifique, soit 9:00 à Paris). Exception : la vidéo du jour même ou du lendemain peut partir tout de
+  suite si le quota le permet. Les autres envois YouTube sont faits par la tâche quotidienne (§11).
+  Dans `history.json` : `status: "scheduled"`, `valide_par_florimond: true`, `youtube_publicationId`,
+  `revision` (celle du brouillon validé) et `youtube: "pending"` (ou `"done"` s'il est parti). Commit + push.
 - S'il refuse une vidéo : la refaire (nouveau sujet ou correction demandée), nouveau brouillon, nouvelle validation.
 
 ## 9. history.json
 
-Une entrée par vidéo : `{"date", "slug", "sujet", "type", "duree_s", "uploadId", "postId", "status"}`
-(`status` : `draft` puis `scheduled`). Supprimer du dépôt les MP4 de plus de 14 jours (déjà publiés) pour garder le
+Une entrée par vidéo : `{"date", "slug", "sujet", "type", "duree_s", "uploadId", "postId", "revision", "status",
+"valide_par_florimond", "youtube_publicationId", "youtube"}` (`status` : `draft` puis `scheduled` ; `youtube` :
+`pending` puis `done`). Supprimer du dépôt les MP4 de plus de 14 jours (déjà publiés) pour garder le
 dépôt léger.
 
 ## 10. En cas de problème
 
 Si une étape échoue deux fois (voix, images, rendu, import vidIQ), ne pas insister : finir les autres vidéos et dire
 précisément à Florimond ce qui bloque et pour quelle date.
+
+## 11. Tâche quotidienne « YouTube du jour » (chaque matin vers 10:00)
+
+1. Cloner le dépôt, lire `history.json`.
+2. Pour chaque entrée avec `valide_par_florimond: true`, `youtube: "pending"` et `date` = aujourd'hui (puis, s'il reste
+   du quota, les dates déjà passées ou de demain, 3 envois maximum par jour) : `vidiq_social_post_publish` avec le
+   `postId`, la `revision` enregistrée et `publicationIds: [youtube_publicationId]`. Florimond a déjà validé ce brouillon
+   le dimanche : c'est son accord, il n'y a rien à lui redemander.
+   - Si la date de publication du brouillon est déjà passée, ou si le brouillon a changé (révision refusée), mettre
+     d'abord l'heure à jour avec `vidiq_social_post_draft_update` (aujourd'hui 18:30, `replaceScheduled` si demandé)
+     sans toucher au contenu, puis publier avec la nouvelle révision.
+3. `vidiq_social_post_status` pour vérifier, puis `youtube: "done"` dans `history.json`, commit + push.
+4. Ne rien envoyer à Florimond si tout va bien. S'il y a un problème (compte YouTube déconnecté, quota dépassé,
+   échec), lui écrire un message court qui dit quelle vidéo n'est pas partie sur YouTube et pourquoi.
+5. Ne jamais publier une entrée sans `valide_par_florimond: true`.
