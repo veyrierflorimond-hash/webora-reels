@@ -1,0 +1,14 @@
+{"scenes": [
+ {"type": "hook", "lines": ["Il vit", "à *10 minutes*.", "Il ne t'a jamais", "trouvé."], "voice": "../work/2026-12-13/v0.wav"},
+ {"type": "statement", "bg": "dark", "lines": ["Tu bosses", "dans tout", "le *secteur*."], "pill": "Lui, il l'ignore.", "voice": "../work/2026-12-13/v1.wav"},
+ {"type": "search", "lines": ["Il cherche", "dans sa *commune* :"], "query": "artisan près de chez moi",
+  "cards": [{"at": 2.5, "name": "Rénovation Bernard", "url": "www.renovation-bernard.fr", "rating": "4,7 · 28 avis"},
+            {"at": 2.8, "name": "Martin Services", "url": "www.martin-services.fr", "rating": "4,6 · 19 avis"}],
+  "ghost_at": 3.4, "voice": "../work/2026-12-13/v2.wav"},
+ {"type": "compare", "lines": ["Avec un *site* :"], "left_title": "Sans site", "right_title": "Avec un site",
+  "rows": [{"at": 1.5, "left": "Zone inconnue", "right": "Tes villes affichées"},
+           {"at": 2.9, "left": "Pas de photos", "right": "Tes réalisations"},
+           {"at": 4.3, "left": "Il appelle ailleurs", "right": "Il demande un devis"}],
+  "voice": "../work/2026-12-13/v3.wav"},
+ {"type": "cta", "lines": ["Ne rate plus", "les clients", "*d'à côté*."], "voice": "../work/2026-12-13/v4.wav"}
+]}
