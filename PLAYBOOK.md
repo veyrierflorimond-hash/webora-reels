@@ -109,6 +109,7 @@ Texte à l'écran : ≤ 6 mots par ligne, phrases courtes, tutoiement. La voix p
 ## 5. Écrire le scénario et construire la vidéo
 
 Écrire `scenarios/<date>_<slug>.json` (format complet en tête de `engine/build_reel.py`).
+Dans chaque scène, ajouter `"say": "<texte exact de la voix>"` (ignoré par le moteur) pour pouvoir régénérer la voix plus tard.
 **Synchronisation** : les champs `at` sont en secondes réelles depuis le début de la scène ;
 la voix commence à 0,1 s ⇒ `at = 0.1 + start_ms/1000` du mot visé
 (ex. les 3 appels manqués sur « une fois / deux fois / trois fois », la carte « Introuvable » sur le mot).

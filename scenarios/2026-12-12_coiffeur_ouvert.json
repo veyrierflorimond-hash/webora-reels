@@ -8,7 +8,8 @@
     "Elle ne",
     "le savait pas."
    ],
-   "voice": "../work/2026-12-12/el/v0.wav"
+   "voice": "../work/2026-12-12/el/v0.wav",
+   "say": "Ton salon était ouvert. Elle ne le savait pas."
   },
   {
    "type": "search",
@@ -32,7 +33,8 @@
     }
    ],
    "ghost_at": 3.57,
-   "voice": "../work/2026-12-12/el/v1.wav"
+   "voice": "../work/2026-12-12/el/v1.wav",
+   "say": "Samedi matin, elle cherche un coiffeur ouvert. Elle voit deux salons. Toi, nulle part."
   },
   {
    "type": "chat",
@@ -60,7 +62,8 @@
     "at": 3.65,
     "text": "Réservé ailleurs"
    },
-   "voice": "../work/2026-12-12/el/v2.wav"
+   "voice": "../work/2026-12-12/el/v2.wav",
+   "say": "Elle t'écrit sur Instagram, mais tu es avec une cliente. Elle réserve ailleurs."
   },
   {
    "type": "site",
@@ -83,7 +86,8 @@
     "title": "Nouvelle demande de RDV",
     "body": "Samedi matin · coupe"
    },
-   "voice": "../work/2026-12-12/el/v3.wav"
+   "voice": "../work/2026-12-12/el/v3.wav",
+   "say": "Avec un site, tes horaires, tes prestations et tes réalisations sont sur Google. Elle demande son rendez-vous en un clic."
   },
   {
    "type": "cta",
@@ -92,7 +96,8 @@
     "mérite d'être",
     "*trouvé*."
    ],
-   "voice": "../work/2026-12-12/el/v4.wav"
+   "voice": "../work/2026-12-12/el/v4.wav",
+   "say": "Ton salon mérite d'être trouvé. Envoie-moi un message pour qu'on discute de ton projet !"
   }
  ]
 }

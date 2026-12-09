@@ -8,7 +8,8 @@
     "Il a appelé",
     "*un autre*."
    ],
-   "voice": "../work/2026-12-11/el/v0.wav"
+   "voice": "../work/2026-12-11/el/v0.wav",
+   "say": "Il a vu ton camion. Il a appelé un autre."
   },
   {
    "type": "statement",
@@ -19,7 +20,8 @@
     "sur ton *camion*."
    ],
    "pill": "Il le note.",
-   "voice": "../work/2026-12-11/el/v1.wav"
+   "voice": "../work/2026-12-11/el/v1.wav",
+   "say": "Ton nom est écrit sur ton camion, garé devant le chantier. Il le note."
   },
   {
    "type": "search",
@@ -43,7 +45,8 @@
     }
    ],
    "ghost_at": 2.29,
-   "voice": "../work/2026-12-11/el/v2.wav"
+   "voice": "../work/2026-12-11/el/v2.wav",
+   "say": "Le soir, il tape ton nom sur Google. Pas de site, pas de photos. Juste les autres."
   },
   {
    "type": "solution",
@@ -57,7 +60,8 @@
     "title": "Nouvelle demande de devis",
     "body": "Rénovation électrique"
    },
-   "voice": "../work/2026-12-11/el/v3.wav"
+   "voice": "../work/2026-12-11/el/v3.wav",
+   "say": "Avec un site, il trouve ton nom, tes chantiers et tes services. Et il te demande un devis."
   },
   {
    "type": "cta",
@@ -66,7 +70,8 @@
     "fait ta pub.",
     "Ton *site*, le reste."
    ],
-   "voice": "../work/2026-12-11/el/v4.wav"
+   "voice": "../work/2026-12-11/el/v4.wav",
+   "say": "Ton camion fait ta pub. Ton site fait le reste. Envoie-moi un message pour qu'on discute de ton projet !"
   }
  ]
 }

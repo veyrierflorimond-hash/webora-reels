@@ -7,7 +7,8 @@
     "pas que tu",
     "faisais *ça*."
    ],
-   "voice": "../work/2026-12-10/el/v0.wav"
+   "voice": "../work/2026-12-10/el/v0.wav",
+   "say": "Il ne savait pas que tu faisais ça."
   },
   {
    "type": "chat",
@@ -40,7 +41,8 @@
     "at": 4.28,
     "text": "Chantier perdu"
    },
-   "voice": "../work/2026-12-10/el/v1.wav"
+   "voice": "../work/2026-12-10/el/v1.wav",
+   "say": "Ton ancien client t'écrit. Il a refait sa salle de bain, mais avec un autre artisan."
   },
   {
    "type": "compare",
@@ -67,7 +69,8 @@
      "right": "Il t'appelle, toi"
     }
    ],
-   "voice": "../work/2026-12-10/el/v2.wav"
+   "voice": "../work/2026-12-10/el/v2.wav",
+   "say": "Sans site, tes clients ne voient qu'une partie de ton travail. Avec un site, ils découvrent tout ce que tu proposes."
   },
   {
    "type": "site",
@@ -90,7 +93,8 @@
     "title": "Nouvelle demande de devis",
     "body": "Rénovation salle de bain"
    },
-   "voice": "../work/2026-12-10/el/v3.wav"
+   "voice": "../work/2026-12-10/el/v3.wav",
+   "say": "Tes services et tes réalisations sont en ligne, et ils te demandent un devis en un clic."
   },
   {
    "type": "cta",
@@ -99,7 +103,8 @@
     "ce que tu",
     "sais faire."
    ],
-   "voice": "../work/2026-12-10/el/v4.wav"
+   "voice": "../work/2026-12-10/el/v4.wav",
+   "say": "Montre tout ce que tu sais faire. Envoie-moi un message pour qu'on discute de ton projet !"
   }
  ]
 }

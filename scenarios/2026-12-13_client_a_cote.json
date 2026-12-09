@@ -8,7 +8,8 @@
     "Il ne t'a jamais",
     "trouvé."
    ],
-   "voice": "../work/2026-12-13/el/v0.wav"
+   "voice": "../work/2026-12-13/el/v0.wav",
+   "say": "Il vit à dix minutes. Il ne t'a jamais trouvé."
   },
   {
    "type": "statement",
@@ -19,7 +20,8 @@
     "le *secteur*."
    ],
    "pill": "Lui, il l'ignore.",
-   "voice": "../work/2026-12-13/el/v1.wav"
+   "voice": "../work/2026-12-13/el/v1.wav",
+   "say": "Tu travailles dans tout le secteur. Mais lui, il ne le sait pas."
   },
   {
    "type": "search",
@@ -43,7 +45,8 @@
     }
    ],
    "ghost_at": 3.3,
-   "voice": "../work/2026-12-13/el/v2.wav"
+   "voice": "../work/2026-12-13/el/v2.wav",
+   "say": "Il cherche un artisan dans sa commune. Google lui montre les autres."
   },
   {
    "type": "compare",
@@ -69,7 +72,8 @@
      "right": "Il demande un devis"
     }
    ],
-   "voice": "../work/2026-12-13/el/v3.wav"
+   "voice": "../work/2026-12-13/el/v3.wav",
+   "say": "Avec un site, il voit les villes où tu te déplaces, tes réalisations, et il te demande un devis."
   },
   {
    "type": "cta",
@@ -78,7 +82,8 @@
     "les clients",
     "*d'à côté*."
    ],
-   "voice": "../work/2026-12-13/el/v4.wav"
+   "voice": "../work/2026-12-13/el/v4.wav",
+   "say": "Ne rate plus les clients d'à côté. Envoie-moi un message pour qu'on discute de ton projet !"
   }
  ]
 }
