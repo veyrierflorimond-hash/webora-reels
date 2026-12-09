@@ -522,7 +522,7 @@
   "audience": "tous",
   "topic": "Zone d'intervention invisible : le client qui habite à côté ne te trouve pas sur Google",
   "hook": "Il vit à 10 minutes. Il ne t'a jamais trouvé.",
-  "video": "videos/2026-12-13_client_a_cote.mp4",
+  "video": "videos/2026-12-13_client_a_cote_flo.mp4",
   "buffer_id": "6b19516c0364404755e24ac8",
   "interfaces": [
    "hook",
@@ -532,6 +532,7 @@
    "cta"
   ],
   "story_buffer_id": "6b195175adeb549163f03874",
-  "tiktok_buffer_id": "6b195176adeb549163f039f1"
+  "tiktok_buffer_id": "6b195176adeb549163f039f1",
+  "voice": "elevenlabs:3mmkJpdLC82UM9M3nzwh"
  }
 ]

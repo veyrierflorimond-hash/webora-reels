@@ -12,7 +12,7 @@ de bout en bout. Langue des contenus : **français, tutoiement**.
 | Publication | **Buffer** (connecteur Buffer) : organisation « My organization » id **`6b0de5ae885702045e94e231`**, canal Instagram @webora.agence id **`6b0de65a8541f09ecbfccd5a`**, fuseau **Europe/Paris**. Formule gratuite : 3 canaux maximum et **10 posts programmés au maximum en même temps par canal** (Instagram : un jour = Reel + story = 2 posts). canal **TikTok** webora.agence id **`6b10a0758541f09ecb24c5ac`** (branché le 02/12/2026) : le Reel y part aussi à 10:00 (section 7, 5 bis). Les stories TikTok, c'est Florimond qui s'en occupe lui-même |
 | Metricool | brand / blogId **8213553** : ne sert plus qu'aux **statistiques** (revue du lundi), plus aucune programmation |
 | Dépôt | `veyrierflorimond-hash/webora-reels` (public) — vidéos servies via `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/<chemin>` |
-| Voix | Speko, clone **« Webora - voix IA dynamique »**, fournisseur `cartesia`, voice id **`0d3527fd-ceda-4a51-98d4-1849a3358d02`** |
+| Voix | **Voix de Florimond clonée sur ElevenLabs** (depuis le 09/12/2026, décidé par Florimond ; Speko n'est plus utilisé) : « Flo - voix masculine claire et dynamique » (clone professionnel), voice id **`3mmkJpdLC82UM9M3nzwh`**, modèle **`eleven_multilingual_v2`** |
 | Couleurs | bleu pétrole `#04485B`, turquoise `#26B6C4`, blanc cassé `#F7F8F2` (déjà dans le moteur) |
 | Rythme | **chaque jour, 7 jours sur 7** (week-end compris) : **un Reel à 10:00** + **la même vidéo en story à 12:30** (heure de Paris). Pas de carrousel (décidé par Florimond le 30/11/2026 avec le passage à Buffer) |
 
@@ -86,26 +86,25 @@ Les `at` se synchronisent sur les mots comme ailleurs. `site` peut remplacer `so
 `compare` peut remplacer `statement` ou `solution`. Garder toujours `hook` au début et `cta` à la fin.
 Texte à l'écran : ≤ 6 mots par ligne, phrases courtes, tutoiement. La voix peut dire plus que l'écran.
 
-## 4. Générer et vérifier la voix (Speko)
+## 4. Générer et vérifier la voix (ElevenLabs, voix de Florimond)
 
-Pour **chaque scène**, une phrase de voix :
-
-```
-audio_synthesize body = {
-  "text": "<phrase>",
-  "intent": {"language": "fr", "optimizeFor": "accuracy"},
-  "voice": "0d3527fd-ceda-4a51-98d4-1849a3358d02",
-  "constraints": {"allowedProviders": {"tts": ["cartesia"]}}
-}
-```
-
-- Le résultat donne un chemin local du WAV : le **copier** dans `work/<date>/v<n>.wav`.
-- **Vérifier chaque phrase** avec `audio_transcribe` (url = le lien de téléchargement renvoyé, `language: fr`).
-  Pour les scènes à synchroniser (`phone`, `search`), ajouter `word_timestamps: true`.
-- Si un mot diffère (hors homophones : site/cite, sois/soit, pose/pause), **reformuler et régénérer**
-  (ex. « en plein soin » était entendu « en plein sommeil » → « pendant tes soins »).
-- Pour éviter les « r » et liaisons avalées, préférer des phrases courtes ; « Le lien est en bio » plutôt que « Lien en bio ».
-- Vérifier le crédit avec `credits_balance_get` ; s'il passe sous 0,50 $, prévenir l'utilisateur.
+1. `creative_create_flow` (nom : « Webora Reel <date> <slug> ») : toutes les phrases du Reel vont sur ce flow.
+2. Pour **chaque scène**, une phrase : `creative_generate_speech` avec `flow_id`, `model_id: "eleven_multilingual_v2"`,
+   `voice_id: "3mmkJpdLC82UM9M3nzwh"`, `prompt: "<phrase>"`, **`generations_count: 1`** (jamais 2 : ça double le coût).
+   Ne jamais relancer un appel pour « réessayer » : chaque appel est facturé.
+3. `creative_get_flow_run_status` (flow_id + session_ids) jusqu'à `all_completed` : chaque génération donne une URL
+   `media[].url` (mp3) et le minutage de chaque mot (`words[].start` en secondes) → sert à la synchro (`at = 0.1 + start`).
+4. Télécharger : `curl -sS -o work/<date>/el/v<n>.mp3 "<media url>"` (domaine `elevenlabsusercontent.com` autorisé
+   par Florimond le 09/12/2026), puis `ffmpeg -i v<n>.mp3 -ar 24000 -ac 1 v<n>.wav` ; le scénario pointe sur les `.wav`.
+5. **Vérifier chaque phrase par une vraie retranscription** : `creative_attach_reference_file` (flow_id, url = l'URL mp3)
+   → `creative_transcribe_audio` (`model_id: "eleven_scribe_v1"`, `connect_from: [<node_id renvoyé>]`) → lire `transcripts[].text`.
+   ⚠️ Ne pas brancher la retranscription directement sur le nœud de génération : elle renvoie alors le texte demandé
+   (coût 0) et ne vérifie rien. Une vraie retranscription coûte quelques crédits.
+6. Si un mot diffère (hors homophones : site/cite, il voit/ils voient, rate/ratent, pose/pause), **reformuler et régénérer**
+   (2 essais maximum, sinon ne rien programmer et prévenir).
+7. Phrases courtes ; « Le lien est en bio » plutôt que « Lien en bio ».
+8. Crédits : `account_get_usage` (caractères restants = `character_limit − character_count`). Un Reel ≈ 350 caractères
+   de voix + ≈ 110 de retranscription. S'il reste moins de 3 000 caractères, prévenir l'utilisateur.
 
 ## 5. Écrire le scénario et construire la vidéo
 
