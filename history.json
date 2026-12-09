@@ -461,7 +461,7 @@
   "audience": "tous",
   "topic": "Ton ancien client ne savait pas que tu faisais ça : il t'écrit qu'il a refait sa salle de bain avec un autre artisan ; sans site tes clients ne connaissent qu'une partie de ton travail, avec un site ils voient tous tes services et réalisations et te demandent un devis",
   "hook": "Il ne savait pas que tu faisais ça.",
-  "video": "videos/2026-12-10_services_inconnus.mp4",
+  "video": "videos/2026-12-10_services_inconnus_flo.mp4",
   "interfaces": [
    "hook",
    "chat",
@@ -474,7 +474,8 @@
   "story_buffer_id": "6b155cfb1835e1e9e94f4260",
   "tiktok_buffer_id": "6b15996d0b3f568c37c27e86",
   "tiktok_note": "Publication TikTok refusée par la session (autorisation) le 06/12 : à programmer",
-  "tiktok_at": "2026-12-10 10:00"
+  "tiktok_at": "2026-12-10 10:00",
+  "voice": "elevenlabs:3mmkJpdLC82UM9M3nzwh"
  },
  {
   "date": "2026-12-11",
@@ -482,7 +483,7 @@
   "audience": "batiment",
   "topic": "Il a vu ton camion, il a appelé un autre : ton nom est écrit sur ton camion garé devant le chantier, le voisin le tape le soir sur Google, ne trouve ni site ni photos, seulement les concurrents, et les appelle ; avec un site ton nom mène à tes chantiers, tes services et une demande de devis",
   "hook": "Il a vu ton camion. Il a appelé un autre.",
-  "video": "videos/2026-12-11_camion_google.mp4",
+  "video": "videos/2026-12-11_camion_google_flo.mp4",
   "buffer_id": "6b16ae82bdbc5be186d26fc7",
   "interfaces": [
    "hook",
@@ -493,7 +494,8 @@
   ],
   "format": "reel",
   "story_buffer_id": "6b16ae8b8c7ac14f0dcb6506",
-  "tiktok_buffer_id": "6b16ae8c0ca02bf033a21321"
+  "tiktok_buffer_id": "6b16ae8c0ca02bf033a21321",
+  "voice": "elevenlabs:3mmkJpdLC82UM9M3nzwh"
  },
  {
   "date": "2026-12-12",
@@ -502,7 +504,7 @@
   "audience": "beaute",
   "topic": "Ton salon était ouvert mais elle ne le savait pas : samedi matin une cliente cherche « coiffeur ouvert samedi », voit deux salons avec leurs horaires mais pas toi, t'écrit sur Instagram pendant que tu es avec une cliente et réserve ailleurs ; avec un site tes horaires, prestations et réalisations sont sur Google et elle demande son RDV en un clic",
   "hook": "Ton salon était ouvert. Elle ne le savait pas.",
-  "video": "videos/2026-12-12_coiffeur_ouvert.mp4",
+  "video": "videos/2026-12-12_coiffeur_ouvert_flo.mp4",
   "interfaces": [
    "hook",
    "search",
@@ -514,7 +516,8 @@
   "buffer_id": "6b17ffd08f612b1e7b6acb9a",
   "story_buffer_id": "6b17ffdbd5fd0a7c529fa088",
   "status": "Reel 10:00 + story 12:30 programmés sur Buffer ; TikTok non programmé (action refusée par le contrôle d'autorisations de la tâche)",
-  "tiktok_buffer_id": "6b195180dbd5153a0d8fcef5"
+  "tiktok_buffer_id": "6b195180dbd5153a0d8fcef5",
+  "voice": "elevenlabs:3mmkJpdLC82UM9M3nzwh"
  },
  {
   "date": "2026-12-13",

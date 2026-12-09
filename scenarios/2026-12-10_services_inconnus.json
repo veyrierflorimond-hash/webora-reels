@@ -1,19 +1,105 @@
-{"scenes": [
- {"type": "hook", "lines": ["Il ne savait", "pas que tu", "faisais *ça*."], "voice": "../work/2026-12-10/v0.wav"},
- {"type": "chat", "lines": ["Ton ancien client", "t'*écrit* :"], "contact": "Ancien client", "status": "en ligne",
-  "messages": [{"at": 1.0, "text": "Bonjour ! Petite nouvelle :"},
-               {"at": 1.8, "text": "on a refait la salle de bain !"},
-               {"at": 2.7, "from": "moi", "text": "Super ! Avec qui ?"},
-               {"at": 3.7, "text": "Un autre artisan, je savais pas que vous faisiez ça"}],
-  "alert": {"at": 4.2, "text": "Chantier perdu"}, "voice": "../work/2026-12-10/v1.wav"},
- {"type": "compare", "lines": ["Ce qu'il *sait*", "de ton travail :"], "left_title": "Sans site", "right_title": "Avec un site",
-  "rows": [{"at": 1.4, "left": "Un seul service", "right": "Tous tes services"},
-           {"at": 2.4, "left": "Réalisations cachées", "right": "Réalisations visibles"},
-           {"at": 4.4, "left": "Il demande ailleurs", "right": "Il t'appelle, toi"}],
-  "voice": "../work/2026-12-10/v2.wav"},
- {"type": "site", "lines": ["Avec ton *site*,", "il voit tout :"], "name": "Ton entreprise", "url": "www.ton-entreprise.fr",
-  "tagline": "Plomberie, salle de bain, chauffage", "button": "Demander un devis",
-  "gallery": ["Salle de bain", "Chauffage", "Dépannage"], "click_at": 2.5,
-  "notif": {"at": 2.9, "title": "Nouvelle demande de devis", "body": "Rénovation salle de bain"}, "voice": "../work/2026-12-10/v3.wav"},
- {"type": "cta", "lines": ["Montre *tout*", "ce que tu", "sais faire."], "voice": "../work/2026-12-10/v4.wav"}
-]}
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Il ne savait",
+    "pas que tu",
+    "faisais *ça*."
+   ],
+   "voice": "../work/2026-12-10/el/v0.wav"
+  },
+  {
+   "type": "chat",
+   "lines": [
+    "Ton ancien client",
+    "t'*écrit* :"
+   ],
+   "contact": "Ancien client",
+   "status": "en ligne",
+   "messages": [
+    {
+     "at": 0.94,
+     "text": "Bonjour ! Petite nouvelle :"
+    },
+    {
+     "at": 2.03,
+     "text": "on a refait la salle de bain !"
+    },
+    {
+     "at": 3.15,
+     "from": "moi",
+     "text": "Super ! Avec qui ?"
+    },
+    {
+     "at": 3.72,
+     "text": "Un autre artisan, je savais pas que vous faisiez ça"
+    }
+   ],
+   "alert": {
+    "at": 4.28,
+    "text": "Chantier perdu"
+   },
+   "voice": "../work/2026-12-10/el/v1.wav"
+  },
+  {
+   "type": "compare",
+   "lines": [
+    "Ce qu'il *sait*",
+    "de ton travail :"
+   ],
+   "left_title": "Sans site",
+   "right_title": "Avec un site",
+   "rows": [
+    {
+     "at": 2.1,
+     "left": "Un seul service",
+     "right": "Tous tes services"
+    },
+    {
+     "at": 2.62,
+     "left": "Réalisations cachées",
+     "right": "Réalisations visibles"
+    },
+    {
+     "at": 4.26,
+     "left": "Il demande ailleurs",
+     "right": "Il t'appelle, toi"
+    }
+   ],
+   "voice": "../work/2026-12-10/el/v2.wav"
+  },
+  {
+   "type": "site",
+   "lines": [
+    "Avec ton *site*,",
+    "il voit tout :"
+   ],
+   "name": "Ton entreprise",
+   "url": "www.ton-entreprise.fr",
+   "tagline": "Plomberie, salle de bain, chauffage",
+   "button": "Demander un devis",
+   "gallery": [
+    "Salle de bain",
+    "Chauffage",
+    "Dépannage"
+   ],
+   "click_at": 3.2,
+   "notif": {
+    "at": 3.79,
+    "title": "Nouvelle demande de devis",
+    "body": "Rénovation salle de bain"
+   },
+   "voice": "../work/2026-12-10/el/v3.wav"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Montre *tout*",
+    "ce que tu",
+    "sais faire."
+   ],
+   "voice": "../work/2026-12-10/el/v4.wav"
+  }
+ ]
+}

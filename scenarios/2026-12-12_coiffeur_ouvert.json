@@ -1,17 +1,98 @@
-{"scenes": [
- {"type": "hook", "lines": ["Ton salon", "était *ouvert*.", "Elle ne", "le savait pas."], "voice": "../work/2026-12-12/v0.wav"},
- {"type": "search", "lines": ["Samedi matin,", "elle cherche :"], "query": "coiffeur ouvert samedi",
-  "cards": [{"at": 2.7, "name": "Salon Émilie Coiffure", "url": "www.emilie-coiffure.fr", "rating": "4,8 · 52 avis"},
-            {"at": 3.0, "name": "L'Atelier du Cheveu", "url": "www.atelier-cheveu.fr", "rating": "4,7 · 33 avis"}],
-  "ghost_at": 3.7, "voice": "../work/2026-12-12/v1.wav"},
- {"type": "chat", "lines": ["Elle t'écrit", "sur *Instagram* :"], "contact": "Nouvelle cliente", "status": "en ligne",
-  "messages": [{"at": 0.4, "text": "Bonjour !"},
-               {"at": 0.9, "text": "Vous êtes ouvert ce samedi ?"},
-               {"at": 2.5, "text": "Bon, je vais voir ailleurs."}],
-  "alert": {"at": 3.5, "text": "Réservé ailleurs"}, "voice": "../work/2026-12-12/v2.wav"},
- {"type": "site", "lines": ["Avec ton *site*,", "tout est visible :"], "name": "Ton salon", "url": "www.ton-salon.fr",
-  "tagline": "Coiffure femme, homme, enfant", "button": "Demander un RDV",
-  "gallery": ["Coupes", "Couleurs", "Horaires"], "click_at": 4.6,
-  "notif": {"at": 5.0, "title": "Nouvelle demande de RDV", "body": "Samedi matin · coupe"}, "voice": "../work/2026-12-12/v3.wav"},
- {"type": "cta", "lines": ["Ton salon", "mérite d'être", "*trouvé*."], "voice": "../work/2026-12-12/v4.wav"}
-]}
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ton salon",
+    "était *ouvert*.",
+    "Elle ne",
+    "le savait pas."
+   ],
+   "voice": "../work/2026-12-12/el/v0.wav"
+  },
+  {
+   "type": "search",
+   "lines": [
+    "Samedi matin,",
+    "elle cherche :"
+   ],
+   "query": "coiffeur ouvert samedi",
+   "cards": [
+    {
+     "at": 2.68,
+     "name": "Salon Émilie Coiffure",
+     "url": "www.emilie-coiffure.fr",
+     "rating": "4,8 · 52 avis"
+    },
+    {
+     "at": 3.06,
+     "name": "L'Atelier du Cheveu",
+     "url": "www.atelier-cheveu.fr",
+     "rating": "4,7 · 33 avis"
+    }
+   ],
+   "ghost_at": 3.57,
+   "voice": "../work/2026-12-12/el/v1.wav"
+  },
+  {
+   "type": "chat",
+   "lines": [
+    "Elle t'écrit",
+    "sur *Instagram* :"
+   ],
+   "contact": "Nouvelle cliente",
+   "status": "en ligne",
+   "messages": [
+    {
+     "at": 0.4,
+     "text": "Bonjour !"
+    },
+    {
+     "at": 0.77,
+     "text": "Vous êtes ouvert ce samedi ?"
+    },
+    {
+     "at": 2.51,
+     "text": "Bon, je vais voir ailleurs."
+    }
+   ],
+   "alert": {
+    "at": 3.65,
+    "text": "Réservé ailleurs"
+   },
+   "voice": "../work/2026-12-12/el/v2.wav"
+  },
+  {
+   "type": "site",
+   "lines": [
+    "Avec ton *site*,",
+    "tout est visible :"
+   ],
+   "name": "Ton salon",
+   "url": "www.ton-salon.fr",
+   "tagline": "Coiffure femme, homme, enfant",
+   "button": "Demander un RDV",
+   "gallery": [
+    "Coupes",
+    "Couleurs",
+    "Horaires"
+   ],
+   "click_at": 4.57,
+   "notif": {
+    "at": 5.78,
+    "title": "Nouvelle demande de RDV",
+    "body": "Samedi matin · coupe"
+   },
+   "voice": "../work/2026-12-12/el/v3.wav"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Ton salon",
+    "mérite d'être",
+    "*trouvé*."
+   ],
+   "voice": "../work/2026-12-12/el/v4.wav"
+  }
+ ]
+}
