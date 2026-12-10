@@ -98,7 +98,9 @@ Les anciennes vidéos (jusqu'au 13/12) ont été validées par lui à la main (`
    travelling d'un personnage vers un autre, ou un zoom lent sur un visage. Scène 1 : partir du détail le plus fort.
    `highlights` = 15 à 25 mots-clés en minuscules (noms, dates, mots forts) affichés en jaune.
    Musique de fond (décision de Florimond, 10/12/2026) : ajouter `"music": "<fichier>"` en haut de `scenes.json`, en
-   choisissant dans `histoires-oubliees/musiques/` l'ambiance qui colle à l'histoire (pour l'instant : `mystere.mp3`).
+   choisissant dans `histoires-oubliees/musiques/` l'ambiance qui colle à l'histoire : `mystere.mp3` (énigmes,
+   vols, arnaques, légendes), `aventure.mp3` (survie, exploits, voyages), `drame.mp3` (catastrophes, guerres, destins
+   tragiques), `leger.mp3` (histoires drôles ou absurdes). Éviter la même ambiance plus de 2 jours de suite si possible.
    Le moteur la met très bas sous la voix (environ 17 dB dessous), la remonte un peu quand la voix s'arrête, avec
    fondus. Ne pas changer `MUSIC_DB` sans l'accord de Florimond. Ne jamais utiliser de musique connue (droits).
    Ajouter à chaque scène `"words": "wNN.json"` (§4.5) : les sous-titres apparaissent alors exactement quand les mots
