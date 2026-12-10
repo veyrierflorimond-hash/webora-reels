@@ -21,11 +21,11 @@
     "duree_s": 78,
     "uploadId": "869b7ce7-eae1-45bd-ad78-bfbf7d17e669",
     "postId": "b1ee25ad-88ee-4cda-854e-7d3c3f625c8d",
-    "status": "draft",
+    "status": "scheduled",
     "revision": "2e21ca89-3ec9d44e-7f1a43fe",
-    "valide_par_florimond": false,
+    "valide_par_florimond": true,
     "youtube_publicationId": "12b23252-1259-459b-9956-f0b915762b17",
-    "youtube": "pending"
+    "youtube": "done"
   },
   {
     "date": "2026-12-12",
@@ -35,9 +35,9 @@
     "duree_s": 74,
     "uploadId": "d92c040c-9903-4b0d-a92d-4dc12c14cfdc",
     "postId": "5a3145b5-9c4e-4a0f-9e3c-eac381bffb72",
-    "status": "draft",
+    "status": "scheduled",
     "revision": "22527bb8-305906b9-483f9353",
-    "valide_par_florimond": false,
+    "valide_par_florimond": true,
     "youtube_publicationId": "73c7ebf1-bfa8-4ea2-b2be-9c81c2e00d0d",
     "youtube": "pending"
   },
@@ -49,9 +49,9 @@
     "duree_s": 77,
     "uploadId": "88c3a3a8-7239-44a9-945c-eafb0c56eba7",
     "postId": "95cef6ac-cd27-42b6-b8d8-91b17d463560",
-    "status": "draft",
+    "status": "scheduled",
     "revision": "5a62e86c-84a68dae-a04a3b4c",
-    "valide_par_florimond": false,
+    "valide_par_florimond": true,
     "youtube_publicationId": "cc80e8ae-9f95-4698-8124-c5900f3306e6",
     "youtube": "pending"
   }
