@@ -1,7 +1,9 @@
 # Histoires Oubliées — mode d'emploi de la fabrication et de la publication
 
 Chaîne de Florimond : une histoire vraie et surprenante par jour, racontée en dessin animé 2D, environ 1 min 05,
-publiée à **18:30 Europe/Paris** sur TikTok, Instagram et YouTube Shorts via le connecteur **vidIQ**.
+publiée à **18:30 Europe/Paris** sur TikTok, Instagram et YouTube Shorts via le connecteur
+**« Buffer Histoires Oubliées »** (depuis la série du 14/12/2026 ; les vidéos jusqu'au 13/12 sont parties par vidIQ,
+voir §12).
 Ce fichier est la source de vérité. Tout est en français.
 
 ## 0. Identité et comptes
@@ -16,9 +18,12 @@ Ce fichier est la source de vérité. Tout est en français.
 | Images (ElevenLabs) | modèle `gpt-image-2.5-sunburst`, **`generations_count: 1`** ; sortie 1280x720 (16:9), le moteur recadre en vertical |
 | Réglages TikTok choisis par Florimond | `privacyLevel: PUBLIC_TO_EVERYONE`, `allowComment: true`, `musicUsageConfirmed: true`, `isAiGenerated: true` |
 | YouTube | `privacyStatus: public`, `categoryId: 27`, titre ≤ 100 caractères finissant par ` #shorts` |
+| Buffer (publication) | connecteur **« Buffer Histoires Oubliées »** (outils `mcp__Buffer_Histoires_Oubli_es__*`), compte histoiresoublieespro@gmail.com, `organizationId` `6b1b0a87616325b9801593d3`, forfait gratuit : 3 chaînes, **10 publications programmées maximum** |
+| Chaînes Buffer | YouTube « Histoires Oubliées » `6b1b0b655ead0a865d882b1d` ; TikTok les.histoiresoubliees `6b1b0b3f5ead0a865d882951` ; Instagram histoireoubliees `6b1b0b255ead0a865d882818` |
+| ⚠️ Ne jamais utiliser | le connecteur « Buffer » tout court (outils `mcp__Buffer__*`) : c'est le compte **Webora**, rien d'Histoires Oubliées ne doit y aller |
 | Hébergement des vidéos | `histoires-oubliees/videos/<date>_<slug>.mp4` dans ce dépôt public, lien raw `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/histoires-oubliees/videos/<fichier>` |
 
-Règle absolue : **rien n'est publié sans le « ok » de Florimond dans la session.** On prépare les brouillons vidIQ,
+Règle absolue : **rien n'est programmé ni publié sans le « ok » de Florimond dans la session.** On prépare les vidéos,
 on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la semaine en une fois (« ok pour tout »,
 « ok sauf la 3 »).
 
@@ -28,9 +33,10 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
 2. Crédits ElevenLabs : `account_get_usage` → reste = `character_limit − character_count`. Une vidéo coûte environ
    **2 600 crédits**. Garder **au moins 4 000 crédits** de côté pour les réels Webora. Si le reste ne couvre pas toutes
    les vidéos demandées, faire seulement celles qui rentrent et le dire à Florimond (avec la date de renouvellement).
-3. vidIQ : `vidiq_social_account_list` → vérifier que les 3 comptes ont `canPublish: true`. Sinon, préparer quand même
-   les vidéos et demander à Florimond de reconnecter le compte (proposer `vidiq_social_account_connect` /
-   `vidiq_connect_youtube_channel`).
+3. Buffer : `mcp__Buffer_Histoires_Oubli_es__list_channels` (organisation ci-dessus) → les 3 chaînes doivent avoir
+   `isDisconnected: false`. Sinon, préparer quand même les vidéos et demander à Florimond de reconnecter la chaîne sur
+   buffer.com (compte histoiresoublieespro@gmail.com). Si le connecteur « Buffer Histoires Oubliées » est absent de la
+   session, le dire à Florimond : il doit l'ajouter à la tâche planifiée.
 4. Dates à couvrir : celles données par la tâche (par défaut, les 7 jours du lundi au dimanche suivants). Sauter toute
    date qui a déjà une entrée `scheduled` dans `history.json`.
 
@@ -101,15 +107,14 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
 ## 7. Préparer les publications (sans publier)
 
 1. Commit + push des vidéos (et scripts, `history.json`) ; vérifier chaque lien raw avec `curl -sIL` (200 + taille).
-   Le transfert direct `localFile` vers vidIQ est bloqué dans la session : toujours passer par le lien raw.
-2. `vidiq_video_upload` avec `url` = le lien raw → `uploadId` (statut `ready`).
-3. `vidiq_social_post_draft_create` : `media: [{"type":"video","id":"<uploadId>"}]`, `publishAt` =
-   `<date>T18:30:00+01:00` (heure d'hiver ; `+02:00` de fin mars à fin octobre), `text` = description, et les 3
-   destinations avec les réglages du tableau §0 (YouTube : `title`, `privacyStatus`, `categoryId`, `tags`, `text`).
+2. `mcp__Buffer_Histoires_Oubli_es__upload_asset` avec `organizationId` et `url` = le lien raw (`name` = le nom du
+   fichier .mp4) → `buffer_asset_id`. Si le statut est `processing`, vérifier avec `list_assets` jusqu'à `ready`.
+   On peut le faire dès la fabrication : un fichier envoyé ne publie rien et ne compte pas dans les 10 publications.
+3. Écrire pour chaque vidéo (dans `history.json`) la description et le titre YouTube :
    Description : 1 phrase d'accroche + « Histoire vraie » + la question finale, puis **exactement 5 hashtags**
    (toujours `#histoirevraie #histoire`, puis 3 liés au sujet). Pas d'emoji en excès (1 maximum).
-4. Ne pas proposer les retouches payantes de vidIQ (sous-titres, coupe des pauses) : les vidéos ont déjà leurs
-   sous-titres.
+   Titre YouTube : ≤ 100 caractères, finissant par ` #shorts`.
+4. **Ne rien créer dans Buffer avant la validation** (pas de brouillon Buffer : ils compliquent le compte des 10).
 
 ## 8. Demander la validation à Florimond
 
@@ -120,38 +125,68 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
 - Un seul message (SendUserMessage) : pour chaque vidéo, le numéro, la date de publication, le sujet, la durée, et la
   description ; puis envoyer les MP4 (SendUserFile). Terminer par : « Réponds "ok pour tout", ou "ok sauf 2, 5" pour que
   je refasse certaines vidéos. Tant que tu n'as pas répondu, rien n'est publié. »
-- Quand il valide : `vidiq_social_post_publish` pour chaque brouillon validé (avec sa `revision`) en passant
-  `publicationIds` = **seulement les destinations TikTok et Instagram**, puis vérifier le résultat de chaque destination.
-  **YouTube n'est pas publié ici** : le forfait gratuit vidIQ n'autorise que **3 envois YouTube par jour** (remis à zéro
-  à minuit heure du Pacifique, soit 9:00 à Paris). Exception : la vidéo du jour même ou du lendemain peut partir tout de
-  suite si le quota le permet. Les autres envois YouTube sont faits par la tâche quotidienne (§11).
-  Dans `history.json` : `status: "scheduled"`, `valide_par_florimond: true`, `youtube_publicationId`,
-  `revision` (celle du brouillon validé) et `youtube: "pending"` (ou `"done"` s'il est parti). Commit + push.
-- S'il refuse une vidéo : la refaire (nouveau sujet ou correction demandée), nouveau brouillon, nouvelle validation.
+- Quand il valide : `valide_par_florimond: true`, `status: "validee"` pour chaque vidéo validée, puis appliquer tout de
+  suite la **mise en file Buffer** (§8 bis) : elle programme les vidéos les plus proches (3 jours d'avance au maximum) ;
+  les autres attendent et la tâche du matin (§11) les ajoute au fur et à mesure. Commit + push.
+- S'il refuse une vidéo : la refaire (nouveau sujet ou correction demandée), nouvelle validation.
+
+## 8 bis. Mise en file Buffer (3 vidéos d'avance, 9 publications au maximum)
+
+1. `mcp__Buffer_Histoires_Oubli_es__list_posts` (`organizationId`, `status: ["scheduled"]`) → N = nombre de
+   publications programmées. Limite du forfait : 10 ; on s'arrête à **9** (3 vidéos × 3 réseaux).
+2. Prendre les entrées `valide_par_florimond: true` et `status: "validee"`, par date croissante. Tant que N + 3 ≤ 9 :
+   créer les 3 publications de la vidéo avec `create_post`, `mode: "customScheduled"`, `schedulingType: "automatic"`,
+   `dueAt` = `<date>T18:30:00+01:00` (heure d'hiver ; `+02:00` de fin mars à fin octobre), `text` = la description,
+   `assets: [{"video": {"id": "<buffer_asset_id>"}}]` :
+   - TikTok (`6b1b0b3f5ead0a865d882951`) : `metadata.tiktok = {"isAiGenerated": true}` ;
+   - Instagram (`6b1b0b255ead0a865d882818`) : `metadata.instagram = {"type": "reel", "shouldShareToFeed": true}` ;
+   - YouTube (`6b1b0b655ead0a865d882b1d`) : `metadata.youtube = {"type": "short", "title": "<titre #shorts>",
+     "categoryId": "27", "privacy": "public"}`.
+   Noter les 3 ids dans `buffer_posts` (`tiktok`, `instagram`, `youtube`), `status: "scheduled"`, N += 3.
+3. Si la date d'une vidéo validée est déjà passée (ou 18:30 aujourd'hui est passé), la mettre au premier jour libre
+   (sans vidéo prévue) à 18:30, mettre à jour sa `date` dans `history.json` et le signaler à Florimond.
+4. Jamais deux vidéos le même jour. Jamais une vidéo sans `valide_par_florimond: true`. Jamais le connecteur
+   « Buffer » de Webora.
+5. Si `create_post` échoue sur un réseau : ne pas recréer les réseaux déjà programmés ; réessayer une fois ce réseau,
+   sinon noter l'erreur et prévenir Florimond (quelle vidéo, quel réseau, quel message d'erreur).
 
 ## 9. history.json
 
-Une entrée par vidéo : `{"date", "slug", "sujet", "type", "duree_s", "uploadId", "postId", "revision", "status",
-"valide_par_florimond", "youtube_publicationId", "youtube"}` (`status` : `draft` puis `scheduled` ; `youtube` :
-`pending` puis `done`). Supprimer du dépôt les MP4 de plus de 14 jours (déjà publiés) pour garder le
-dépôt léger.
+Une entrée par vidéo : `{"date", "slug", "sujet", "type", "duree_s", "plateforme", "description", "titre_youtube",
+"buffer_asset_id", "buffer_posts", "status", "valide_par_florimond"}`.
+`plateforme` : `"buffer"` pour les nouvelles vidéos (`"vidiq"` pour les anciennes, qui ont à la place `uploadId`,
+`postId`, `revision`, `youtube_publicationId`, `youtube`). `status` : `draft` → `validee` → `scheduled` → `sent`
+(ou `error`). Supprimer du dépôt les MP4 de plus de 14 jours (déjà publiés) pour garder le dépôt léger.
 
 ## 10. En cas de problème
 
 Si une étape échoue deux fois (voix, images, rendu, import vidIQ), ne pas insister : finir les autres vidéos et dire
 précisément à Florimond ce qui bloque et pour quelle date.
 
-## 11. Tâche quotidienne « YouTube du jour » (chaque matin vers 10:00)
+## 11. Tâche quotidienne du matin (vers 10:00)
+
+Florimond a validé les vidéos le dimanche : programmer celles qu'il a validées est son accord, rien à lui redemander.
 
 1. Cloner le dépôt, lire `history.json`.
-2. Pour chaque entrée avec `valide_par_florimond: true`, `youtube: "pending"` et `date` = aujourd'hui (puis, s'il reste
-   du quota, les dates déjà passées ou de demain, 3 envois maximum par jour) : `vidiq_social_post_publish` avec le
-   `postId`, la `revision` enregistrée et `publicationIds: [youtube_publicationId]`. Florimond a déjà validé ce brouillon
-   le dimanche : c'est son accord, il n'y a rien à lui redemander.
-   - Si la date de publication du brouillon est déjà passée, ou si le brouillon a changé (révision refusée), mettre
-     d'abord l'heure à jour avec `vidiq_social_post_draft_update` (aujourd'hui 18:30, `replaceScheduled` si demandé)
-     sans toucher au contenu, puis publier avec la nouvelle révision.
-3. `vidiq_social_post_status` pour vérifier, puis `youtube: "done"` dans `history.json`, commit + push.
-4. Ne rien envoyer à Florimond si tout va bien. S'il y a un problème (compte YouTube déconnecté, quota dépassé,
-   échec), lui écrire un message court qui dit quelle vidéo n'est pas partie sur YouTube et pourquoi.
-5. Ne jamais publier une entrée sans `valide_par_florimond: true`.
+2. **Bilan d'hier** : `list_posts` sur l'organisation Buffer Histoires Oubliées avec `status: ["sent", "error"]` et
+   `dueAt` de la veille à maintenant. Une publication en `error` → prévenir Florimond (vidéo, réseau, message
+   d'erreur). Quand les 3 réseaux d'une vidéo sont `sent` → `status: "sent"`.
+3. **Compléter la file** : appliquer §8 bis (3 vidéos d'avance, 9 publications au maximum).
+4. **Anciennes vidéos vidIQ** (`plateforme: "vidiq"` ou sans `plateforme`) : appliquer §12 tant qu'il en reste avec
+   `youtube: "pending"`.
+5. Commit + push de `history.json`.
+6. Ne rien envoyer à Florimond si tout va bien. En cas de problème (chaîne déconnectée, erreur de publication, plus
+   aucune vidéo validée en réserve alors que la file est vide demain), lui écrire un message court en français.
+7. Ne jamais programmer une entrée sans `valide_par_florimond: true`, et ne jamais toucher au Buffer de Webora.
+
+## 12. Ancien circuit vidIQ (vidéos jusqu'au 13/12/2026)
+
+TikTok et Instagram de ces vidéos sont déjà programmés dans vidIQ : ne pas y toucher. Seul YouTube reste à envoyer,
+le jour même, par la tâche du matin (le forfait gratuit vidIQ limite à 3 envois YouTube par jour) :
+1. Pour chaque entrée `valide_par_florimond: true`, `youtube: "pending"` et `date` = aujourd'hui (puis les dates déjà
+   passées, 3 envois maximum) : `vidiq_social_post_publish` avec le `postId`, la `revision` enregistrée et
+   `publicationIds: [youtube_publicationId]`.
+   - Si la révision est refusée ou la date passée : `vidiq_social_post_draft_get` pour la révision actuelle (ou
+     `vidiq_social_post_draft_update` pour remettre l'heure à aujourd'hui 18:30, sans toucher au contenu), puis publier.
+2. `vidiq_social_post_status` pour vérifier, puis `youtube: "done"` dans `history.json`.
+3. Problème (compte déconnecté, quota, échec) → message court à Florimond : quelle vidéo n'est pas partie et pourquoi.

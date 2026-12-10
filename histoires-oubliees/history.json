@@ -11,7 +11,8 @@
     "revision": "cadbd6d5-cedc9ad4-ef4ecc29",
     "valide_par_florimond": true,
     "youtube_publicationId": "3a298e4a-45fa-4679-9108-0384b91abe4b",
-    "youtube": "done"
+    "youtube": "done",
+    "plateforme": "vidiq"
   },
   {
     "date": "2026-12-11",
@@ -25,7 +26,8 @@
     "revision": "2e21ca89-3ec9d44e-7f1a43fe",
     "valide_par_florimond": true,
     "youtube_publicationId": "12b23252-1259-459b-9956-f0b915762b17",
-    "youtube": "done"
+    "youtube": "done",
+    "plateforme": "vidiq"
   },
   {
     "date": "2026-12-12",
@@ -39,7 +41,8 @@
     "revision": "0517ebe2-7f51d273-9e0ada07",
     "valide_par_florimond": true,
     "youtube_publicationId": "73c7ebf1-bfa8-4ea2-b2be-9c81c2e00d0d",
-    "youtube": "pending"
+    "youtube": "pending",
+    "plateforme": "vidiq"
   },
   {
     "date": "2026-12-13",
@@ -53,6 +56,7 @@
     "revision": "05b26382-0edbbcbd-130f7a36",
     "valide_par_florimond": true,
     "youtube_publicationId": "cc80e8ae-9f95-4698-8124-c5900f3306e6",
-    "youtube": "pending"
+    "youtube": "pending",
+    "plateforme": "vidiq"
   }
 ]
