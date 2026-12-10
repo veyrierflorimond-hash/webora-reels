@@ -6,7 +6,7 @@ Produit <dossier_video>/video.mp4 (1080x1920, 30 i/s, voix + sous-titres) et aff
 
 scenes.json :
 {
-  "title": ["L'HOMME QUI A VENDU", "LA TOUR EIFFEL"],      # 2 lignes max, en haut pendant ~4 s
+  "title": ["L'HOMME QUI A VENDU", "LA TOUR EIFFEL"],      # facultatif, affiché seulement avec "show_title": true
   "highlights": ["1925", "eiffel", "lustig"],              # mots en jaune (minuscules, sans ponctuation)
   "scenes": [
     {"image": "img1.png", "audio": "v01.mp3", "text": "Texte exact dit dans cette scène.",
@@ -28,6 +28,8 @@ W, H, FPS = 1080, 1920, 30
 GAP = 0.25          # silence entre deux scènes
 END_HOLD = 2.0      # carton de fin après la dernière phrase
 ENDCARD = ["Abonne-toi :", "une histoire vraie", "chaque jour"]
+CAP_SIZE = 72             # taille des sous-titres (86 avant le 10/12/2026)
+CAP_Y = 1330              # hauteur des sous-titres
 ACTIVE = (255, 214, 64)   # couleur du mot en train d'être dit
 FONT_DIR = "/usr/share/fonts/truetype/google-fonts/"
 FONT = next((FONT_DIR + f for f in ["Poppins-ExtraBold.ttf", "Poppins-Bold.ttf"] if os.path.exists(FONT_DIR + f)),
@@ -128,7 +130,7 @@ def word_times(text, words_path):
 def main(folder):
     cfg = json.load(open(os.path.join(folder, "scenes.json"), encoding="utf-8"))
     hl = {h.lower() for h in cfg.get("highlights", [])}
-    title = cfg.get("title", [])
+    title = cfg.get("title", []) if cfg.get("show_title") else []   # plus de titre par défaut (choix de Florimond)
 
     # Chronologie
     timeline, caps, t = [], [], 0.0
@@ -183,7 +185,7 @@ def main(folder):
     for sc in timeline:
         if sc["image"] not in imgs:
             imgs[sc["image"]] = Image.open(os.path.join(folder, sc["image"])).convert("RGB")
-    font_cap = ImageFont.truetype(FONT, 86)
+    font_cap = ImageFont.truetype(FONT, CAP_SIZE)
     font_title = ImageFont.truetype(FONT, 72)
     font_sizes = {}
     yy, xx = np.mgrid[0:H, 0:W]
@@ -244,8 +246,8 @@ def main(folder):
             if a <= t < b:
                 dr = ImageDraw.Draw(im)
                 words = text.split(" ")
-                # Taille de base : 86 px, réduite si le groupe (avec la place du mot agrandi) dépasse l'écran
-                base = 86
+                # Taille de base : CAP_SIZE, réduite si le groupe (avec la place du mot agrandi) dépasse l'écran
+                base = CAP_SIZE
                 while True:
                     fc = font_sizes.setdefault(base, ImageFont.truetype(FONT, base))
                     space = dr.textlength(" ", font=fc) * (1.6 if timed else 1.0)  # place pour le mot agrandi
@@ -255,7 +257,7 @@ def main(folder):
                         break
                     base -= 2
                 p = ease((t - a) / 0.12)
-                x = (W - tw) / 2; y = 1300 - 18 * (1 - p) + (86 - base) * 0.5
+                x = (W - tw) / 2; y = CAP_Y - 18 * (1 - p) + (CAP_SIZE - base) * 0.5
                 # Mot en cours de prononciation (sous-titres calés sur la voix)
                 active = -1
                 if timed:
@@ -270,10 +272,10 @@ def main(folder):
                         f = font_sizes.setdefault(size, ImageFont.truetype(FONT, size))
                         wd2 = dr.textlength(w, font=f)
                         dr.text((x + (wd - wd2) / 2, y - (size - base) * 0.55), w, font=f, fill=ACTIVE,
-                                stroke_width=10, stroke_fill=(0, 0, 0))
+                                stroke_width=9, stroke_fill=(0, 0, 0))
                     else:
                         col = (255, 214, 64) if is_hl(w) else (255, 255, 255)
-                        dr.text((x, y), w, font=fc, fill=col, stroke_width=9, stroke_fill=(0, 0, 0))
+                        dr.text((x, y), w, font=fc, fill=col, stroke_width=8, stroke_fill=(0, 0, 0))
                     x += wd + space
                 break
         return im

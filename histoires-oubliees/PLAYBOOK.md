@@ -50,7 +50,8 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
 - Scène 1 = l'accroche choc (reprendre ou améliorer celle de `sujets.md`). Puis contexte, 3 ou 4 rebondissements,
   la fin surprenante, et une dernière scène = une question au spectateur (« Et toi, tu aurais fait quoi ? »).
 - Phrases parlées, simples, au présent de narration, tutoiement du spectateur à la fin. Aucun chiffre inventé.
-- Titre affiché en haut pendant 4 s : 2 lignes courtes en MAJUSCULES (≤ 20 caractères par ligne).
+- Pas de titre affiché dans la vidéo (choix de Florimond, 10/12/2026) : l'accroche passe par la voix et les
+  sous-titres. Le titre en 2 lignes reste noté dans le script (utile pour la description), sans `show_title`.
 - Écrire le script dans `histoires-oubliees/scripts/<date>_<slug>.md` (scènes numérotées + sources consultées).
 
 ## 4. Générer la voix (une génération par scène)
