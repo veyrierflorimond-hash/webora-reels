@@ -188,6 +188,8 @@ def main(folder):
     # Musique de fond (facultative) : bouclée, baissée sous la voix, fondus d'entrée et de sortie
     if cfg.get("music"):
         mpath = os.path.join(folder, cfg["music"])
+        if not os.path.exists(mpath):   # sinon, la bibliothèque histoires-oubliees/musiques/
+            mpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "musiques", cfg["music"])
         mdb = cfg.get("music_db", MUSIC_DB)
         mixed = os.path.join(folder, "voix_musique.wav")
         fc = (f"[1:a]aresample=44100,aformat=channel_layouts=mono,volume={mdb}dB,"

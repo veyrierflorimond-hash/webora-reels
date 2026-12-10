@@ -97,6 +97,10 @@ Les anciennes vidéos (jusqu'au 13/12) ont été validées par lui à la main (`
    `[[0, cx, cy, h], [1, cx, cy, h]]` (fractions de l'image ; `h` = hauteur visible, 0.55 à 1.0). Faire bouger : un
    travelling d'un personnage vers un autre, ou un zoom lent sur un visage. Scène 1 : partir du détail le plus fort.
    `highlights` = 15 à 25 mots-clés en minuscules (noms, dates, mots forts) affichés en jaune.
+   Musique de fond (décision de Florimond, 10/12/2026) : ajouter `"music": "<fichier>"` en haut de `scenes.json`, en
+   choisissant dans `histoires-oubliees/musiques/` l'ambiance qui colle à l'histoire (pour l'instant : `mystere.mp3`).
+   Le moteur la met très bas sous la voix (environ 17 dB dessous), la remonte un peu quand la voix s'arrête, avec
+   fondus. Ne pas changer `MUSIC_DB` sans l'accord de Florimond. Ne jamais utiliser de musique connue (droits).
    Ajouter à chaque scène `"words": "wNN.json"` (§4.5) : les sous-titres apparaissent alors exactement quand les mots
    sont dits, par groupes de 2 à 4 mots coupés aux virgules, et le mot prononcé s'allume en jaune avec un petit rebond.
 2. Planche de contrôle : `python3 histoires-oubliees/render.py work/<date> stills` → **regarder** `planche.jpg`
