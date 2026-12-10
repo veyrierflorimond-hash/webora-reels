@@ -537,5 +537,24 @@
   "story_buffer_id": "6b195175adeb549163f03874",
   "tiktok_buffer_id": "6b195176adeb549163f039f1",
   "voice": "elevenlabs:3mmkJpdLC82UM9M3nzwh"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "chantiers_invisibles",
+  "audience": "batiment",
+  "topic": "Tes plus beaux chantiers dorment dans ton téléphone : personne ne les voit, pendant qu'un autre artisan montre les siens sur son site et c'est lui qu'on appelle ; avec un site tes réalisations sont visibles sur Google et le client te demande un devis",
+  "hook": "Ta plus belle salle de bain ? Personne ne l'a vue.",
+  "video": "videos/2026-12-14_chantiers_invisibles.mp4",
+  "buffer_id": "6b1aa2c5b9e57da2b219bd55",
+  "story_buffer_id": "6b1aa2c6b133c83aa5129711",
+  "tiktok_buffer_id": "6b1aa2c70cf73148a37a322e",
+  "interfaces": [
+   "hook",
+   "statement",
+   "compare",
+   "site",
+   "cta"
+  ],
+  "format": "reel"
  }
 ]
