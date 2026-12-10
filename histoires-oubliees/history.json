@@ -20,14 +20,15 @@
     "sujet": "La bête du Gévaudan (1764–1767)",
     "type": "Mystère",
     "duree_s": 78,
-    "uploadId": "869b7ce7-eae1-45bd-ad78-bfbf7d17e669",
+    "uploadId": "3c6aa730-42bb-4e6c-99d1-eca0b4e1f2ed",
     "postId": "b1ee25ad-88ee-4cda-854e-7d3c3f625c8d",
     "status": "scheduled",
-    "revision": "2e21ca89-3ec9d44e-7f1a43fe",
+    "revision": "16e81d65-7bca2e3d",
     "valide_par_florimond": true,
     "youtube_publicationId": "12b23252-1259-459b-9956-f0b915762b17",
     "youtube": "done",
-    "plateforme": "vidiq"
+    "plateforme": "vidiq",
+    "musique": true
   },
   {
     "date": "2026-12-12",
@@ -35,14 +36,15 @@
     "sujet": "Juliane Koepcke, la chute de 3 000 m (1971)",
     "type": "Destin",
     "duree_s": 74,
-    "uploadId": "3eb0a07c-da1d-4bc8-b4d9-7886031cacb4",
+    "uploadId": "5f02a585-0c53-4d8e-a45e-24b78b72ad31",
     "postId": "5a3145b5-9c4e-4a0f-9e3c-eac381bffb72",
     "status": "scheduled",
-    "revision": "0517ebe2-7f51d273-9e0ada07",
+    "revision": "1d542326-9442bb85-a6fc0026",
     "valide_par_florimond": true,
     "youtube_publicationId": "73c7ebf1-bfa8-4ea2-b2be-9c81c2e00d0d",
     "youtube": "pending",
-    "plateforme": "vidiq"
+    "plateforme": "vidiq",
+    "musique": true
   },
   {
     "date": "2026-12-13",
@@ -50,13 +52,14 @@
     "sujet": "Le vol de la Joconde (1911)",
     "type": "Destin",
     "duree_s": 77,
-    "uploadId": "f1efa180-a2b3-44a5-97e8-a03b11e1e151",
+    "uploadId": "83a4931e-4219-46d2-a865-ebe9d92c6eda",
     "postId": "95cef6ac-cd27-42b6-b8d8-91b17d463560",
     "status": "scheduled",
-    "revision": "05b26382-0edbbcbd-130f7a36",
+    "revision": "7366fb6b-8aa55479-c025200e",
     "valide_par_florimond": true,
     "youtube_publicationId": "cc80e8ae-9f95-4698-8124-c5900f3306e6",
     "youtube": "pending",
-    "plateforme": "vidiq"
+    "plateforme": "vidiq",
+    "musique": true
   }
 ]
