@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["Ta plus belle", "*salle de bain* ?", "Personne", "ne l'a vue."],
+   "voice": "../work/2026-12-14/el/v0.wav",
+   "say": "Ta plus belle salle de bain ? Personne ne l'a vue."
+  },
+  {
+   "type": "statement",
+   "bg": "dark",
+   "lines": ["Tes chantiers", "dorment dans", "ton *téléphone*."],
+   "pill": "Personne ne les voit.",
+   "voice": "../work/2026-12-14/el/v1.wav",
+   "say": "Les photos de tes chantiers dorment dans ton téléphone. Personne ne les voit."
+  },
+  {
+   "type": "compare",
+   "lines": ["Pendant ce *temps*…"],
+   "left_title": "Toi",
+   "right_title": "L'autre artisan",
+   "rows": [
+    {"at": 1.78, "left": "Photos en vrac", "right": "Chantiers en ligne"},
+    {"at": 2.94, "left": "Invisible sur Google", "right": "Visible sur Google"},
+    {"at": 3.63, "left": "Pas d'appel", "right": "Le client appelle"}
+   ],
+   "voice": "../work/2026-12-14/el/v2.wav",
+   "say": "Pendant ce temps, un autre artisan montre ses chantiers sur son site. Et c'est lui qu'on appelle."
+  },
+  {
+   "type": "site",
+   "lines": ["Avec ton *site*,", "ton travail se voit :"],
+   "name": "Ton entreprise",
+   "url": "www.ton-entreprise.fr",
+   "tagline": "Plomberie et rénovation",
+   "button": "Demander un devis",
+   "gallery": ["Salle de bain", "Avant / après", "Cuisine"],
+   "click_at": 5.16,
+   "notif": {"at": 5.58, "title": "Nouvelle demande de devis", "body": "Rénovation salle de bain"},
+   "voice": "../work/2026-12-14/el/v3.wav",
+   "say": "Avec un site, tes réalisations sont visibles sur Google. Le client voit ton travail, et il te demande un devis."
+  },
+  {
+   "type": "cta",
+   "lines": ["Ton travail", "mérite", "d'être *vu*."],
+   "voice": "../work/2026-12-14/el/v4.wav",
+   "say": "Ton travail mérite d'être vu. Envoie-moi un message pour qu'on discute de ton projet !"
+  }
+ ]
+}
