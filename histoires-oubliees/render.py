@@ -16,6 +16,9 @@ scenes.json :
 cam : liste de [moment (0 = début de la scène, 1 = fin), centre x, centre y, hauteur visible],
 en fractions de l'image. Hauteur visible 1.0 = toute la hauteur ; plus petit = plus zoomé (min 0.55).
 Sans "cam" : léger zoom avant centré.
+"words" (facultatif) : fichier JSON des mots horodatés de la scène (transcription ElevenLabs,
+[{"text", "start", "end"}, ...]). Avec lui, les sous-titres suivent exactement la voix et le mot
+prononcé s'allume ; sans lui, le temps de chaque groupe de mots est estimé.
 """
 import json, os, subprocess, sys
 import numpy as np
@@ -25,6 +28,7 @@ W, H, FPS = 1080, 1920, 30
 GAP = 0.25          # silence entre deux scènes
 END_HOLD = 2.0      # carton de fin après la dernière phrase
 ENDCARD = ["Abonne-toi :", "une histoire vraie", "chaque jour"]
+ACTIVE = (255, 214, 64)   # couleur du mot en train d'être dit
 FONT_DIR = "/usr/share/fonts/truetype/google-fonts/"
 FONT = next((FONT_DIR + f for f in ["Poppins-ExtraBold.ttf", "Poppins-Bold.ttf"] if os.path.exists(FONT_DIR + f)),
             "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
@@ -62,13 +66,63 @@ def chunks_of(text):
     for w in words:
         cand = " ".join(cur + [w])
         sentence_end = cur and cur[-1].rstrip(" !?:;").endswith((".", "…")) or (cur and cur[-1][-1] in "!?")
-        if cur and (len(cand) > 20 or len(cur) >= 4 or sentence_end):
+        comma = cur and len(cur) >= 2 and cur[-1].endswith(",")
+        if cur and (len(cand) > 20 or len(cur) >= 4 or sentence_end or comma):
             chunks.append(" ".join(cur)); cur = [w]
         else:
             cur.append(w)
     if cur:
         chunks.append(" ".join(cur))
+    # Ne pas finir un groupe sur un petit mot (« de », « la »…) : il passe au groupe suivant
+    small = {"de", "du", "des", "le", "la", "les", "un", "une", "et", "à", "au", "aux", "en", "par", "pour",
+             "sur", "dans", "a", "est", "son", "sa", "ses", "ce", "qui", "que", "il", "elle", "on"}
+    for i in range(len(chunks) - 1):
+        ws = chunks[i].split()
+        while len(ws) >= 2 and ws[-1].lower() in small and len(ws[-1] + " " + chunks[i + 1]) <= 21:
+            chunks[i + 1] = ws.pop() + " " + chunks[i + 1]
+        chunks[i] = " ".join(ws)
     return chunks
+
+
+def norm(w):
+    return "".join(c for c in w.lower() if c.isalnum())
+
+
+def load_words(path):
+    """Mots horodatés (format ElevenLabs : [{"text","start","end"}]) sans les tags [..] ni la ponctuation seule."""
+    out, depth = [], 0
+    for x in json.load(open(path, encoding="utf-8")):
+        t = x["text"].strip()
+        if not t:
+            continue
+        opens, closes = t.count("["), t.count("]")
+        if depth or opens:
+            depth += opens - closes
+            continue
+        if not norm(t):
+            continue
+        out.append((norm(t), float(x["start"]), float(x["end"])))
+    return out
+
+
+def word_times(text, words_path):
+    """Associe chaque mot du texte du script à son temps réel (début, fin) dans l'audio de la scène."""
+    import difflib
+    tw = text.split()
+    ts = load_words(words_path)
+    a = [norm(w) for w in tw]
+    b = [w[0] for w in ts]
+    times = [None] * len(tw)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            times[blk.a + k] = ts[blk.b + k][1:]
+    # Mots non retrouvés (rare) : interpolés entre leurs voisins
+    for i in range(len(times)):
+        if times[i] is None:
+            prev = next((times[j][1] for j in range(i - 1, -1, -1) if times[j]), ts[0][1] if ts else 0.0)
+            nxt = next((times[j][0] for j in range(i + 1, len(times)) if times[j]), prev + 0.3)
+            times[i] = (prev, max(prev + 0.05, nxt))
+    return list(zip(tw, times))
 
 
 def main(folder):
@@ -86,13 +140,31 @@ def main(folder):
         length = d + (END_HOLD if i == n - 1 else GAP)
         timeline.append(dict(sc, start=t, end=t + length, audio_dur=d))
         ch = chunks_of(sc["text"])
-        total = sum(len(c) for c in ch) or 1
-        ct = t + a
-        for j, c in enumerate(ch):
-            dd = (b - a) * len(c) / total
-            end = ct + dd if j < len(ch) - 1 else t + min(b + 0.3, d + GAP)
-            caps.append((ct, end, c))
-            ct += dd
+        wpath = os.path.join(folder, sc["words"]) if sc.get("words") else None
+        if wpath and os.path.exists(wpath):
+            # Calage exact sur la voix : chaque groupe apparaît quand son 1er mot est dit,
+            # et chaque mot s'allume au moment où il est prononcé.
+            wt = word_times(sc["text"], wpath)
+            k, groups = 0, []
+            for c in ch:
+                n_w = len(c.split())
+                groups.append([(w, t + s, t + e) for w, (s, e) in wt[k:k + n_w]])
+                k += n_w
+            for j, g in enumerate(groups):
+                start = g[0][1] - 0.05
+                if j < len(groups) - 1:
+                    end = groups[j + 1][0][1] - 0.05
+                else:
+                    end = t + min(g[-1][2] + 0.35, d + GAP)
+                caps.append((start, end, " ".join(w for w, _, _ in g), g))
+        else:
+            total = sum(len(c) for c in ch) or 1
+            ct = t + a
+            for j, c in enumerate(ch):
+                dd = (b - a) * len(c) / total
+                end = ct + dd if j < len(ch) - 1 else t + min(b + 0.3, d + GAP)
+                caps.append((ct, end, c, None))
+                ct += dd
         t += length
     total_dur = t
 
@@ -113,6 +185,7 @@ def main(folder):
             imgs[sc["image"]] = Image.open(os.path.join(folder, sc["image"])).convert("RGB")
     font_cap = ImageFont.truetype(FONT, 86)
     font_title = ImageFont.truetype(FONT, 72)
+    font_sizes = {}
     yy, xx = np.mgrid[0:H, 0:W]
     dist = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
     vig = np.clip(1.0 - 0.45 * np.clip(dist - 0.55, 0, None) ** 1.6, 0.55, 1.0)[..., None].astype(np.float32)
@@ -167,7 +240,7 @@ def main(folder):
             draw_block(im, title, min(1, t / 0.25 if t > 0 else 1, (4.2 - t) / 0.35))
         if t >= total_dur - END_HOLD + 0.1:
             draw_block(im, ENDCARD, min(1, (t - (total_dur - END_HOLD + 0.1)) / 0.25))
-        for (a, b, text) in caps:
+        for (a, b, text, timed) in caps:
             if a <= t < b:
                 dr = ImageDraw.Draw(im)
                 words = text.split(" ")
@@ -176,9 +249,24 @@ def main(folder):
                 tw = sum(widths) + space * (len(words) - 1)
                 p = ease((t - a) / 0.12)
                 x = (W - tw) / 2; y = 1300 - 18 * (1 - p)
-                for w, wd in zip(words, widths):
-                    dr.text((x, y), w, font=font_cap, fill=(255, 214, 64) if is_hl(w) else (255, 255, 255),
-                            stroke_width=9, stroke_fill=(0, 0, 0))
+                # Mot en cours de prononciation (sous-titres calés sur la voix)
+                active = -1
+                if timed:
+                    for k, (_, ws, _) in enumerate(timed):
+                        if t >= ws - 0.03:
+                            active = k
+                for k, (w, wd) in enumerate(zip(words, widths)):
+                    if k == active:
+                        ws = timed[k][1]
+                        pop = 1 - ease((t - ws + 0.03) / 0.16)          # petit rebond quand le mot est dit
+                        size = int(86 * (1.0 + 0.14 * pop + 0.04))
+                        f = font_sizes.setdefault(size, ImageFont.truetype(FONT, size))
+                        wd2 = dr.textlength(w, font=f)
+                        dr.text((x + (wd - wd2) / 2, y - (size - 86) * 0.55), w, font=f, fill=ACTIVE,
+                                stroke_width=10, stroke_fill=(0, 0, 0))
+                    else:
+                        col = (255, 214, 64) if is_hl(w) else (255, 255, 255)
+                        dr.text((x, y), w, font=font_cap, fill=col, stroke_width=9, stroke_fill=(0, 0, 0))
                     x += wd + space
                 break
         return im

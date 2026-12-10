@@ -64,6 +64,11 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
    Télécharger : `curl -sS -o work/<date>/v01.mp3 "<url>"` (le domaine elevenlabsusercontent.com est autorisé).
 4. Contrôle : `ffprobe` la durée de chaque scène. Attendu ≈ nombre de caractères / 15 secondes. Si une scène fait moins
    de la moitié ou plus de 1,7 fois l'attendu, la régénérer **une** fois.
+5. Horodatage des mots (sous-titres calés sur la voix) : pour chaque scène gardée, `creative_transcribe_audio` avec
+   `model_id: "eleven_scribe_v1"`, le même `flow_id` et `connect_from: [<node_id du nœud tts de la scène>]` (gratuit,
+   ~10 s). Lancer toutes les scènes d'un coup, puis `creative_get_flow_run_status` → pour chaque transcription, enregistrer
+   la liste `words` telle quelle (`[{"text","start","end"}, ...]`) dans `work/<date>/w01.json`, `w02.json`…
+   (ou télécharger `words_download_url`). Si une transcription échoue, la scène garde l'ancien calcul (estimation).
 
 ## 5. Générer les images
 
@@ -84,6 +89,8 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
    `[[0, cx, cy, h], [1, cx, cy, h]]` (fractions de l'image ; `h` = hauteur visible, 0.55 à 1.0). Faire bouger : un
    travelling d'un personnage vers un autre, ou un zoom lent sur un visage. Scène 1 : partir du détail le plus fort.
    `highlights` = 15 à 25 mots-clés en minuscules (noms, dates, mots forts) affichés en jaune.
+   Ajouter à chaque scène `"words": "wNN.json"` (§4.5) : les sous-titres apparaissent alors exactement quand les mots
+   sont dits, par groupes de 2 à 4 mots coupés aux virgules, et le mot prononcé s'allume en jaune avec un petit rebond.
 2. Planche de contrôle : `python3 histoires-oubliees/render.py work/<date> stills` → **regarder** `planche.jpg`
    (personnages bien cadrés, sous-titres lisibles, rien de coupé). Corriger les `cam` si besoin.
 3. Rendu : `python3 histoires-oubliees/render.py work/<date>` → `video.mp4`. La durée doit être **≥ 61 s** ; sinon
