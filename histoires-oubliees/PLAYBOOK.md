@@ -113,6 +113,10 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
 
 ## 8. Demander la validation à Florimond
 
+- Couvertures : pour chaque vidéo, préparer 2 ou 3 images de couverture **sans aucun texte**, au format vertical
+  1080x1920 (recadrage 9:16 des images de la vidéo sur le sujet le plus fort : personnage, lieu emblématique), nommées
+  `Couverture <Sujet> 1.jpg`… Florimond écrit lui-même le titre et pose la couverture (demande du 10/12/2026).
+  Les envoyer avec les MP4.
 - Un seul message (SendUserMessage) : pour chaque vidéo, le numéro, la date de publication, le sujet, la durée, et la
   description ; puis envoyer les MP4 (SendUserFile). Terminer par : « Réponds "ok pour tout", ou "ok sauf 2, 5" pour que
   je refasse certaines vidéos. Tant que tu n'as pas répondu, rien n'est publié. »
