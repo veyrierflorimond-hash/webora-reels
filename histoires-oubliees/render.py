@@ -19,6 +19,9 @@ Sans "cam" : léger zoom avant centré.
 "words" (facultatif) : fichier JSON des mots horodatés de la scène (transcription ElevenLabs,
 [{"text", "start", "end"}, ...]). Avec lui, les sous-titres suivent exactement la voix et le mot
 prononcé s'allume ; sans lui, le temps de chaque groupe de mots est estimé.
+"music" (facultatif) : fichier audio de musique de fond (dans le dossier ou chemin relatif au dossier),
+mixé très bas sous la voix (baisse automatique quand la voix parle, fondu au début et à la fin).
+"music_db" (facultatif) : volume de la musique en dB avant baisse automatique (défaut MUSIC_DB).
 """
 import json, os, subprocess, sys
 import numpy as np
@@ -30,6 +33,7 @@ END_HOLD = 2.0      # carton de fin après la dernière phrase
 ENDCARD = ["Abonne-toi :", "une histoire vraie", "chaque jour"]
 CAP_SIZE = 72             # taille des sous-titres (86 avant le 10/12/2026)
 CAP_Y = 1330              # hauteur des sous-titres
+MUSIC_DB = -10            # volume de base de la musique de fond (puis baissée quand la voix parle)
 ACTIVE = (255, 214, 64)   # couleur du mot en train d'être dit
 FONT_DIR = "/usr/share/fonts/truetype/google-fonts/"
 FONT = next((FONT_DIR + f for f in ["Poppins-ExtraBold.ttf", "Poppins-Bold.ttf"] if os.path.exists(FONT_DIR + f)),
@@ -180,6 +184,20 @@ def main(folder):
     wav = os.path.join(folder, "voix.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", filt, "-map", "[out]",
                     "-c:a", "pcm_s16le", wav], check=True)
+
+    # Musique de fond (facultative) : bouclée, baissée sous la voix, fondus d'entrée et de sortie
+    if cfg.get("music"):
+        mpath = os.path.join(folder, cfg["music"])
+        mdb = cfg.get("music_db", MUSIC_DB)
+        mixed = os.path.join(folder, "voix_musique.wav")
+        fc = (f"[1:a]aresample=44100,aformat=channel_layouts=mono,volume={mdb}dB,"
+              f"afade=t=in:d=1.0,afade=t=out:st={max(0.0, total_dur - 1.8):.2f}:d=1.8,atrim=0:{total_dur:.3f}[m];"
+              f"[0:a]asplit=2[v][sc];"
+              f"[m][sc]sidechaincompress=threshold=0.05:ratio=3:attack=30:release=500[md];"
+              f"[v][md]amix=inputs=2:duration=first:normalize=0[out]")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-stream_loop", "-1", "-i", mpath,
+                        "-filter_complex", fc, "-map", "[out]", "-c:a", "pcm_s16le", mixed], check=True)
+        wav = mixed
 
     imgs = {}
     for sc in timeline:
