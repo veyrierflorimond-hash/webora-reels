@@ -20,15 +20,21 @@
     "sujet": "La bête du Gévaudan (1764–1767)",
     "type": "Mystère",
     "duree_s": 78,
-    "uploadId": "3c6aa730-42bb-4e6c-99d1-eca0b4e1f2ed",
+    "uploadId": "6085ea17-24b6-4e68-af9f-b95dd5885adc",
     "postId": "b1ee25ad-88ee-4cda-854e-7d3c3f625c8d",
     "status": "scheduled",
-    "revision": "16e81d65-7bca2e3d",
+    "revision": "69f93eae-aad7dc38",
     "valide_par_florimond": true,
     "youtube_publicationId": "12b23252-1259-459b-9956-f0b915762b17",
     "youtube": "done",
     "plateforme": "vidiq",
-    "musique": true
+    "musique": true,
+    "style": "petits sous-titres, sans titre",
+    "youtube_note": "Ancienne version supprimée par Florimond ; nouvelle version programmée via Buffer Histoires Oubliées le 11/12 18:30",
+    "buffer_posts": {
+      "youtube": "6b1b24c4fb84a69829ecab4a"
+    },
+    "buffer_asset_id": "6b1b24af030d43aef76ce97f"
   },
   {
     "date": "2026-12-12",
@@ -36,15 +42,16 @@
     "sujet": "Juliane Koepcke, la chute de 3 000 m (1971)",
     "type": "Destin",
     "duree_s": 74,
-    "uploadId": "5f02a585-0c53-4d8e-a45e-24b78b72ad31",
+    "uploadId": "f00c946c-115c-4b1e-8124-db833e09795f",
     "postId": "5a3145b5-9c4e-4a0f-9e3c-eac381bffb72",
     "status": "scheduled",
-    "revision": "1d542326-9442bb85-a6fc0026",
+    "revision": "168a00ed-67bcafe7-a4c0ce98",
     "valide_par_florimond": true,
     "youtube_publicationId": "73c7ebf1-bfa8-4ea2-b2be-9c81c2e00d0d",
     "youtube": "pending",
     "plateforme": "vidiq",
-    "musique": true
+    "musique": true,
+    "style": "petits sous-titres, sans titre"
   },
   {
     "date": "2026-12-13",
@@ -52,14 +59,15 @@
     "sujet": "Le vol de la Joconde (1911)",
     "type": "Destin",
     "duree_s": 77,
-    "uploadId": "83a4931e-4219-46d2-a865-ebe9d92c6eda",
+    "uploadId": "9165236b-1bf1-41ab-93e3-09ddccbb587a",
     "postId": "95cef6ac-cd27-42b6-b8d8-91b17d463560",
     "status": "scheduled",
-    "revision": "7366fb6b-8aa55479-c025200e",
+    "revision": "4856ca5b-911ca0a2-db210dd2",
     "valide_par_florimond": true,
     "youtube_publicationId": "cc80e8ae-9f95-4698-8124-c5900f3306e6",
     "youtube": "pending",
     "plateforme": "vidiq",
-    "musique": true
+    "musique": true,
+    "style": "petits sous-titres, sans titre"
   }
 ]
