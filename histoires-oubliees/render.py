@@ -244,11 +244,18 @@ def main(folder):
             if a <= t < b:
                 dr = ImageDraw.Draw(im)
                 words = text.split(" ")
-                space = dr.textlength(" ", font=font_cap)
-                widths = [dr.textlength(w, font=font_cap) for w in words]
-                tw = sum(widths) + space * (len(words) - 1)
+                # Taille de base : 86 px, réduite si le groupe (avec la place du mot agrandi) dépasse l'écran
+                base = 86
+                while True:
+                    fc = font_sizes.setdefault(base, ImageFont.truetype(FONT, base))
+                    space = dr.textlength(" ", font=fc) * (1.6 if timed else 1.0)  # place pour le mot agrandi
+                    widths = [dr.textlength(w, font=fc) for w in words]
+                    tw = sum(widths) + space * (len(words) - 1)
+                    if tw + (0.15 * max(widths) if timed else 0) <= 1010 or base <= 64:
+                        break
+                    base -= 2
                 p = ease((t - a) / 0.12)
-                x = (W - tw) / 2; y = 1300 - 18 * (1 - p)
+                x = (W - tw) / 2; y = 1300 - 18 * (1 - p) + (86 - base) * 0.5
                 # Mot en cours de prononciation (sous-titres calés sur la voix)
                 active = -1
                 if timed:
@@ -259,14 +266,14 @@ def main(folder):
                     if k == active:
                         ws = timed[k][1]
                         pop = 1 - ease((t - ws + 0.03) / 0.16)          # petit rebond quand le mot est dit
-                        size = int(86 * (1.0 + 0.14 * pop + 0.04))
+                        size = int(base * (1.0 + 0.10 * pop + 0.05))
                         f = font_sizes.setdefault(size, ImageFont.truetype(FONT, size))
                         wd2 = dr.textlength(w, font=f)
-                        dr.text((x + (wd - wd2) / 2, y - (size - 86) * 0.55), w, font=f, fill=ACTIVE,
+                        dr.text((x + (wd - wd2) / 2, y - (size - base) * 0.55), w, font=f, fill=ACTIVE,
                                 stroke_width=10, stroke_fill=(0, 0, 0))
                     else:
                         col = (255, 214, 64) if is_hl(w) else (255, 255, 255)
-                        dr.text((x, y), w, font=font_cap, fill=col, stroke_width=9, stroke_fill=(0, 0, 0))
+                        dr.text((x, y), w, font=fc, fill=col, stroke_width=9, stroke_fill=(0, 0, 0))
                     x += wd + space
                 break
         return im
