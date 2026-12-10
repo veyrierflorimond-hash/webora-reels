@@ -23,9 +23,10 @@ Ce fichier est la source de vérité. Tout est en français.
 | ⚠️ Ne jamais utiliser | le connecteur « Buffer » tout court (outils `mcp__Buffer__*`) : c'est le compte **Webora**, rien d'Histoires Oubliées ne doit y aller |
 | Hébergement des vidéos | `histoires-oubliees/videos/<date>_<slug>.mp4` dans ce dépôt public, lien raw `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/histoires-oubliees/videos/<fichier>` |
 
-Règle absolue : **rien n'est programmé ni publié sans le « ok » de Florimond dans la session.** On prépare les vidéos,
-on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la semaine en une fois (« ok pour tout »,
-« ok sauf la 3 »).
+Publication **entièrement automatique** (décision de Florimond, 10/12/2026) : plus de validation à attendre. Une vidéo
+est publiée seulement si elle passe tous les **contrôles automatiques** (§8). Florimond reçoit les vidéos pour
+information et peut demander d'en annuler ou d'en refaire une à tout moment (« annule la 3 », « refais la 5 »).
+Les anciennes vidéos (jusqu'au 13/12) ont été validées par lui à la main (`valide_par_florimond: true`).
 
 ## 1. Démarrage de la session
 
@@ -114,27 +115,32 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
    Description : 1 phrase d'accroche + « Histoire vraie » + la question finale, puis **exactement 5 hashtags**
    (toujours `#histoirevraie #histoire`, puis 3 liés au sujet). Pas d'emoji en excès (1 maximum).
    Titre YouTube : ≤ 100 caractères, finissant par ` #shorts`.
-4. **Ne rien créer dans Buffer avant la validation** (pas de brouillon Buffer : ils compliquent le compte des 10).
+4. **Ne rien créer dans Buffer avant les contrôles du §8** (pas de brouillon Buffer : ils compliquent le compte des 10).
 
-## 8. Demander la validation à Florimond
+## 8. Contrôles automatiques et envoi pour information
 
+- Contrôles, pour chaque vidéo (tous obligatoires) : faits vérifiés par 2 ou 3 sources solides (§2) ; durée ≥ 61 s ;
+  planche de contrôle regardée (personnages bien cadrés, sous-titres lisibles, rien de coupé, rien de sanglant) ;
+  chaque `wNN.json` correspond au texte de sa scène ; lien raw en 200 ; `buffer_asset_id` prêt ; description avec
+  exactement 5 hashtags ; titre YouTube ≤ 100 caractères finissant par ` #shorts`.
+  Tout est bon → `status: "prete"`, `prete_a_publier: true`. Un contrôle échoue → corriger (une fois) ; si ça échoue
+  encore, ne pas publier cette vidéo (`status: "bloquee"`, avec la raison) et le dire à Florimond.
+- Puis appliquer tout de suite la **mise en file Buffer** (§8 bis) : elle programme les vidéos les plus proches
+  (3 jours d'avance au maximum) ; les autres attendent et la tâche du matin (§11) les ajoute au fur et à mesure.
 - Couvertures : pour chaque vidéo, préparer 2 ou 3 images de couverture **sans aucun texte**, au format vertical
   1080x1920 (recadrage 9:16 des images de la vidéo sur le sujet le plus fort : personnage, lieu emblématique), nommées
   `Couverture <Sujet> 1.jpg`… Florimond écrit lui-même le titre et pose la couverture (demande du 10/12/2026).
-  Les envoyer avec les MP4.
-- Un seul message (SendUserMessage) : pour chaque vidéo, le numéro, la date de publication, le sujet, la durée, et la
-  description ; puis envoyer les MP4 (SendUserFile). Terminer par : « Réponds "ok pour tout", ou "ok sauf 2, 5" pour que
-  je refasse certaines vidéos. Tant que tu n'as pas répondu, rien n'est publié. »
-- Quand il valide : `valide_par_florimond: true`, `status: "validee"` pour chaque vidéo validée, puis appliquer tout de
-  suite la **mise en file Buffer** (§8 bis) : elle programme les vidéos les plus proches (3 jours d'avance au maximum) ;
-  les autres attendent et la tâche du matin (§11) les ajoute au fur et à mesure. Commit + push.
-- S'il refuse une vidéo : la refaire (nouveau sujet ou correction demandée), nouvelle validation.
+- Message à Florimond (SendUserMessage), **pour information, sans attendre de réponse** : pour chaque vidéo la date
+  de publication, le sujet, la durée et la description, puis les MP4 et les couvertures (SendUserFile). Terminer par :
+  « Tout est programmé automatiquement. Si tu veux en annuler ou en faire refaire une, dis-le-moi. »
+- S'il demande d'annuler ou de refaire une vidéo : `delete_post` sur ses 3 publications Buffer (si programmées),
+  `status: "annulee"` ou refaire la vidéo, puis la remettre en file.
 
 ## 8 bis. Mise en file Buffer (3 vidéos d'avance, 9 publications au maximum)
 
 1. `mcp__Buffer_Histoires_Oubli_es__list_posts` (`organizationId`, `status: ["scheduled"]`) → N = nombre de
    publications programmées. Limite du forfait : 10 ; on s'arrête à **9** (3 vidéos × 3 réseaux).
-2. Prendre les entrées `valide_par_florimond: true` et `status: "validee"`, par date croissante. Tant que N + 3 ≤ 9 :
+2. Prendre les entrées `prete_a_publier: true` et `status: "prete"`, par date croissante. Tant que N + 3 ≤ 9 :
    créer les 3 publications de la vidéo avec `create_post`, `mode: "customScheduled"`, `schedulingType: "automatic"`,
    `dueAt` = `<date>T18:30:00+01:00` (heure d'hiver ; `+02:00` de fin mars à fin octobre), `text` = la description,
    `assets: [{"video": {"id": "<buffer_asset_id>"}}]` :
@@ -143,9 +149,9 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
    - YouTube (`6b1b0b655ead0a865d882b1d`) : `metadata.youtube = {"type": "short", "title": "<titre #shorts>",
      "categoryId": "27", "privacy": "public"}`.
    Noter les 3 ids dans `buffer_posts` (`tiktok`, `instagram`, `youtube`), `status: "scheduled"`, N += 3.
-3. Si la date d'une vidéo validée est déjà passée (ou 18:30 aujourd'hui est passé), la mettre au premier jour libre
+3. Si la date d'une vidéo prête est déjà passée (ou 18:30 aujourd'hui est passé), la mettre au premier jour libre
    (sans vidéo prévue) à 18:30, mettre à jour sa `date` dans `history.json` et le signaler à Florimond.
-4. Jamais deux vidéos le même jour. Jamais une vidéo sans `valide_par_florimond: true`. Jamais le connecteur
+4. Jamais deux vidéos le même jour. Jamais une vidéo sans `prete_a_publier: true`. Jamais le connecteur
    « Buffer » de Webora.
 5. Si `create_post` échoue sur un réseau : ne pas recréer les réseaux déjà programmés ; réessayer une fois ce réseau,
    sinon noter l'erreur et prévenir Florimond (quelle vidéo, quel réseau, quel message d'erreur).
@@ -153,10 +159,10 @@ on les lui montre, on attend sa réponse. Sa réponse peut couvrir toute la sema
 ## 9. history.json
 
 Une entrée par vidéo : `{"date", "slug", "sujet", "type", "duree_s", "plateforme", "description", "titre_youtube",
-"buffer_asset_id", "buffer_posts", "status", "valide_par_florimond"}`.
+"buffer_asset_id", "buffer_posts", "status", "prete_a_publier"}`.
 `plateforme` : `"buffer"` pour les nouvelles vidéos (`"vidiq"` pour les anciennes, qui ont à la place `uploadId`,
-`postId`, `revision`, `youtube_publicationId`, `youtube`). `status` : `draft` → `validee` → `scheduled` → `sent`
-(ou `error`). Supprimer du dépôt les MP4 de plus de 14 jours (déjà publiés) pour garder le dépôt léger.
+`postId`, `revision`, `youtube_publicationId`, `youtube`, `valide_par_florimond`). `status` : `draft` → `prete` →
+`scheduled` → `sent` (ou `error`, `bloquee`, `annulee`). Supprimer du dépôt les MP4 de plus de 14 jours (déjà publiés) pour garder le dépôt léger.
 
 ## 10. En cas de problème
 
@@ -165,7 +171,7 @@ précisément à Florimond ce qui bloque et pour quelle date.
 
 ## 11. Tâche quotidienne du matin (vers 10:00)
 
-Florimond a validé les vidéos le dimanche : programmer celles qu'il a validées est son accord, rien à lui redemander.
+Publication automatique décidée par Florimond (10/12/2026) : programmer les vidéos prêtes ne demande aucun accord.
 
 1. Cloner le dépôt, lire `history.json`.
 2. **Bilan d'hier** : `list_posts` sur l'organisation Buffer Histoires Oubliées avec `status: ["sent", "error"]` et
@@ -176,8 +182,8 @@ Florimond a validé les vidéos le dimanche : programmer celles qu'il a validée
    `youtube: "pending"`.
 5. Commit + push de `history.json`.
 6. Ne rien envoyer à Florimond si tout va bien. En cas de problème (chaîne déconnectée, erreur de publication, plus
-   aucune vidéo validée en réserve alors que la file est vide demain), lui écrire un message court en français.
-7. Ne jamais programmer une entrée sans `valide_par_florimond: true`, et ne jamais toucher au Buffer de Webora.
+   aucune vidéo prête en réserve alors que la file est vide demain), lui écrire un message court en français.
+7. Ne jamais programmer une entrée sans `prete_a_publier: true`, et ne jamais toucher au Buffer de Webora.
 
 ## 12. Ancien circuit vidIQ (vidéos jusqu'au 13/12/2026)
 
