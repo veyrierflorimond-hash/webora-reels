@@ -22,7 +22,7 @@
     "duree_s": 78,
     "uploadId": "6085ea17-24b6-4e68-af9f-b95dd5885adc",
     "postId": "b1ee25ad-88ee-4cda-854e-7d3c3f625c8d",
-    "status": "scheduled",
+    "status": "sent",
     "revision": "69f93eae-aad7dc38",
     "valide_par_florimond": true,
     "youtube_publicationId": "12b23252-1259-459b-9956-f0b915762b17",
@@ -48,10 +48,11 @@
     "revision": "168a00ed-67bcafe7-a4c0ce98",
     "valide_par_florimond": true,
     "youtube_publicationId": "73c7ebf1-bfa8-4ea2-b2be-9c81c2e00d0d",
-    "youtube": "pending",
+    "youtube": "done",
     "plateforme": "vidiq",
     "musique": true,
-    "style": "petits sous-titres, sans titre"
+    "style": "petits sous-titres, sans titre",
+    "youtube_url": "https://www.youtube.com/watch?v=TKYwtym9yPw"
   },
   {
     "date": "2026-12-13",
