@@ -182,7 +182,7 @@
     "plateforme": "buffer",
     "description": "147 personnes sur un radeau… 13 jours plus tard, ils ne sont plus que 15. Histoire vraie du naufrage de la Méduse, qui a inspiré le célèbre tableau de Géricault. Et toi, tu aurais tenu treize jours sur ce radeau ?\n\n#histoirevraie #histoire #radeaudelameduse #naufrage #gericault",
     "titre_youtube": "Le radeau de la Méduse : 147 naufragés, 13 jours en mer #shorts",
-    "buffer_asset_id": null,
+    "buffer_asset_id": "6b1ed3c3936793d3fd2a4e9e",
     "buffer_posts": {},
     "musique": "drame",
     "video": "histoires-oubliees/videos/2026-12-18_radeau_meduse.mp4",
@@ -192,9 +192,10 @@
       "https://EN.wikipedia.com/wiki/The_Raft_of_the_Medusa",
       "https://www.larousse.fr/encyclopedie/oeuvre/le_Radeau_de_%C2%AB_la_M%C3%A9duse_%C2%BB/181410"
     ],
-    "status": "bloquee",
-    "prete_a_publier": false,
-    "raison_blocage": "Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier."
+    "status": "prete",
+    "prete_a_publier": true,
+    "valide_par_florimond": true,
+    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier.) — publication telle quelle demandée par Florimond le 13/12/2026."
   },
   {
     "date": "2026-12-19",
@@ -205,7 +206,7 @@
     "plateforme": "buffer",
     "description": "Vivre à Versailles près de Louis XIV faisait rêver… mais pour les courtisans, c'était un enfer. Histoire vraie. Et toi, tu aurais supporté la vie de courtisan ?\n\n#histoirevraie #histoire #versailles #louisxiv #histoiredefrance",
     "titre_youtube": "Pourquoi c'était l'enfer d'être courtisan à Versailles #shorts",
-    "buffer_asset_id": null,
+    "buffer_asset_id": "6b1ed3c58181bcd74618b4e1",
     "buffer_posts": {},
     "musique": "leger",
     "video": "histoires-oubliees/videos/2026-12-19_enfer_versailles.mp4",
@@ -216,9 +217,10 @@
       "https://www.historyskills.com/classroom/modern-history/versailles-court-etiquette/",
       "https://www.rachellaudan.com/2009/06/dining-at-versailles-not-always-good-news.html"
     ],
-    "status": "bloquee",
-    "prete_a_publier": false,
-    "raison_blocage": "Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication."
+    "status": "prete",
+    "prete_a_publier": true,
+    "valide_par_florimond": true,
+    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication.) — publication telle quelle demandée par Florimond le 13/12/2026."
   },
   {
     "date": "2026-12-20",
