@@ -70,5 +70,176 @@
     "plateforme": "vidiq",
     "musique": true,
     "style": "petits sous-titres, sans titre"
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "medecin_peste",
+    "sujet": "L'enfer d'être médecin pendant la peste",
+    "type": "L'enfer de…",
+    "duree_s": 78,
+    "plateforme": "buffer",
+    "description": "Ton métier : entrer là où tout le monde fuit. Pourquoi c'était l'enfer d'être médecin de peste. Histoire vraie. Et toi, tu aurais accepté ce métier ?\n\n#histoirevraie #histoire #peste #medecindepeste #histoiredefrance",
+    "titre_youtube": "Pourquoi c'était l'enfer d'être médecin de peste #shorts",
+    "buffer_asset_id": "6b1e59b327e599f27e679dcd",
+    "buffer_posts": {
+      "tiktok": "6b1e59cd2efac0defc063033",
+      "instagram": "6b1e59cd4e5641fbccae5cda",
+      "youtube": "6b1e59cebee0e9daaecbef9d"
+    },
+    "musique": "drame",
+    "video": "histoires-oubliees/videos/2026-12-14_medecin_peste.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plague_doctor_costume",
+      "https://en.wikipedia.org/wiki/Plague_doctor",
+      "https://www.nationalgeographic.com/history/article/plague-doctors-beaked-masks-coronavirus",
+      "https://www.livescience.com/plague-doctors.html",
+      "https://wellcomecollection.org/articles/XvBkkhAAACIAu44I"
+    ],
+    "status": "scheduled",
+    "prete_a_publier": true
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "masque_de_fer",
+    "sujet": "L'homme au masque de fer",
+    "type": "Mystère",
+    "duree_s": 79,
+    "plateforme": "buffer",
+    "description": "Pendant 34 ans, personne n'a eu le droit de voir son visage. Histoire vraie : le prisonnier masqué de Louis XIV, dont on ignore toujours l'identité. Et toi, qui crois-tu qu'il était ?\n\n#histoirevraie #histoire #masquedefer #louisXIV #mystere",
+    "titre_youtube": "L'homme au masque de fer : le prisonnier sans visage de Louis XIV #shorts",
+    "buffer_asset_id": "6b1e59b52fc1563b904a6103",
+    "buffer_posts": {
+      "tiktok": "6b1e59e0bee0e9daaecbf301",
+      "instagram": "6b1e59e0cc218f1d97931fa5",
+      "youtube": "6b1e59e12efac0defc06353e"
+    },
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2026-12-15_masque_de_fer.mp4",
+    "sources": [
+      "https://www.historytoday.com/archive/months-past/death-man-iron-mask",
+      "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
+      "https://fr.wikipedia.org/wiki/Homme_au_masque_de_fer"
+    ],
+    "status": "scheduled",
+    "prete_a_publier": true
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "hiroo_onoda",
+    "sujet": "Hiroo Onoda, le soldat qui n'a jamais arrêté la guerre (1945–1974)",
+    "type": "Destin",
+    "duree_s": 81,
+    "plateforme": "buffer",
+    "description": "Pendant 29 ans, ce soldat a continué la guerre dans la jungle… sans savoir qu'elle était finie. Histoire vraie. Et toi, tu aurais cru les tracts… ou ton chef ?\n\n#histoirevraie #histoire #hirooonoda #secondeguerremondiale #japon",
+    "titre_youtube": "Ce soldat a continué la guerre 29 ans sans savoir qu'elle était finie #shorts",
+    "buffer_asset_id": "6b1e59b6ee74fb26b3c18f1e",
+    "buffer_posts": {
+      "tiktok": "6b1e59e2cc218f1d97932163",
+      "instagram": "6b1e59e2cc218f1d9793236a",
+      "youtube": "6b1e59e374fb1334093f2933"
+    },
+    "musique": "aventure",
+    "video": "histoires-oubliees/videos/2026-12-16_hiroo_onoda.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+      "https://www.nippon.com/en/japan-topics/today03120/",
+      "https://news.usni.org/2014/01/17/japanese-soldier-surrendered-29-years-world-war-ii-dies-91",
+      "https://www.historyhit.com/hiroo-onoda-the-japanese-soldier-who-refused-to-surrender/",
+      "https://en.wikipedia.org/wiki/Norio_Suzuki_(explorer)"
+    ],
+    "status": "scheduled",
+    "prete_a_publier": true
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "danse_strasbourg",
+    "sujet": "L'épidémie de danse de Strasbourg (1518)",
+    "type": "Mystère",
+    "duree_s": 83,
+    "plateforme": "buffer",
+    "description": "En 1518, à Strasbourg, des centaines de personnes se sont mises à danser… sans pouvoir s'arrêter. Histoire vraie. Et toi, tu crois à quoi : maladie, malédiction… ou peur collective ?\n\n#histoirevraie #histoire #strasbourg #mystere #moyenage",
+    "titre_youtube": "L'épidémie de danse de Strasbourg : ils dansaient sans pouvoir s'arrêter (1518) #shorts",
+    "buffer_asset_id": "6b1e59b88181bcd746185a65",
+    "buffer_posts": {},
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2026-12-17_danse_strasbourg.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+      "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+      "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+      "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+    ],
+    "status": "prete",
+    "prete_a_publier": true
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "radeau_meduse",
+    "sujet": "Le radeau de la Méduse (1816)",
+    "type": "Destin",
+    "duree_s": 81,
+    "plateforme": "buffer",
+    "description": "147 personnes sur un radeau… 13 jours plus tard, ils ne sont plus que 15. Histoire vraie du naufrage de la Méduse, qui a inspiré le célèbre tableau de Géricault. Et toi, tu aurais tenu treize jours sur ce radeau ?\n\n#histoirevraie #histoire #radeaudelameduse #naufrage #gericault",
+    "titre_youtube": "Le radeau de la Méduse : 147 naufragés, 13 jours en mer #shorts",
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "musique": "drame",
+    "video": "histoires-oubliees/videos/2026-12-18_radeau_meduse.mp4",
+    "sources": [
+      "https://www.herodote.net/2_juillet_1816-evenement-18160702.php",
+      "https://wikipedia.com/wiki/Medusa_(ship)",
+      "https://EN.wikipedia.com/wiki/The_Raft_of_the_Medusa",
+      "https://www.larousse.fr/encyclopedie/oeuvre/le_Radeau_de_%C2%AB_la_M%C3%A9duse_%C2%BB/181410"
+    ],
+    "status": "bloquee",
+    "prete_a_publier": false,
+    "raison_blocage": "Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier."
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "enfer_versailles",
+    "sujet": "L'enfer d'être courtisan à Versailles",
+    "type": "L'enfer de…",
+    "duree_s": 80,
+    "plateforme": "buffer",
+    "description": "Vivre à Versailles près de Louis XIV faisait rêver… mais pour les courtisans, c'était un enfer. Histoire vraie. Et toi, tu aurais supporté la vie de courtisan ?\n\n#histoirevraie #histoire #versailles #louisxiv #histoiredefrance",
+    "titre_youtube": "Pourquoi c'était l'enfer d'être courtisan à Versailles #shorts",
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "musique": "leger",
+    "video": "histoires-oubliees/videos/2026-12-19_enfer_versailles.mp4",
+    "sources": [
+      "https://en.chateauversailles.fr/discover/history/key-dates/courtiers",
+      "https://en.wikipedia.org/wiki/Levee_(ceremony)",
+      "https://www.herodote.net/Dans_l_intimite_de_la_chambre_du_Roi_Soleil_-synthese-3014.php",
+      "https://www.historyskills.com/classroom/modern-history/versailles-court-etiquette/",
+      "https://www.rachellaudan.com/2009/06/dining-at-versailles-not-always-good-news.html"
+    ],
+    "status": "bloquee",
+    "prete_a_publier": false,
+    "raison_blocage": "Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication."
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "violet_jessop",
+    "sujet": "Violet Jessop, survivante de trois naufrages",
+    "type": "Destin",
+    "duree_s": 87,
+    "plateforme": "buffer",
+    "description": "Elle était sur le Titanic… et ce n'était même pas sa seule catastrophe en mer. Histoire vraie. Et toi, après le Titanic, tu serais remonté sur un bateau ?\n\n#histoirevraie #histoire #titanic #violetjessop #paquebot",
+    "titre_youtube": "Elle a survécu au Titanic… et à son frère jumeau #shorts",
+    "buffer_asset_id": "6b1e59b975ca88f1d01c4737",
+    "buffer_posts": {},
+    "musique": "aventure",
+    "video": "histoires-oubliees/videos/2026-12-20_violet_jessop.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Violet_Jessop",
+      "https://www.history.co.uk/articles/unsinkable-violet-jessop",
+      "https://www.mentalfloss.com/history/titanic/unsinkable-violet-jessop",
+      "https://www.nationalgeographic.com/magazine/article/titanic-woman-survivor-nurse-illness-unsinkable",
+      "https://en.wikipedia.org/wiki/HMHS_Britannic"
+    ],
+    "status": "prete",
+    "prete_a_publier": true
   }
 ]
