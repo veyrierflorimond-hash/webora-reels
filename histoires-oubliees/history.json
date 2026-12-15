@@ -121,8 +121,10 @@
       "https://www.nationalgeographic.com/history/history-magazine/article/who-was-the-man-in-the-iron-mask-dumas",
       "https://fr.wikipedia.org/wiki/Homme_au_masque_de_fer"
     ],
-    "status": "scheduled",
-    "prete_a_publier": true
+    "status": "sent",
+    "prete_a_publier": true,
+    "youtube_url": "https://www.youtube.com/watch?v=JbRe0l0kDvA",
+    "note": "YouTube refusé à 18:30 (limite quotidienne de la chaîne) ; chaîne vérifiée par Florimond, renvoyé à 19:17 avec succès."
   },
   {
     "date": "2026-12-16",
