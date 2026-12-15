@@ -134,13 +134,13 @@ Description (une pour tous les réseaux) : une phrase d'accroche sur l'affaire (
 
 ## 9. Couvertures et message à Florimond (pour information, sans attendre de réponse)
 
-Couvertures (demande de Florimond, 15/12/2026) : pour chaque vidéo, **3 couvertures AVEC titre**, au format vertical
-1080x1920, faites pour donner le plus envie possible de cliquer. Outil : `python3 faits-criminels/couverture.py
-<illustration> <centre_x> "<BADGE>" "<LIGNE BLANCHE>" "<LIGNE ROUGE>" "<sous-titre>" "<sortie>" [haut|bas]`.
-- Badge : `<RÉGION COURTE> · <ANNÉE>` (ex. `PROVENCE · 1952`, `BRETAGNE · 1851`). Sous-titre : `L'affaire <Nom>`.
-- 3 accroches différentes, courtes, en majuscules, vraies (vérifiées) : un fait choc (« IL AVAIT 75 ANS »), une question
-  ou un doute (« COUPABLE ? », « ET S'IL ÉTAIT INNOCENT ? »), un mystère ou un chiffre (« 3 ANGLAIS TUÉS PRÈS DE CETTE FERME »).
-  Ligne rouge avec `|` pour passer à la ligne. Rien de sanglant, aucun mot sur la façon de tuer.
+Couvertures (demande de Florimond, 15/12/2026) : pour chaque vidéo, **3 couvertures qui reprennent le titre de la vidéo**,
+au format vertical 1080x1920. Outil : `python3 faits-criminels/couverture.py <illustration> <centre_x> "<BADGE>"
+"UN FAIT CRIMINEL|DANS TA RÉGION" "<RÉGION COURTE>" "" "<sortie>" [haut|bas]`.
+- Toujours le même titre que la vidéo : « UN FAIT CRIMINEL / DANS TA RÉGION » en blanc, puis la région en rouge, en nom
+  court : PROVENCE, BRETAGNE, NORMANDIE, HAUTS-DE-FRANCE, GRAND EST, BOURGOGNE, FRANCHE-COMTÉ, ÎLE-DE-FRANCE, CENTRE,
+  PAYS DE LA LOIRE, NOUVELLE-AQUITAINE, OCCITANIE, AUVERGNE, RHÔNE-ALPES, CORSE (prendre celui qui correspond au lieu).
+- Badge rouge : `L'AFFAIRE <NOM> · <ANNÉE>` (ex. `L'AFFAIRE DOMINICI · 1952`). Pas de sous-titre.
 - Une illustration différente par couverture, cadrée sur le visage ou le lieu le plus fort. **Le texte ne cache jamais un
   visage** : `bas` quand le personnage est en haut de l'image, `haut` sinon. Regarder les 3 couvertures avant de les envoyer.
 - Noms : `Couverture <Affaire> 1.jpg`, `2.jpg`, `3.jpg`. Noter `couvertures_envoyees: true` dans l'entrée de `history.json` une fois envoyées.
