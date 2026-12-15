@@ -96,7 +96,7 @@
       "https://www.livescience.com/plague-doctors.html",
       "https://wellcomecollection.org/articles/XvBkkhAAACIAu44I"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true
   },
   {
@@ -161,7 +161,11 @@
     "description": "En 1518, à Strasbourg, des centaines de personnes se sont mises à danser… sans pouvoir s'arrêter. Histoire vraie. Et toi, tu crois à quoi : maladie, malédiction… ou peur collective ?\n\n#histoirevraie #histoire #strasbourg #mystere #moyenage",
     "titre_youtube": "L'épidémie de danse de Strasbourg : ils dansaient sans pouvoir s'arrêter (1518) #shorts",
     "buffer_asset_id": "6b1e59b88181bcd746185a65",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b21040e58b62afa442d7145",
+      "instagram": "6b21040e58b62afa442d7352",
+      "youtube": "6b21040fe8a49a7f8b860f80"
+    },
     "musique": "mystere",
     "video": "histoires-oubliees/videos/2026-12-17_danse_strasbourg.mp4",
     "sources": [
@@ -170,7 +174,7 @@
       "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
       "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "prete_a_publier": true
   },
   {
