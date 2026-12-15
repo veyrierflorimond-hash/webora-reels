@@ -9,9 +9,9 @@ une accusation, jamais comme un crime prouvé. Alterner les régions : jamais la
 | # | Région (nom exact du geojson) | Affaire | Lieu de l'affaire (point sur la carte) | Statut |
 | --- | --- | --- | --- | --- |
 | 1 | Provence-Alpes-Côte d'Azur | L'affaire Dominici (1952) | Lurs 43.97, 5.89 | faite (15/12/2026) |
-| 2 | Bretagne | Hélène Jégado, la cuisinière empoisonneuse (jugée à Rennes en 1851) | Rennes 48.11, -1.68 | à faire |
-| 3 | Pays de la Loire | Les sœurs Papin (Le Mans, 1933) | Le Mans 48.00, 0.20 | à faire |
-| 4 | Île-de-France | Landru, le « Barbe-Bleue » de Gambais (1915-1919) | Gambais 48.77, 1.68 | à faire |
+| 2 | Bretagne | Hélène Jégado, la cuisinière empoisonneuse (jugée à Rennes en 1851) | Rennes 48.11, -1.68 | faite (16/12/2026) |
+| 3 | Pays de la Loire | Les sœurs Papin (Le Mans, 1933) | Le Mans 48.00, 0.20 | faite (18/12/2026) |
+| 4 | Île-de-France | Landru, le « Barbe-Bleue » de Gambais (1915-1919) | Gambais 48.77, 1.68 | faite (20/12/2026) |
 | 5 | Occitanie | L'affaire Calas (Toulouse, 1761-1762) — un innocent exécuté | Toulouse 43.60, 1.44 | à faire |
 | 6 | Normandie | Pierre Rivière (Aunay-sur-Odon, 1835) | Aunay-sur-Odon 49.02, -0.63 | à faire |
 | 7 | Auvergne-Rhône-Alpes | L'auberge rouge de Peyrebeille (Ardèche, procès 1833) | Lanarce 44.73, 4.00 | à faire |
