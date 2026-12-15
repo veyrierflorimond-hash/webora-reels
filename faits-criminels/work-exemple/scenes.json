@@ -1,0 +1,255 @@
+{
+ "music": "mystere.mp3",
+ "highlights": [
+  "criminel",
+  "sud",
+  "1952",
+  "drummond",
+  "elizabeth",
+  "lurs",
+  "nationale",
+  "dominici",
+  "grand'terre",
+  "nuit",
+  "morts",
+  "gaston",
+  "avoue",
+  "nier",
+  "1954",
+  "mort",
+  "1960",
+  "gaulle",
+  "tueur",
+  "commentaire",
+  "région"
+ ],
+ "scenes": [
+  {
+   "frames": "intro",
+   "audio": "v01.mp3",
+   "text": "Un fait criminel dans ta région… Les gens du Sud, c'est à votre tour.",
+   "words": "w01.json",
+   "nocap": true
+  },
+  {
+   "image": "img_voiture.png",
+   "audio": "v02.mp3",
+   "text": "Août 1952. Une famille anglaise passe ses vacances en Provence : Jack Drummond, un scientifique célèbre, sa femme Anne, et leur fille Elizabeth, dix ans.",
+   "cam": [
+    [
+     0,
+     0.3,
+     0.55,
+     0.95
+    ],
+    [
+     1,
+     0.22,
+     0.6,
+     0.75
+    ]
+   ],
+   "words": "w02.json"
+  },
+  {
+   "image": "img_voiture.png",
+   "audio": "v03.mp3",
+   "text": "Le soir du 4 août, ils s'arrêtent pour dormir au bord de la nationale 96, près du petit village de Lurs.",
+   "cam": [
+    [
+     0,
+     0.24,
+     0.6,
+     0.78
+    ],
+    [
+     1,
+     0.55,
+     0.55,
+     0.9
+    ]
+   ],
+   "words": "w03.json"
+  },
+  {
+   "image": "img_voiture.png",
+   "audio": "v04.mp3",
+   "text": "À moins de deux cents mètres, il y a une ferme : la Grand'Terre. Celle de la famille Dominici.",
+   "cam": [
+    [
+     0,
+     0.6,
+     0.5,
+     0.95
+    ],
+    [
+     1,
+     0.86,
+     0.33,
+     0.6
+    ]
+   ],
+   "words": "w04.json"
+  },
+  {
+   "image": "img_ferme.png",
+   "audio": "v05.mp3",
+   "text": "Dans la nuit, des coups de feu claquent. Au petit matin, les trois Anglais sont retrouvés morts.",
+   "cam": [
+    [
+     0,
+     0.3,
+     0.55,
+     1.0
+    ],
+    [
+     1,
+     0.25,
+     0.6,
+     0.8
+    ]
+   ],
+   "words": "w05.json"
+  },
+  {
+   "image": "img_ferme.png",
+   "audio": "v06.mp3",
+   "text": "Toute la France se passionne pour l'enquête. Et les soupçons se tournent vite vers la ferme d'à côté.",
+   "cam": [
+    [
+     0,
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.64,
+     0.36,
+     0.7
+    ]
+   ],
+   "words": "w06.json"
+  },
+  {
+   "image": "img_interro.png",
+   "audio": "v07.mp3",
+   "text": "Pendant plus d'un an, les Dominici se contredisent. Puis deux des fils accusent leur propre père : Gaston, soixante-quinze ans.",
+   "cam": [
+    [
+     0,
+     0.68,
+     0.45,
+     0.95
+    ],
+    [
+     1,
+     0.25,
+     0.5,
+     0.85
+    ]
+   ],
+   "words": "w07.json"
+  },
+  {
+   "image": "img_interro.png",
+   "audio": "v08.mp3",
+   "text": "Le vieux patriarche avoue… avant de tout nier.",
+   "cam": [
+    [
+     0,
+     0.22,
+     0.45,
+     0.85
+    ],
+    [
+     1,
+     0.18,
+     0.38,
+     0.6
+    ]
+   ],
+   "words": "w08.json"
+  },
+  {
+   "image": "img_proces.png",
+   "audio": "v09.mp3",
+   "text": "En 1954, il est quand même condamné à mort.",
+   "cam": [
+    [
+     0,
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.46,
+     0.45,
+     0.75
+    ]
+   ],
+   "words": "w09.json"
+  },
+  {
+   "image": "img_proces.png",
+   "audio": "v10.mp3",
+   "text": "Mais trop de questions restent sans réponse. Sa peine est commuée, et en 1960, le général de Gaulle le libère.",
+   "cam": [
+    [
+     0,
+     0.5,
+     0.45,
+     0.9
+    ],
+    [
+     1,
+     0.82,
+     0.4,
+     0.8
+    ]
+   ],
+   "words": "w10.json"
+  },
+  {
+   "image": "img_interro.png",
+   "audio": "v11.mp3",
+   "text": "Gaston Dominici était-il vraiment le tueur ? Plus de soixante-dix ans après, personne n'en est sûr.",
+   "cam": [
+    [
+     0,
+     0.2,
+     0.42,
+     0.75
+    ],
+    [
+     1,
+     0.18,
+     0.36,
+     0.56
+    ]
+   ],
+   "words": "w11.json"
+  },
+  {
+   "image": "carte_fin.png",
+   "audio": "v12.mp3",
+   "text": "Et toi, tu viens d'où ? Dis-le en commentaire : la prochaine affaire sera peut-être chez toi.",
+   "cam": [
+    [
+     0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     1,
+     0.5,
+     0.5,
+     0.94
+    ]
+   ],
+   "words": "w12.json"
+  }
+ ]
+}
