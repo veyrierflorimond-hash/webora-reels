@@ -9,9 +9,9 @@ Tout est en français.
 | Élément | Valeur |
 | --- | --- |
 | Concept | « Un fait criminel dans ta région… les Bretons, c'est à votre tour. » Une affaire par vidéo, une région à la fois |
-| Réseaux | Instagram **webora.agence**, TikTok **webora.agence**, et la chaîne YouTube que Florimond va créer |
+| Réseaux | Instagram et TikTok (anciens comptes webora.agence, renommés **Crime en Région**) et YouTube **Crime en Région** |
 | Buffer (publication) | connecteur **« Buffer »** (outils `mcp__Buffer__*`), organisation « My organization » `6b0de5ae885702045e94e231` (compte veyrierflo25@gmail.com). Forfait gratuit : 3 chaînes, **10 publications programmées maximum** |
-| Chaînes Buffer | Instagram `6b0de65a8541f09ecbfccd5a` ; TikTok `6b10a0758541f09ecb24c5ac` ; YouTube : pas encore connecté (le chercher avec `list_channels` à chaque séance ; s'il apparaît, publier aussi dessus) |
+| Chaînes Buffer | Instagram `6b0de65a8541f09ecbfccd5a` ; TikTok `6b10a0758541f09ecb24c5ac` ; YouTube « Crime en Région » `6b216388b77058c040d30ac7` (connecté le 15/12/2026) |
 | ⚠️ Ne jamais utiliser | le connecteur « Buffer Histoires Oubliées » (outils `mcp__Buffer_Histoires_Oubli_es__*`) : il est réservé à Histoires Oubliées |
 | Voix (ElevenLabs) | **Sid**, voice id `V8kvppYJoYqSL61Tr8Dn`, modèle `eleven_v4`, `generations_count: 1` (choix de Florimond, 15/12/2026 : voix grave, rapide, tendue). Ne jamais changer de voix sans son accord |
 | Images (ElevenLabs) | modèle `gpt-image-2.5-sunburst`, `generations_count: 1`, sortie 1280x720 ; **4 images** par vidéo |
@@ -120,12 +120,12 @@ Description (une pour tous les réseaux) : une phrase d'accroche sur l'affaire (
    `processing`, vérifier avec `list_assets` jusqu'à `ready`. Si l'envoi par lien échoue, utiliser `file` (nom + taille) puis
    le PUT indiqué. Un fichier envoyé ne publie rien.
 3. Mise en file (limite Buffer : 10 publications programmées) : `list_posts` (`status: ["scheduled"]`) → N. Par date
-   croissante, tant que N + (nombre de réseaux) ≤ 10, créer une publication par réseau avec `create_post`,
+   croissante, tant que N + 3 ≤ 9 (3 réseaux : 3 vidéos d'avance au maximum), créer une publication par réseau avec `create_post`,
    `mode: "customScheduled"`, `schedulingType: "automatic"`, `dueAt` = `<date>T19:00:00+01:00`, `text` = la description,
    `assets: [{"video": {"id": "<buffer_asset_id>"}}]` :
    - Instagram : `metadata.instagram = {"type": "reel", "shouldShareToFeed": true}` ;
    - TikTok : `metadata.tiktok = {"isAiGenerated": true}` ;
-   - YouTube (si connecté) : `metadata.youtube = {"type": "short", "title": "<titre>", "categoryId": "24", "privacy": "public"}`.
+   - YouTube : `metadata.youtube = {"type": "short", "title": "<titre>", "categoryId": "24", "privacy": "public", "isAiGenerated": true}`.
    Noter les ids dans `buffer_posts`, `status: "scheduled"`. Les vidéos qui ne rentrent pas attendent : la tâche du matin
    (§10) les ajoute au fur et à mesure.
 4. Une date déjà passée → mettre la vidéo au prochain jour libre du calendrier (§1) et mettre à jour `date`.
