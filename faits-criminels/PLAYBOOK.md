@@ -17,7 +17,7 @@ Tout est en français.
 | Images (ElevenLabs) | modèle `gpt-image-2.5-sunburst`, `generations_count: 1`, sortie 1280x720 ; **4 images** par vidéo |
 | Musique | `histoires-oubliees/musiques/mystere.mp3` (le moteur la trouve tout seul) |
 | Hébergement | `faits-criminels/videos/<date>_<slug>.mp4` dans ce dépôt public, lien raw `https://raw.githubusercontent.com/veyrierflorimond-hash/webora-reels/main/faits-criminels/videos/<fichier>` |
-| Coût | environ **1 535 crédits ElevenLabs** par vidéo (voix ~610, 4 images ~760, transcription ~165) |
+| Coût | environ **1 975 crédits ElevenLabs** par vidéo (voix ~1 050, 4 images ~760, transcription ~165) |
 
 Publication **automatique** (décision de Florimond, 15/12/2026) : une vidéo qui passe tous les contrôles (§7) est
 programmée sans attendre son accord. Il reçoit les vidéos pour information et peut demander d'en annuler ou d'en refaire.
@@ -63,12 +63,15 @@ programmée sans attendre son accord. Il reçoit les vidéos pour information et
 
 1. `creative_create_flow` nommé `Crime <date> <slug>` ; passer ce `flow_id` à toutes les générations de la vidéo.
 2. `creative_generate_speech` : `voice_id: "V8kvppYJoYqSL61Tr8Dn"`, `model_id: "eleven_v4"`, `generations_count: 1`,
-   `prompt` = `"[rythme rapide, voix tendue et angoissante, comme si un danger approchait] "` + le script entier (les lignes
-   séparées par des retours à la ligne). Ne jamais relancer une génération pour « réessayer » sans raison.
+   `prompt` = le script, une ligne par phrase, avec la consigne `[rythme rapide, voix tendue et angoissante, comme si un
+   danger approchait] ` **répétée au début de chaque ligne** (pas seulement la première). Décision de Florimond, 15/12/2026 :
+   avec la consigne au début seulement, l'accroche était parfaite mais la voix changeait pour la suite de l'histoire ; il faut
+   la voix de l'accroche du début à la fin. Coût : environ 1 050 crédits au lieu de 620. Ne jamais relancer une génération
+   pour « réessayer » sans raison.
 3. `creative_transcribe_audio` avec `model_id: "eleven_scribe_v1"`, le même `flow_id` et `connect_from: [<node_id de la voix>]`.
 4. Attendre ~45 s, puis `creative_get_generations` (voix) et `creative_get_flow_run_status` (transcription). Télécharger
    dans `work/<date>/` : `voice.mp3` (preview_url) et `words.json` (`words_download_url`). Copier le script en `script.txt`.
-5. `python3 faits-criminels/decoupe.py work/<date>` → `v01.mp3`… `w01.json`… et `intro_dur.txt`. S'il signale un écart de
+5. `python3 faits-criminels/decoupe.py work/<date>` (retire toutes les consignes `[...]` de la transcription) → `v01.mp3`… `w01.json`… et `intro_dur.txt`. S'il signale un écart de
    mots, comparer la transcription au script (un mot dit différemment) et corriger `script.txt` pour qu'il colle à la voix.
 
 ## 5. Images (4 par vidéo)

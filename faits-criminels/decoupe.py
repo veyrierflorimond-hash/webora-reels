@@ -12,12 +12,16 @@ os.chdir(folder)
 lines = [l.strip() for l in open("script.txt", encoding="utf-8") if l.strip()]
 data = json.load(open("words.json", encoding="utf-8"))
 ws = [w for w in (data["words"] if isinstance(data, dict) else data) if w.get("type", "word") == "word"]
-# Retire le tag de jeu [ ... ] lu en tête par la transcription
-if ws and ws[0]["text"].startswith("["):
-    k = 0
-    while not ws[k]["text"].endswith("]"):
-        k += 1
-    ws = ws[k + 1:]
+# Retire les tags de jeu [ ... ] (en tête ou répétés au début de chaque ligne)
+clean, intag = [], False
+for w in ws:
+    if w["text"].startswith("["):
+        intag = True
+    if not intag:
+        clean.append(w)
+    if intag and w["text"].endswith("]"):
+        intag = False
+ws = clean
 out = subprocess.run(["ffmpeg", "-hide_banner", "-i", "voice.mp3", "-af", "silencedetect=noise=-38dB:d=0.15",
                       "-f", "null", "-"], capture_output=True, text=True).stderr
 S = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]
