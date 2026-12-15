@@ -22,10 +22,10 @@
     "slug": "jegado",
     "sujet": "Hélène Jégado, la cuisinière empoisonneuse (Rennes, 1851)",
     "region": "Bretagne",
-    "duree_s": 75.1,
+    "duree_s": 70.6,
     "description": "1851, en Bretagne : partout où passe la cuisinière Hélène Jégado, les gens meurent. Jusqu'au jour où deux médecins de Rennes trouvent ça étrange. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #bretagne #rennes",
     "titre_youtube": "Hélène Jégado, la cuisinière empoisonneuse : un fait criminel dans ta région #shorts",
-    "buffer_asset_id": "6b21646daa8d7b72fccc20bc",
+    "buffer_asset_id": "6b218392534280c3d48aa144",
     "buffer_posts": {
       "instagram": "6b21647c2b8294be757bdadc",
       "tiktok": "6b21647e060ce710716f8a16",
@@ -40,10 +40,10 @@
     "slug": "papin",
     "sujet": "Les sœurs Papin (Le Mans, 1933)",
     "region": "Pays de la Loire",
-    "duree_s": 73.1,
+    "duree_s": 72.5,
     "description": "1933, au Mans : deux bonnes sans histoire, Christine et Léa Papin, font basculer toute la France en une soirée. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #paysdelaloire #lemans",
     "titre_youtube": "Les sœurs Papin : un fait criminel dans ta région #shorts",
-    "buffer_asset_id": "6b21646febb1dae2b83cb4df",
+    "buffer_asset_id": "6b21845146bea129c92fdb84",
     "buffer_posts": {
       "instagram": "6b216489063e298edf19278a",
       "tiktok": "6b21648a063e298edf1928b5",
@@ -58,12 +58,16 @@
     "slug": "landru",
     "sujet": "Landru, le « Barbe-Bleue » de Gambais (1915-1919)",
     "region": "Île-de-France",
-    "duree_s": 73.2,
+    "duree_s": 73.7,
     "description": "Pendant la Grande Guerre, en Île-de-France : un monsieur sérieux cherche à épouser une veuve. Son nom ? Henri Désiré Landru. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #iledefrance #gambais",
     "titre_youtube": "Landru, le Barbe-Bleue de Gambais : un fait criminel dans ta région #shorts",
-    "buffer_asset_id": "6b21647149f831f550dd3d56",
-    "buffer_posts": {},
-    "status": "prete",
+    "buffer_asset_id": "6b2184527bc3459f2a6e6fcc",
+    "buffer_posts": {
+      "instagram": "6b21847a775bf43bef01486d",
+      "tiktok": "6b21847bf3e0f254b8f91a2a",
+      "youtube": "6b21847c775bf43bef01488b"
+    },
+    "status": "scheduled",
     "prete_a_publier": true,
     "couvertures_envoyees": true
   }
