@@ -134,11 +134,16 @@ Description (une pour tous les réseaux) : une phrase d'accroche sur l'affaire (
 
 ## 9. Couvertures et message à Florimond (pour information, sans attendre de réponse)
 
-Couvertures (demande de Florimond, 15/12/2026, comme pour Histoires Oubliées) : pour chaque vidéo, 2 ou 3 images de
-couverture **sans aucun texte**, au format vertical **1080x1920** : recadrage 9:16 des illustrations de la vidéo sur le sujet
-le plus fort (le suspect, le procès, le lieu du drame), agrandi en LANCZOS avec une légère accentuation. Noms :
-`Couverture <Affaire> 1.jpg`, `Couverture <Affaire> 2.jpg`… Florimond écrit lui-même le titre et pose la couverture.
-Noter `couvertures_envoyees: true` dans l'entrée de `history.json` une fois envoyées.
+Couvertures (demande de Florimond, 15/12/2026) : pour chaque vidéo, **3 couvertures AVEC titre**, au format vertical
+1080x1920, faites pour donner le plus envie possible de cliquer. Outil : `python3 faits-criminels/couverture.py
+<illustration> <centre_x> "<BADGE>" "<LIGNE BLANCHE>" "<LIGNE ROUGE>" "<sous-titre>" "<sortie>" [haut|bas]`.
+- Badge : `<RÉGION COURTE> · <ANNÉE>` (ex. `PROVENCE · 1952`, `BRETAGNE · 1851`). Sous-titre : `L'affaire <Nom>`.
+- 3 accroches différentes, courtes, en majuscules, vraies (vérifiées) : un fait choc (« IL AVAIT 75 ANS »), une question
+  ou un doute (« COUPABLE ? », « ET S'IL ÉTAIT INNOCENT ? »), un mystère ou un chiffre (« 3 ANGLAIS TUÉS PRÈS DE CETTE FERME »).
+  Ligne rouge avec `|` pour passer à la ligne. Rien de sanglant, aucun mot sur la façon de tuer.
+- Une illustration différente par couverture, cadrée sur le visage ou le lieu le plus fort. **Le texte ne cache jamais un
+  visage** : `bas` quand le personnage est en haut de l'image, `haut` sinon. Regarder les 3 couvertures avant de les envoyer.
+- Noms : `Couverture <Affaire> 1.jpg`, `2.jpg`, `3.jpg`. Noter `couvertures_envoyees: true` dans l'entrée de `history.json` une fois envoyées.
 
 Message : pour chaque vidéo, date de publication, affaire, région, durée, description ; puis les MP4 et les couvertures
 (SendUserFile). Terminer par :
