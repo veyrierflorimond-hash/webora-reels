@@ -132,9 +132,16 @@ Description (une pour tous les réseaux) : une phrase d'accroche sur l'affaire (
 5. Si `create_post` échoue sur un réseau : ne pas recréer les réseaux déjà programmés ; réessayer une fois, sinon prévenir
    Florimond (vidéo, réseau, message d'erreur). Si Buffer ne répond pas, réessayer quelques minutes plus tard.
 
-## 9. Message à Florimond (pour information, sans attendre de réponse)
+## 9. Couvertures et message à Florimond (pour information, sans attendre de réponse)
 
-Pour chaque vidéo : date de publication, affaire, région, durée, description ; puis les MP4. Terminer par :
+Couvertures (demande de Florimond, 15/12/2026, comme pour Histoires Oubliées) : pour chaque vidéo, 2 ou 3 images de
+couverture **sans aucun texte**, au format vertical **1080x1920** : recadrage 9:16 des illustrations de la vidéo sur le sujet
+le plus fort (le suspect, le procès, le lieu du drame), agrandi en LANCZOS avec une légère accentuation. Noms :
+`Couverture <Affaire> 1.jpg`, `Couverture <Affaire> 2.jpg`… Florimond écrit lui-même le titre et pose la couverture.
+Noter `couvertures_envoyees: true` dans l'entrée de `history.json` une fois envoyées.
+
+Message : pour chaque vidéo, date de publication, affaire, région, durée, description ; puis les MP4 et les couvertures
+(SendUserFile). Terminer par :
 « Tout est programmé automatiquement. Si tu veux en annuler ou en faire refaire une, dis-le-moi. »
 S'il demande d'annuler : `delete_post` sur ses publications, `status: "annulee"`.
 
@@ -144,7 +151,9 @@ S'il demande d'annuler : `delete_post` sur ses publications, `status: "annulee"`
 2. Bilan : `list_posts` avec `status: ["sent", "error"]` depuis la veille. Une erreur → prévenir Florimond.
    Quand tous les réseaux d'une vidéo sont `sent` → `status: "sent"`.
 3. Compléter la file (§8.3) avec les vidéos `prete_a_publier: true` pas encore programmées.
-4. Si une chaîne YouTube vient d'apparaître dans Buffer, l'ajouter aux prochaines publications (pas aux anciennes).
+4. Couvertures : toute vidéo programmée sans `couvertures_envoyees: true` (et dont la date n'est pas passée) → refaire ses
+   couvertures depuis ses illustrations (§9 ; si les illustrations ne sont plus là, recadrer des images tirées du MP4
+   avec ffmpeg, sans sous-titres visibles) et les envoyer à Florimond avec la date et l'affaire.
 5. Commit + push de `history.json`. Ne rien envoyer à Florimond si tout va bien.
 
 ## 11. history.json
