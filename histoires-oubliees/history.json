@@ -150,9 +150,10 @@
       "https://www.historyhit.com/hiroo-onoda-the-japanese-soldier-who-refused-to-surrender/",
       "https://en.wikipedia.org/wiki/Norio_Suzuki_(explorer)"
     ],
-    "status": "error",
+    "status": "sent",
     "prete_a_publier": true,
-    "note": "TikTok et Instagram envoyés le 16/12 ; YouTube refusé à 18:30 et à 18:41 (limite quotidienne de publications de la chaîne atteinte). Short YouTube encore à envoyer."
+    "note": "YouTube refusé à 18:30 et 18:41 (limite quotidienne de la chaîne) ; reprogrammé à 19:30, envoyé avec succès à 19:32.",
+    "youtube_url": "https://www.youtube.com/shorts/HOcCYtVJWCE"
   },
   {
     "date": "2026-12-17",
