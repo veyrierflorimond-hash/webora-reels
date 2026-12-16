@@ -189,7 +189,11 @@
     "description": "147 personnes sur un radeau… 13 jours plus tard, ils ne sont plus que 15. Histoire vraie du naufrage de la Méduse, qui a inspiré le célèbre tableau de Géricault. Et toi, tu aurais tenu treize jours sur ce radeau ?\n\n#histoirevraie #histoire #radeaudelameduse #naufrage #gericault",
     "titre_youtube": "Le radeau de la Méduse : 147 naufragés, 13 jours en mer #shorts",
     "buffer_asset_id": "6b1ed3c3936793d3fd2a4e9e",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b225592745a6a9f9f69ca9e",
+      "instagram": "6b2255933f3ab6712132c0ee",
+      "youtube": "6b2255935fb06e4363d6fac3"
+    },
     "musique": "drame",
     "video": "histoires-oubliees/videos/2026-12-18_radeau_meduse.mp4",
     "sources": [
@@ -198,7 +202,7 @@
       "https://EN.wikipedia.com/wiki/The_Raft_of_the_Medusa",
       "https://www.larousse.fr/encyclopedie/oeuvre/le_Radeau_de_%C2%AB_la_M%C3%A9duse_%C2%BB/181410"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "prete_a_publier": true,
     "valide_par_florimond": true,
     "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier.) — publication telle quelle demandée par Florimond le 13/12/2026."
