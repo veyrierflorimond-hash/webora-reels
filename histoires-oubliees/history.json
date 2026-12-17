@@ -178,9 +178,10 @@
       "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
       "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true,
-    "note": "YouTube refusé à 18:30 (limite quotidienne de la chaîne) ; reprogrammé à 19:30 le 17/12."
+    "note": "YouTube refusé à 18:30 et 19:30 (limite quotidienne de la chaîne) ; reprogrammé à 20:30, envoyé avec succès à 20:32.",
+    "youtube_url": "https://www.youtube.com/shorts/J-Gr70uWNvk"
   },
   {
     "date": "2026-12-18",
