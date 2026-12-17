@@ -219,7 +219,11 @@
     "description": "Vivre à Versailles près de Louis XIV faisait rêver… mais pour les courtisans, c'était un enfer. Histoire vraie. Et toi, tu aurais supporté la vie de courtisan ?\n\n#histoirevraie #histoire #versailles #louisxiv #histoiredefrance",
     "titre_youtube": "Pourquoi c'était l'enfer d'être courtisan à Versailles #shorts",
     "buffer_asset_id": "6b1ed3c58181bcd74618b4e1",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b23a6f6965f1ed12f22a637",
+      "instagram": "6b23a6f7965f1ed12f22a816",
+      "youtube": "6b23a6f739e4a5cb3fddf390"
+    },
     "musique": "leger",
     "video": "histoires-oubliees/videos/2026-12-19_enfer_versailles.mp4",
     "sources": [
@@ -229,7 +233,7 @@
       "https://www.historyskills.com/classroom/modern-history/versailles-court-etiquette/",
       "https://www.rachellaudan.com/2009/06/dining-at-versailles-not-always-good-news.html"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "prete_a_publier": true,
     "valide_par_florimond": true,
     "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication.) — publication telle quelle demandée par Florimond le 13/12/2026."
