@@ -179,7 +179,8 @@
       "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
     ],
     "status": "scheduled",
-    "prete_a_publier": true
+    "prete_a_publier": true,
+    "note": "YouTube refusé à 18:30 (limite quotidienne de la chaîne) ; reprogrammé à 19:30 le 17/12."
   },
   {
     "date": "2026-12-18",
@@ -207,7 +208,8 @@
     "status": "scheduled",
     "prete_a_publier": true,
     "valide_par_florimond": true,
-    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier.) — publication telle quelle demandée par Florimond le 13/12/2026."
+    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier.) — publication telle quelle demandée par Florimond le 13/12/2026.",
+    "youtube_heure": "19:30"
   },
   {
     "date": "2026-12-19",
@@ -236,7 +238,8 @@
     "status": "scheduled",
     "prete_a_publier": true,
     "valide_par_florimond": true,
-    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication.) — publication telle quelle demandée par Florimond le 13/12/2026."
+    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication.) — publication telle quelle demandée par Florimond le 13/12/2026.",
+    "youtube_heure": "19:30"
   },
   {
     "date": "2026-12-20",

@@ -153,7 +153,9 @@ Les anciennes vidéos (jusqu'au 13/12) ont été validées par lui à la main (`
    - TikTok (`6b1b0b3f5ead0a865d882951`) : `metadata.tiktok = {"isAiGenerated": true}` ;
    - Instagram (`6b1b0b255ead0a865d882818`) : `metadata.instagram = {"type": "reel", "shouldShareToFeed": true}` ;
    - YouTube (`6b1b0b655ead0a865d882b1d`) : `metadata.youtube = {"type": "short", "title": "<titre #shorts>",
-     "categoryId": "27", "privacy": "public"}`.
+     "categoryId": "27", "privacy": "public"}`, et **`dueAt` = `<date>T19:30:00+01:00`** (décision de Florimond,
+     17/12/2026 : YouTube refusait à 18:30 pour « limite quotidienne » trois soirs de suite et acceptait à 19:30).
+     TikTok et Instagram restent à 18:30.
    Noter les 3 ids dans `buffer_posts` (`tiktok`, `instagram`, `youtube`), `status: "scheduled"`, N += 3.
 3. Si la date d'une vidéo prête est déjà passée (ou 18:30 aujourd'hui est passé), la mettre au premier jour libre
    (sans vidéo prévue) à 18:30, mettre à jour sa `date` dans `history.json` et le signaler à Florimond.
