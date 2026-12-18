@@ -252,7 +252,11 @@
     "description": "Elle était sur le Titanic… et ce n'était même pas sa seule catastrophe en mer. Histoire vraie. Et toi, après le Titanic, tu serais remonté sur un bateau ?\n\n#histoirevraie #histoire #titanic #violetjessop #paquebot",
     "titre_youtube": "Elle a survécu au Titanic… et à son frère jumeau #shorts",
     "buffer_asset_id": "6b1e59b975ca88f1d01c4737",
-    "buffer_posts": {},
+    "buffer_posts": {
+        "tiktok": "6b24f86e53ff05cb2915256d",
+        "instagram": "6b24f870b91efb231728222d",
+        "youtube": "6b24f87087fe2d6a447d9047"
+      },
     "musique": "aventure",
     "video": "histoires-oubliees/videos/2026-12-20_violet_jessop.mp4",
     "sources": [
@@ -262,7 +266,8 @@
       "https://www.nationalgeographic.com/magazine/article/titanic-woman-survivor-nurse-illness-unsinkable",
       "https://en.wikipedia.org/wiki/HMHS_Britannic"
     ],
-    "status": "prete",
+    "status": "scheduled",
+      "youtube_heure": "19:30",
     "prete_a_publier": true
   }
 ]
