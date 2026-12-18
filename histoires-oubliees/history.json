@@ -206,11 +206,12 @@
       "https://EN.wikipedia.com/wiki/The_Raft_of_the_Medusa",
       "https://www.larousse.fr/encyclopedie/oeuvre/le_Radeau_de_%C2%AB_la_M%C3%A9duse_%C2%BB/181410"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true,
     "valide_par_florimond": true,
-    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier.) — publication telle quelle demandée par Florimond le 13/12/2026.",
-    "youtube_heure": "19:30"
+    "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : les sources (Wikipédia, Hérodote, Larousse) n'ont pu être lues ni par le fork ni à la vérification ; script non confirmé page par page. À valider par Florimond ou à revérifier.) — publication telle quelle demandée par Florimond le 13/12/2026. YouTube refusé à 19:30 (limite quotidienne) ; renvoyé à 21:34 avec succès à la demande de Florimond. Limite probable : 1 envoi par 24 h glissantes.",
+    "youtube_heure": "21:34",
+    "youtube_url": "https://www.youtube.com/watch?v=8uH485kRSjo"
   },
   {
     "date": "2026-12-19",
@@ -240,7 +241,7 @@
     "prete_a_publier": true,
     "valide_par_florimond": true,
     "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication.) — publication telle quelle demandée par Florimond le 13/12/2026.",
-    "youtube_heure": "19:30"
+    "youtube_heure": "21:50"
   },
   {
     "date": "2026-12-20",
@@ -253,10 +254,10 @@
     "titre_youtube": "Elle a survécu au Titanic… et à son frère jumeau #shorts",
     "buffer_asset_id": "6b1e59b975ca88f1d01c4737",
     "buffer_posts": {
-        "tiktok": "6b24f86e53ff05cb2915256d",
-        "instagram": "6b24f870b91efb231728222d",
-        "youtube": "6b24f87087fe2d6a447d9047"
-      },
+      "tiktok": "6b24f86e53ff05cb2915256d",
+      "instagram": "6b24f870b91efb231728222d",
+      "youtube": "6b24f87087fe2d6a447d9047"
+    },
     "musique": "aventure",
     "video": "histoires-oubliees/videos/2026-12-20_violet_jessop.mp4",
     "sources": [
@@ -267,7 +268,7 @@
       "https://en.wikipedia.org/wiki/HMHS_Britannic"
     ],
     "status": "scheduled",
-      "youtube_heure": "19:30",
+    "youtube_heure": "22:00",
     "prete_a_publier": true
   }
 ]
