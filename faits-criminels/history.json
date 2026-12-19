@@ -85,11 +85,15 @@
       "https://www.historytoday.com/archive/months-past/test-case-tolerance",
       "https://fr.vikidia.org/wiki/Affaire_Calas"
     ],
-    "buffer_asset_id": null,
-    "buffer_posts": {},
-    "status": "prete",
+    "buffer_asset_id": "6b265f68269aecb79898067e",
+    "buffer_posts": {
+      "instagram": "6b265f8326775268ff456cff",
+      "tiktok": "6b265f83d0c4ec9f2a544900",
+      "youtube": "6b265f83a35e6e409db9f3ec"
+    },
+    "status": "scheduled",
     "prete_a_publier": true,
-    "couvertures_envoyees": false
+    "couvertures_envoyees": true
   },
   {
     "date": "2026-12-23",
@@ -104,11 +108,15 @@
       "https://unige.ch/sciences-societe/socio/carnets-de-bord/pdf/9_84.pdf",
       "https://www.unirioja.es/dptos/dd/filosofia/actividades/yo_pierre_riviere.pdf"
     ],
-    "buffer_asset_id": null,
-    "buffer_posts": {},
-    "status": "prete",
+    "buffer_asset_id": "6b265f69443dbef9c09ad3e2",
+    "buffer_posts": {
+      "instagram": "6b265f84a35e6e409db9f3ed",
+      "tiktok": "6b265f84b69b913abbbce3e6",
+      "youtube": "6b265f84a35e6e409db9f3f4"
+    },
+    "status": "scheduled",
     "prete_a_publier": true,
-    "couvertures_envoyees": false
+    "couvertures_envoyees": true
   },
   {
     "date": "2026-12-25",
@@ -123,11 +131,11 @@
       "https://www.linflux.com/lyon-et-region/lauberge-rouge-une-celebre-affaire-criminelle-ardechoise/",
       "https://en.wikipedia.org/wiki/L%27Auberge_rouge"
     ],
-    "buffer_asset_id": null,
+    "buffer_asset_id": "6b265f6b8802ed390b7e19d4",
     "buffer_posts": {},
     "status": "prete",
     "prete_a_publier": true,
-    "couvertures_envoyees": false
+    "couvertures_envoyees": true
   },
   {
     "date": "2026-12-27",
@@ -142,10 +150,10 @@
       "https://www.nlm.nih.gov/exhibition/visibleproofs/galleries/cases/orfila.html",
       "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lafarge-marie-1816-1852"
     ],
-    "buffer_asset_id": null,
+    "buffer_asset_id": "6b265f6c16adc71f1b2a0139",
     "buffer_posts": {},
     "status": "prete",
     "prete_a_publier": true,
-    "couvertures_envoyees": false
+    "couvertures_envoyees": true
   }
 ]
