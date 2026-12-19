@@ -70,5 +70,82 @@
     "status": "scheduled",
     "prete_a_publier": true,
     "couvertures_envoyees": true
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "calas",
+    "sujet": "L'affaire Calas (Toulouse, 1761-1762)",
+    "region": "Occitanie",
+    "duree_s": 73.9,
+    "description": "1761, à Toulouse : un fils est retrouvé mort, et toute la ville accuse son père, Jean Calas. La vérité n'éclatera que trois ans après sa condamnation. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #occitanie #toulouse",
+    "titre_youtube": "L'affaire Calas : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean_Calas",
+      "https://www.newadvent.org/cathen/03149a.htm",
+      "https://www.historytoday.com/archive/months-past/test-case-tolerance",
+      "https://fr.vikidia.org/wiki/Affaire_Calas"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true,
+    "couvertures_envoyees": false
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "riviere",
+    "sujet": "Pierre Rivière (Aunay-sur-Odon, 1835)",
+    "region": "Normandie",
+    "duree_s": 72.9,
+    "description": "1835, en Normandie : un jeune paysan commet l'irréparable, puis écrit en prison un récit qui stupéfie les médecins. Fou, ou coupable ? Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #normandie #aunaysurodon",
+    "titre_youtube": "L'affaire Pierre Rivière : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://droit.cairn.info/article/CDLJ_1104_0177/pdf?lang=fr",
+      "https://unige.ch/sciences-societe/socio/carnets-de-bord/pdf/9_84.pdf",
+      "https://www.unirioja.es/dptos/dd/filosofia/actividades/yo_pierre_riviere.pdf"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true,
+    "couvertures_envoyees": false
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "peyrebeille",
+    "sujet": "L'auberge rouge de Peyrebeille (Ardèche, 1831-1833)",
+    "region": "Auvergne-Rhône-Alpes",
+    "duree_s": 75.4,
+    "description": "1831, en Ardèche : un voyageur disparaît près d'une auberge isolée. La rumeur parle de cinquante morts… mais que s'est-il vraiment passé à Peyrebeille ? Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #auvergnerhonealpes #ardeche",
+    "titre_youtube": "L'auberge rouge de Peyrebeille : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Auberge_de_Peyrebeille",
+      "https://www.linflux.com/lyon-et-region/lauberge-rouge-une-celebre-affaire-criminelle-ardechoise/",
+      "https://en.wikipedia.org/wiki/L%27Auberge_rouge"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true,
+    "couvertures_envoyees": false
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "lafarge",
+    "sujet": "Marie Lafarge et l'arsenic (Le Glandier, 1840)",
+    "region": "Nouvelle-Aquitaine",
+    "duree_s": 73.3,
+    "description": "1840, en Corrèze : Charles Lafarge meurt, et tout accuse sa jeune épouse, Marie. Mais les experts se contredisent… Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #nouvelleaquitaine #correze",
+    "titre_youtube": "L'affaire Lafarge : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marie_Lafarge",
+      "https://www.nlm.nih.gov/exhibition/visibleproofs/galleries/cases/orfila.html",
+      "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lafarge-marie-1816-1852"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true,
+    "couvertures_envoyees": false
   }
 ]

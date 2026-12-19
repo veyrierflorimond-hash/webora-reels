@@ -12,10 +12,10 @@ une accusation, jamais comme un crime prouvé. Alterner les régions : jamais la
 | 2 | Bretagne | Hélène Jégado, la cuisinière empoisonneuse (jugée à Rennes en 1851) | Rennes 48.11, -1.68 | faite (16/12/2026) |
 | 3 | Pays de la Loire | Les sœurs Papin (Le Mans, 1933) | Le Mans 48.00, 0.20 | faite (18/12/2026) |
 | 4 | Île-de-France | Landru, le « Barbe-Bleue » de Gambais (1915-1919) | Gambais 48.77, 1.68 | faite (20/12/2026) |
-| 5 | Occitanie | L'affaire Calas (Toulouse, 1761-1762) — un innocent exécuté | Toulouse 43.60, 1.44 | à faire |
-| 6 | Normandie | Pierre Rivière (Aunay-sur-Odon, 1835) | Aunay-sur-Odon 49.02, -0.63 | à faire |
-| 7 | Auvergne-Rhône-Alpes | L'auberge rouge de Peyrebeille (Ardèche, procès 1833) | Lanarce 44.73, 4.00 | à faire |
-| 8 | Nouvelle-Aquitaine | Marie Lafarge et l'arsenic (Le Glandier, Corrèze, 1840) | Beyssac 45.45, 1.40 | à faire |
+| 5 | Occitanie | L'affaire Calas (Toulouse, 1761-1762) — un innocent exécuté | Toulouse 43.60, 1.44 | faite (21/12/2026) |
+| 6 | Normandie | Pierre Rivière (Aunay-sur-Odon, 1835) | Aunay-sur-Odon 49.02, -0.63 | faite (23/12/2026) |
+| 7 | Auvergne-Rhône-Alpes | L'auberge rouge de Peyrebeille (Ardèche, procès 1833) | Lanarce 44.73, 4.00 | faite (25/12/2026) |
+| 8 | Nouvelle-Aquitaine | Marie Lafarge et l'arsenic (Le Glandier, Corrèze, 1840) | Beyssac 45.45, 1.40 | faite (27/12/2026) |
 | 9 | Grand Est | Troppmann (1869) : le tueur venu d'Alsace | Cernay 47.81, 7.18 | à faire (vérifier le lien avec la région) |
 | 10 | Corse | Le bandit André Spada (années 1920-1930) | Ajaccio 41.93, 8.74 | à faire |
 | 11 | Île-de-France | Le docteur Petiot (Paris, 1944-1946) | Paris 48.86, 2.35 | à faire |
