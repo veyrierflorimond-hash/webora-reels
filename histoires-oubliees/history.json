@@ -237,7 +237,7 @@
       "https://www.historyskills.com/classroom/modern-history/versailles-court-etiquette/",
       "https://www.rachellaudan.com/2009/06/dining-at-versailles-not-always-good-news.html"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true,
     "valide_par_florimond": true,
     "note": "Contrôle des faits non réussi (Contrôle des faits raté deux fois : seules 2 pages lues ; « souvent sans cuisine » contredit (R. Laudan : palais plein de cuisines), endettement, toilettes dans les recoins et la citation de Saint-Simon non confirmés. À corriger (scènes 3, 4, 9, 11) avant publication.) — publication telle quelle demandée par Florimond le 13/12/2026.",
@@ -270,5 +270,179 @@
     "status": "scheduled",
     "youtube_heure": "22:00",
     "prete_a_publier": true
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "saint_exupery",
+    "sujet": "La disparition de Saint-Exupéry (1944)",
+    "type": "Mystère",
+    "duree_s": 81,
+    "plateforme": "buffer",
+    "description": "L'auteur du Petit Prince a disparu en plein vol en 1944… et c'est un pêcheur qui a retrouvé sa trace 54 ans plus tard. Histoire vraie. Et toi, tu crois à quoi : un tir ennemi, une panne… ou un malaise ?\n\n#histoirevraie #histoire #saintexupery #lepetitprince #mystere",
+    "titre_youtube": "Saint-Exupéry : le mystère du dernier vol de l'auteur du Petit Prince #shorts",
+    "buffer_asset_id": "6b2796d4cbd811272167d921",
+    "buffer_posts": {
+      "tiktok": "6b2796f6cdca2b4c2a703695",
+      "instagram": "6b2796f78853afb10b1c4b33",
+      "youtube": "6b2796f78853afb10b1c4b34"
+    },
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2026-12-21_saint_exupery.mp4",
+    "sources": [
+      "https://archeologie.culture.gouv.fr/archeo-sous-marine/en/p38-flown-saint-exupery-bouches-du-rhone",
+      "https://www.futura-sciences.com/sciences/actualites/histoire-disparition-saint-exupery-homme-tue-auteur-petit-prince-91675/",
+      "https://www.cbsnews.com/news/little-prince-mystery-solved",
+      "https://www.outsideonline.com/outdoor-adventure/water-activities/found-sea",
+      "https://www.historicmysteries.com/unexplained-mysteries/saint-exupery-last-flight-1944-wreck-2008-claim/40438/"
+    ],
+    "status": "scheduled",
+    "youtube_heure": "22:10",
+    "prete_a_publier": true,
+    "note": "YouTube à programmer à 22:10 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "victor_aveyron",
+    "sujet": "Victor, l'enfant sauvage de l'Aveyron (1800)",
+    "type": "Destin",
+    "duree_s": 76,
+    "plateforme": "buffer",
+    "description": "On l'a trouvé seul à la sortie de la forêt : il ne savait ni parler, ni vivre comme nous. Histoire vraie de Victor, l'enfant sauvage de l'Aveyron. Et toi, tu crois qu'il aurait été plus heureux dans sa forêt ?\n\n#histoirevraie #histoire #enfantsauvage #aveyron #histoiredefrance",
+    "titre_youtube": "Victor, l'enfant sauvage trouvé dans la forêt de l'Aveyron (1800) #shorts",
+    "buffer_asset_id": "6b2796d6e1125a231dcff648",
+    "buffer_posts": {
+      "tiktok": "6b2796f78853afb10b1c4b35",
+      "instagram": "6b2796f8c7a6e541bd2121eb",
+      "youtube": "6b2796f88853afb10b1c4b37"
+    },
+    "musique": "drame",
+    "video": "histoires-oubliees/videos/2026-12-22_victor_aveyron.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_of_Aveyron",
+      "https://www.universalis.fr/encyclopedie/jean-marc-gaspard-itard/",
+      "https://pce.ccas.fr/media/upload/docs/docs/les-grands-psychologues-de-l-enfant-les-enfants-sauvages-un-mythe-fondateur-63482293d96ad220204165.pdf",
+      "https://www.todayifoundout.com/index.php/2014/01/day-history-january-eighth/"
+    ],
+    "status": "scheduled",
+    "youtube_heure": "22:20",
+    "prete_a_publier": true,
+    "note": "YouTube à programmer à 22:20 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "mary_celeste",
+    "sujet": "Le mystère du Mary Celeste (1872)",
+    "type": "Mystère",
+    "duree_s": 75,
+    "plateforme": "buffer",
+    "description": "Un bateau retrouvé en pleine mer, sa cargaison intacte… et personne à bord. Histoire vraie de la Mary Celeste, en 1872. Et toi, d'après toi, il s'est passé quoi ce jour-là ?\n\n#histoirevraie #histoire #maryceleste #mystere #bateaufantome",
+    "titre_youtube": "Mary Celeste : le bateau retrouvé sans personne à bord (1872) #shorts",
+    "buffer_asset_id": "6b2796d7be1551a467d3d5db",
+    "buffer_posts": {},
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2026-12-23_mary_celeste.mp4",
+    "sources": [
+      "https://www.smithsonianmag.com/smart-news/an-abandoned-merchant-ship-was-discovered-floating-in-the-atlantic-1872-the-mystery-its-missing-crew-never-solved-180985547/",
+      "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
+      "https://www.history.com/articles/what-happened-to-the-mary-celeste"
+    ],
+    "status": "prete",
+    "youtube_heure": "22:30",
+    "prete_a_publier": true,
+    "note": "YouTube à programmer à 22:30 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "treve_noel",
+    "sujet": "La trêve de Noël (1914)",
+    "type": "Destin",
+    "duree_s": 75,
+    "plateforme": "buffer",
+    "description": "À Noël 1914, des soldats ennemis sont sortis de leurs tranchées… pour se serrer la main. Histoire vraie de la trêve de Noël. Et toi, tu aurais osé sortir de ta tranchée ?\n\n#histoirevraie #histoire #trevedenoel #noel #premiereguerremondiale",
+    "titre_youtube": "Noël 1914 : le jour où des soldats ennemis ont arrêté la guerre #shorts",
+    "buffer_asset_id": "6b2796d94068b6b35bd39d66",
+    "buffer_posts": {},
+    "musique": "aventure",
+    "video": "histoires-oubliees/videos/2026-12-24_treve_noel.mp4",
+    "sources": [
+      "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+      "https://www.smithsonianmag.com/history/the-story-of-the-wwi-christmas-truce-11972213/",
+      "https://www.worldhistory.org/The_Christmas_Truce/",
+      "https://www.si.com/soccer/2018/12/25/christmas-truce-did-british-german-soldiers-really-play-football-no-mans-land"
+    ],
+    "status": "prete",
+    "youtube_heure": "22:40",
+    "prete_a_publier": true,
+    "note": "YouTube à programmer à 22:40 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "siege_paris",
+    "sujet": "Le siège de Paris : les éléphants du zoo mangés (1870)",
+    "type": "L'enfer de…",
+    "duree_s": 71,
+    "plateforme": "buffer",
+    "description": "Noël 1870 : au menu d'un grand restaurant parisien, de l'éléphant, du loup et du chat. Histoire vraie du siège de Paris, quand la ville affamée a mangé les animaux du zoo. Et toi, tu aurais goûté à l'éléphant ?\n\n#histoirevraie #histoire #paris #noel #histoiredefrance",
+    "titre_youtube": "Noël 1870 : quand les Parisiens ont mangé les éléphants du zoo #shorts",
+    "buffer_asset_id": "6b2796da15ed6f0fc06c9984",
+    "buffer_posts": {},
+    "musique": "leger",
+    "video": "histoires-oubliees/videos/2026-12-25_siege_paris.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Castor_and_Pollux_(elephants)",
+      "https://www.paris.fr/pages/5-techniques-pour-survivre-pendant-un-siege-a-paris-3-5-15467",
+      "https://www.atlasobscura.com/articles/paris-siege-eating-zoo-animals",
+      "https://spectator.com/article/the-winter-when-parisians-ate-the-zoo/"
+    ],
+    "status": "prete",
+    "youtube_heure": "22:50",
+    "prete_a_publier": true,
+    "note": "YouTube à programmer à 22:50 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "phineas_gage",
+    "sujet": "Phineas Gage, la barre de fer dans le crâne (1848)",
+    "type": "Destin",
+    "duree_s": 80,
+    "plateforme": "buffer",
+    "description": "Une barre de fer lui a traversé la tête… et quelques minutes plus tard, il parlait. Histoire vraie de Phineas Gage, en 1848. Et toi, tu crois qu'un accident peut changer qui on est ?\n\n#histoirevraie #histoire #phineasgage #cerveau #science",
+    "titre_youtube": "Une barre de fer lui traverse la tête… et il survit : Phineas Gage (1848) #shorts",
+    "buffer_asset_id": "6b2796dc437a3cfb8ff8a008",
+    "buffer_posts": {},
+    "musique": "aventure",
+    "video": "histoires-oubliees/videos/2026-12-26_phineas_gage.mp4",
+    "sources": [
+      "https://www.npr.org/sections/health-shots/2017/05/21/528966102/why-brain-scientists-are-still-obsessed-with-the-curious-case-of-phineas-gage",
+      "https://vtdigger.org/2021/02/21/then-again-phineas-gage-cheated-death-after-his-horrible-accident/",
+      "https://www.sciencehistory.org/stories/disappearing-pod/everything-you-know-about-phineas-gage-is-wrong"
+    ],
+    "status": "prete",
+    "youtube_heure": "23:00",
+    "prete_a_publier": true,
+    "note": "YouTube à programmer à 23:00 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "pape_formose",
+    "sujet": "Le procès du cadavre du pape Formose (897)",
+    "type": "Mystère",
+    "duree_s": 74,
+    "plateforme": "buffer",
+    "description": "Un pape jugé devant un tribunal… alors qu'il était mort depuis des mois. Histoire vraie : le procès du pape Formose, à Rome, en 897. Et toi, tu avais déjà entendu parler de ce procès ?\n\n#histoirevraie #histoire #pape #moyenage #rome",
+    "titre_youtube": "Le pape jugé après sa mort : le procès le plus fou de l'Histoire (897) #shorts",
+    "buffer_asset_id": "6b2796ddcbd811272167d92a",
+    "buffer_posts": {},
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2026-12-27_pape_formose.mp4",
+    "sources": [
+      "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+      "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+      "https://www.thecollector.com/cadaver-synod-pope-formosus/"
+    ],
+    "status": "prete",
+    "youtube_heure": "23:10",
+    "prete_a_publier": true,
+    "note": "YouTube à programmer à 23:10 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
   }
 ]
