@@ -163,7 +163,13 @@ S'il demande d'annuler : `delete_post` sur ses publications, `status: "annulee"`
 4. Couvertures : toute vidéo programmée sans `couvertures_envoyees: true` (et dont la date n'est pas passée) → refaire ses
    couvertures depuis ses illustrations (§9 ; si les illustrations ne sont plus là, recadrer des images tirées du MP4
    avec ffmpeg, sans sous-titres visibles) et les envoyer à Florimond avec la date et l'affaire.
-5. Commit + push de `history.json`. Ne rien envoyer à Florimond si tout va bien.
+5. **Couverture du jour** (demande de Florimond, 20/12/2026) : si une vidéo `scheduled` ou `sent` a la date du jour et n'a pas
+   `couverture_du_jour: true`, lui envoyer **une seule** couverture finie avec le titre (§9), même si les 3 couvertures ont déjà
+   été envoyées avec la vidéo. Image : le visage ou le lieu le plus fort, tirée du MP4 à un instant **sans sous-titre** (début de
+   scène), éclaircie avec `ffmpeg -vf "eq=gamma=1.35:saturation=1.1"`, puis `couverture.py`. La regarder avant l'envoi. Nom :
+   `Couverture <Affaire>.jpg`. Envoi par SendUserFile + une notification courte. Puis noter `couverture_du_jour: true`.
+   Pas de vidéo ce jour-là → pas de couverture.
+6. Commit + push de `history.json`. Si tout va bien, ne rien envoyer d'autre que la couverture du jour.
 
 ## 11. history.json
 
