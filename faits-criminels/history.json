@@ -67,7 +67,7 @@
       "tiktok": "6b21847bf3e0f254b8f91a2a",
       "youtube": "6b21847c775bf43bef01488b"
     },
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true,
     "couvertures_envoyees": true,
     "couverture_du_jour": true
@@ -94,7 +94,8 @@
     },
     "status": "scheduled",
     "prete_a_publier": true,
-    "couvertures_envoyees": true
+    "couvertures_envoyees": true,
+    "couverture_du_jour": true
   },
   {
     "date": "2026-12-23",
@@ -133,8 +134,12 @@
       "https://en.wikipedia.org/wiki/L%27Auberge_rouge"
     ],
     "buffer_asset_id": "6b265f6b8802ed390b7e19d4",
-    "buffer_posts": {},
-    "status": "prete",
+    "buffer_posts": {
+      "instagram": "6b28f62e3d42667f0669fb0c",
+      "tiktok": "6b28f62f3e8f671930b0769c",
+      "youtube": "6b28f62f3d42667f0669fb0d"
+    },
+    "status": "scheduled",
     "prete_a_publier": true,
     "couvertures_envoyees": true
   },
