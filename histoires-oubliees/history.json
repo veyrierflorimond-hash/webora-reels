@@ -267,7 +267,7 @@
       "https://www.nationalgeographic.com/magazine/article/titanic-woman-survivor-nurse-illness-unsinkable",
       "https://en.wikipedia.org/wiki/HMHS_Britannic"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "youtube_heure": "22:00",
     "prete_a_publier": true
   },
@@ -338,7 +338,11 @@
     "description": "Un bateau retrouvé en pleine mer, sa cargaison intacte… et personne à bord. Histoire vraie de la Mary Celeste, en 1872. Et toi, d'après toi, il s'est passé quoi ce jour-là ?\n\n#histoirevraie #histoire #maryceleste #mystere #bateaufantome",
     "titre_youtube": "Mary Celeste : le bateau retrouvé sans personne à bord (1872) #shorts",
     "buffer_asset_id": "6b2796d7be1551a467d3d5db",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b28ed35a4df03cada6bfa74",
+      "instagram": "6b28ed353f4646b74e26dfd5",
+      "youtube": "6b28ed3682eed0c95fffe336"
+    },
     "musique": "mystere",
     "video": "histoires-oubliees/videos/2026-12-23_mary_celeste.mp4",
     "sources": [
@@ -346,7 +350,7 @@
       "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste",
       "https://www.history.com/articles/what-happened-to-the-mary-celeste"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "youtube_heure": "22:30",
     "prete_a_publier": true,
     "note": "YouTube à programmer à 22:30 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
