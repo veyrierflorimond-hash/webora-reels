@@ -92,7 +92,7 @@
       "tiktok": "6b265f83d0c4ec9f2a544900",
       "youtube": "6b265f83a35e6e409db9f3ec"
     },
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true,
     "couvertures_envoyees": true,
     "couverture_du_jour": true
@@ -157,8 +157,12 @@
       "https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/lafarge-marie-1816-1852"
     ],
     "buffer_asset_id": "6b265f6c16adc71f1b2a0139",
-    "buffer_posts": {},
-    "status": "prete",
+    "buffer_posts": {
+      "instagram": "6b2a47acc099d78f903b244a",
+      "tiktok": "6b2a47ac62e8666bf396d9f3",
+      "youtube": "6b2a47ad10d00790e0aa6bd5"
+    },
+    "status": "scheduled",
     "prete_a_publier": true,
     "couvertures_envoyees": true
   }
