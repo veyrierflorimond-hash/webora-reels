@@ -295,7 +295,7 @@
       "https://www.outsideonline.com/outdoor-adventure/water-activities/found-sea",
       "https://www.historicmysteries.com/unexplained-mysteries/saint-exupery-last-flight-1944-wreck-2008-claim/40438/"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "youtube_heure": "22:10",
     "prete_a_publier": true,
     "note": "YouTube à programmer à 22:10 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
@@ -365,7 +365,11 @@
     "description": "À Noël 1914, des soldats ennemis sont sortis de leurs tranchées… pour se serrer la main. Histoire vraie de la trêve de Noël. Et toi, tu aurais osé sortir de ta tranchée ?\n\n#histoirevraie #histoire #trevedenoel #noel #premiereguerremondiale",
     "titre_youtube": "Noël 1914 : le jour où des soldats ennemis ont arrêté la guerre #shorts",
     "buffer_asset_id": "6b2796d94068b6b35bd39d66",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b2a3e9dd4200784d2d663da",
+      "instagram": "6b2a3e9dab866dbb53edb2b7",
+      "youtube": "6b2a3e9e080fe2ef03b1ca09"
+    },
     "musique": "aventure",
     "video": "histoires-oubliees/videos/2026-12-24_treve_noel.mp4",
     "sources": [
@@ -374,7 +378,7 @@
       "https://www.worldhistory.org/The_Christmas_Truce/",
       "https://www.si.com/soccer/2018/12/25/christmas-truce-did-british-german-soldiers-really-play-football-no-mans-land"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "youtube_heure": "22:40",
     "prete_a_publier": true,
     "note": "YouTube à programmer à 22:40 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
