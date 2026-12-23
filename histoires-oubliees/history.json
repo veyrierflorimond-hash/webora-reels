@@ -323,7 +323,7 @@
       "https://pce.ccas.fr/media/upload/docs/docs/les-grands-psychologues-de-l-enfant-les-enfants-sauvages-un-mythe-fondateur-63482293d96ad220204165.pdf",
       "https://www.todayifoundout.com/index.php/2014/01/day-history-january-eighth/"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "youtube_heure": "22:20",
     "prete_a_publier": true,
     "note": "YouTube à programmer à 22:20 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
@@ -393,7 +393,11 @@
     "description": "Noël 1870 : au menu d'un grand restaurant parisien, de l'éléphant, du loup et du chat. Histoire vraie du siège de Paris, quand la ville affamée a mangé les animaux du zoo. Et toi, tu aurais goûté à l'éléphant ?\n\n#histoirevraie #histoire #paris #noel #histoiredefrance",
     "titre_youtube": "Noël 1870 : quand les Parisiens ont mangé les éléphants du zoo #shorts",
     "buffer_asset_id": "6b2796da15ed6f0fc06c9984",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b2b906517fd51e0afc98722",
+      "instagram": "6b2b9066b205fc5c2e30748c",
+      "youtube": "6b2b9066b205fc5c2e30748d"
+    },
     "musique": "leger",
     "video": "histoires-oubliees/videos/2026-12-25_siege_paris.mp4",
     "sources": [
@@ -402,10 +406,10 @@
       "https://www.atlasobscura.com/articles/paris-siege-eating-zoo-animals",
       "https://spectator.com/article/the-winter-when-parisians-ate-the-zoo/"
     ],
-    "status": "prete",
-    "youtube_heure": "22:50",
+    "status": "scheduled",
+    "youtube_heure": "19:30",
     "prete_a_publier": true,
-    "note": "YouTube à programmer à 22:50 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+    "note": "YouTube programmé à 19:30 (consigne de Florimond du 17/12, rappelée dans la tâche planifiée), et non 22:50 comme proposé par une note d'une session précédente."
   },
   {
     "date": "2026-12-26",
