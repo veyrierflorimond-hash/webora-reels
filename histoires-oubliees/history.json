@@ -378,7 +378,7 @@
       "https://www.worldhistory.org/The_Christmas_Truce/",
       "https://www.si.com/soccer/2018/12/25/christmas-truce-did-british-german-soldiers-really-play-football-no-mans-land"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "youtube_heure": "22:40",
     "prete_a_publier": true,
     "note": "YouTube à programmer à 22:40 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
@@ -448,7 +448,11 @@
     "description": "Un pape jugé devant un tribunal… alors qu'il était mort depuis des mois. Histoire vraie : le procès du pape Formose, à Rome, en 897. Et toi, tu avais déjà entendu parler de ce procès ?\n\n#histoirevraie #histoire #pape #moyenage #rome",
     "titre_youtube": "Le pape jugé après sa mort : le procès le plus fou de l'Histoire (897) #shorts",
     "buffer_asset_id": "6b2796ddcbd811272167d92a",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b2e332f2b0a871074c00821",
+      "instagram": "6b2e33301444d0e1aa39ebfd",
+      "youtube": "6b2e33301190b2fe84858e6b"
+    },
     "musique": "mystere",
     "video": "histoires-oubliees/videos/2026-12-27_pape_formose.mp4",
     "sources": [
@@ -456,9 +460,9 @@
       "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
       "https://www.thecollector.com/cadaver-synod-pope-formosus/"
     ],
-    "status": "prete",
-    "youtube_heure": "23:10",
+    "status": "scheduled",
+    "youtube_heure": "19:30",
     "prete_a_publier": true,
-    "note": "YouTube à programmer à 23:10 (et non 19:30) : la chaîne refuse un envoi moins de 24 h après le précédent."
+    "note": "YouTube programmé à 19:30 (règle du 17/12, rappelée dans la tâche planifiée), 24 h après Phineas Gage (26/12 19:30), et non 23:10 comme le proposait une note précédente."
   }
 ]
