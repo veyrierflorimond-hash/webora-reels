@@ -181,10 +181,15 @@
       "https://fr.vikidia.org/wiki/Jean-Baptiste_Troppmann",
       "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/jean-baptiste-troppmann/"
     ],
-    "buffer_asset_id": null,
-    "buffer_posts": {},
-    "status": "prete",
-    "prete_a_publier": true
+    "buffer_asset_id": "6b2f9af77a06cb8c398149f6",
+    "buffer_posts": {
+      "instagram": "6b2f9b113b7750b7eaf29a84",
+      "tiktok": "6b2f9b1220526577bbbe50d0",
+      "youtube": "6b2f9b1273b72b98a4122928"
+    },
+    "status": "scheduled",
+    "prete_a_publier": true,
+    "couvertures_envoyees": true
   },
   {
     "date": "2026-12-30",
@@ -200,10 +205,15 @@
       "https://www.dalloz-actualite.fr/flash/l-affaire-fualdes-sang-et-rumeur",
       "https://musee-fenaille.rodezagglo.fr/uploads/2020/07/dossier-de-presse-exposition-affaire-fualdes.pdf"
     ],
-    "buffer_asset_id": null,
-    "buffer_posts": {},
-    "status": "prete",
-    "prete_a_publier": true
+    "buffer_asset_id": "6b2f9af9065091f2aa001c81",
+    "buffer_posts": {
+      "instagram": "6b2f9b122b0a87107437134a",
+      "tiktok": "6b2f9b131190b2fe84fd2552",
+      "youtube": "6b2f9b136a8dfd2bf72cbb24"
+    },
+    "status": "scheduled",
+    "prete_a_publier": true,
+    "couvertures_envoyees": true
   },
   {
     "date": "2027-01-01",
@@ -217,10 +227,11 @@
       "https://www.justice.gouv.fr/actualites/actualite/laffaire-marcel-petiot-tueur-serie-loccupation",
       "https://en.wikipedia.org/wiki/Marcel_Petiot"
     ],
-    "buffer_asset_id": null,
+    "buffer_asset_id": "6b2f9afa1d8c8e1d2d31fe2b",
     "buffer_posts": {},
     "status": "prete",
-    "prete_a_publier": true
+    "prete_a_publier": true,
+    "couvertures_envoyees": true
   },
   {
     "date": "2027-01-03",
@@ -236,9 +247,10 @@
       "https://www.lyonmag.com/article/121898/la-malle-sanglante-de-millery-l-affaire-lyonnaise-qui-a-faconne-la-police-scientifique",
       "https://www.sapiens.org/biology/alexandre-lacassagne-forensic-anthropology/"
     ],
-    "buffer_asset_id": null,
+    "buffer_asset_id": "6b2f9afb1d8c8e1d2d31fe2d",
     "buffer_posts": {},
     "status": "prete",
-    "prete_a_publier": true
+    "prete_a_publier": true,
+    "couvertures_envoyees": true
   }
 ]
