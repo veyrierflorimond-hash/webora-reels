@@ -167,5 +167,78 @@
     "status": "scheduled",
     "prete_a_publier": true,
     "couvertures_envoyees": true
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "troppmann",
+    "sujet": "L'affaire Troppmann (Pantin et Alsace, 1869)",
+    "region": "Grand Est",
+    "duree_s": 75.1,
+    "description": "1869 : un jeune mécanicien alsacien se lie avec la famille Kinck. Quelques semaines plus tard, l'affaire Troppmann bouleverse toute la France. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #grandest #wattwiller",
+    "titre_youtube": "L'affaire Troppmann : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean-Baptiste_Troppmann",
+      "https://fr.vikidia.org/wiki/Jean-Baptiste_Troppmann",
+      "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/jean-baptiste-troppmann/"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "fualdes",
+    "sujet": "L'affaire Fualdès (Rodez, 1817-1818)",
+    "region": "Occitanie",
+    "duree_s": 76.0,
+    "description": "1817, à Rodez : un ancien procureur disparaît dans la nuit. Trois hommes seront guillotinés… mais étaient-ils vraiment coupables ? Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #occitanie #rodez",
+    "titre_youtube": "L'affaire Fualdès : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antoine_Bernardin_Fuald%C3%A8s",
+      "https://www.vice.com/fr/article/affaire-fualdes-rodez-restauration/",
+      "https://www.dalloz-actualite.fr/flash/l-affaire-fualdes-sang-et-rumeur",
+      "https://musee-fenaille.rodezagglo.fr/uploads/2020/07/dossier-de-presse-exposition-affaire-fualdes.pdf"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "petiot",
+    "sujet": "Le docteur Petiot (Paris, 1944-1946)",
+    "region": "Île-de-France",
+    "duree_s": 76.2,
+    "description": "1944, en Île-de-France : une fumée étrange s'échappe d'une maison de la rue Le Sueur. Derrière, le docteur Marcel Petiot. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #iledefrance #paris",
+    "titre_youtube": "L'affaire Petiot : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://www.justice.gouv.fr/actualites/actualite/laffaire-marcel-petiot-tueur-serie-loccupation",
+      "https://en.wikipedia.org/wiki/Marcel_Petiot"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true
+  },
+  {
+    "date": "2027-01-03",
+    "slug": "gouffe",
+    "sujet": "La malle à Gouffé (Millery, 1889-1891)",
+    "region": "Auvergne-Rhône-Alpes",
+    "duree_s": 74.8,
+    "description": "1889, près de Lyon : une malle abandonnée, un huissier disparu, et une enquête qui fait avancer la police scientifique. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #auvergnerhonealpes #millery",
+    "titre_youtube": "L'affaire Gouffé : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gouff%C3%A9_Case",
+      "https://en.wikipedia.org/wiki/Gabrielle_Bompard",
+      "https://www.lyonmag.com/article/121898/la-malle-sanglante-de-millery-l-affaire-lyonnaise-qui-a-faconne-la-police-scientifique",
+      "https://www.sapiens.org/biology/alexandre-lacassagne-forensic-anthropology/"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true
   }
 ]
