@@ -465,5 +465,173 @@
     "youtube_heure": "19:30",
     "prete_a_publier": true,
     "note": "YouTube programmé à 19:30 (règle du 17/12, rappelée dans la tâche planifiée), 24 h après Phineas Gage (26/12 19:30), et non 23:10 comme le proposait une note précédente."
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "enfer_tranchees",
+    "sujet": "L'enfer d'être soldat dans les tranchées (1914–1918)",
+    "type": "L'enfer de…",
+    "duree_s": 68,
+    "plateforme": "buffer",
+    "description": "Des rats, des poux, de la boue jusqu'aux genoux… et l'ennemi à cinquante mètres. Histoire vraie : la vie des soldats dans les tranchées de 14-18. Et toi, tu aurais tenu combien de temps ?\n\n#histoirevraie #histoire #premiereguerremondiale #poilus #tranchees",
+    "titre_youtube": "Pourquoi c'était l'enfer d'être soldat dans les tranchées (14-18) #shorts",
+    "buffer_asset_id": "6b30cfd04875339418dad3bf",
+    "buffer_posts": {
+      "tiktok": "6b30cfeb08ffecf39ed7fbad",
+      "instagram": "6b30cfeb6a8dfd2bf79b43c4",
+      "youtube": "6b30cfec3b7750b7ea61150b"
+    },
+    "musique": "drame",
+    "video": "histoires-oubliees/videos/2026-12-28_enfer_tranchees.mp4",
+    "sources": [
+      "https://www.worldhistory.org/trans/fr/2-2820/guerre-de-tranchees-sur-le-front-occidental-de-la/",
+      "https://veterans.gc.ca/en/remembrance/military-history/first-world-war/life-trenches"
+    ],
+    "status": "scheduled",
+    "prete_a_publier": true,
+    "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
+    "youtube_heure": "19:30"
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "rennes_le_chateau",
+    "sujet": "Le trésor de Rennes-le-Château",
+    "type": "Mystère",
+    "duree_s": 78,
+    "plateforme": "buffer",
+    "description": "Un simple curé de village devenu riche du jour au lendemain… Trésor caché ou arnaque ? Histoire vraie : l'abbé Saunière et le mystère de Rennes-le-Château. Et toi, tu crois au trésor… ou à l'arnaque ?\n\n#histoirevraie #histoire #renneslechateau #tresor #mystere",
+    "titre_youtube": "Le curé devenu riche du jour au lendemain : le mystère de Rennes-le-Château #shorts",
+    "buffer_asset_id": "6b30cfd104d8e9986d98ea62",
+    "buffer_posts": {
+      "tiktok": "6b30cff9eecc05c0d3e1b0e2",
+      "instagram": "6b30cff937f76de5f0d743cb",
+      "youtube": "6b30cff96a8dfd2bf79b49ae"
+    },
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2026-12-29_rennes_le_chateau.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/B%C3%A9renger_Sauni%C3%A8re",
+      "https://en.wikipedia.org/wiki/Rennes-le-Ch%C3%A2teau"
+    ],
+    "status": "scheduled",
+    "prete_a_publier": true,
+    "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
+    "youtube_heure": "19:30"
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "jeanne_de_clisson",
+    "sujet": "Jeanne de Clisson, la pirate bretonne (XIVe siècle)",
+    "type": "Destin",
+    "duree_s": 71,
+    "plateforme": "buffer",
+    "description": "Pour venger son mari exécuté par le roi de France, cette noble bretonne est devenue pirate. Histoire vraie : Jeanne de Clisson, la « lionne de Bretagne ». Et toi, tu serais allé jusqu'où pour venger quelqu'un ?\n\n#histoirevraie #histoire #jeannedeclisson #pirate #bretagne",
+    "titre_youtube": "Pour venger son mari, elle est devenue pirate : Jeanne de Clisson #shorts",
+    "buffer_asset_id": "6b30cfd39da3e05b694393c1",
+    "buffer_posts": {},
+    "musique": "aventure",
+    "video": "histoires-oubliees/videos/2026-12-30_jeanne_de_clisson.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jeanne_de_Clisson",
+      "https://en.wikipedia.org/wiki/Olivier_IV_de_Clisson",
+      "https://www.slate.fr/story/208775/bonnes-feuilles-michele-flasaquier-illustres-inconnues-portraits-femmes-action-jeanne-de-clisson-premiere-pirate"
+    ],
+    "status": "prete",
+    "prete_a_publier": true,
+    "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "col_dyatlov",
+    "sujet": "Le mystère du col Dyatlov (1959)",
+    "type": "Mystère",
+    "duree_s": 75,
+    "plateforme": "buffer",
+    "description": "Neuf randonneurs ont fui leur tente en pleine nuit, dans la neige, sans leurs chaussures. Histoire vraie : le mystère du col Dyatlov, en 1959. Et toi, qu'est-ce que tu crois qu'il s'est passé ?\n\n#histoirevraie #histoire #coldyatlov #mystere #russie",
+    "titre_youtube": "9 randonneurs fuient leur tente en pleine nuit : le mystère du col Dyatlov #shorts",
+    "buffer_asset_id": "6b30cfd4060acb19829c258e",
+    "buffer_posts": {},
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2026-12-31_col_dyatlov.mp4",
+    "sources": [
+      "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+      "https://history.howstuffworks.com/historical-events/dyatlov-pass.htm"
+    ],
+    "status": "prete",
+    "prete_a_publier": true,
+    "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "hachiko",
+    "sujet": "Hachiko, le chien qui a attendu son maître",
+    "type": "Destin",
+    "duree_s": 76,
+    "plateforme": "buffer",
+    "description": "Pendant près de dix ans, ce chien est revenu à la gare attendre son maître… qui ne reviendrait jamais. Histoire vraie : Hachikō, le chien le plus fidèle du Japon. Et toi, tu crois que les animaux peuvent aimer comme nous ?\n\n#histoirevraie #histoire #hachiko #chien #japon",
+    "titre_youtube": "Ce chien a attendu son maître à la gare pendant près de 10 ans : Hachikō #shorts",
+    "buffer_asset_id": "6b30cfd504d8e9986d98ea6b",
+    "buffer_posts": {},
+    "musique": "drame",
+    "video": "histoires-oubliees/videos/2027-01-01_hachiko.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+      "https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html",
+      "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00280.html"
+    ],
+    "status": "prete",
+    "prete_a_publier": true,
+    "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "grande_puanteur",
+    "sujet": "La « grande puanteur » de Londres (1858)",
+    "type": "L'enfer de…",
+    "duree_s": 73,
+    "plateforme": "buffer",
+    "description": "Une Tamise transformée en égout géant, une odeur jusque dans le Parlement… Histoire vraie : la « Grande Puanteur » de Londres, en 1858. Et toi, tu aurais tenu combien de temps dans cette odeur ?\n\n#histoirevraie #histoire #londres #tamise #grandepuanteur",
+    "titre_youtube": "Pourquoi c'était l'enfer de vivre à Londres en 1858 : la Grande Puanteur #shorts",
+    "buffer_asset_id": "6b30d075a681f851eb6331ab",
+    "buffer_posts": {},
+    "musique": "leger",
+    "video": "histoires-oubliees/videos/2027-01-02_grande_puanteur.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Great_Stink",
+      "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858",
+      "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Londons-Great-Stink/"
+    ],
+    "status": "prete",
+    "prete_a_publier": true,
+    "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+  },
+  {
+    "date": "2027-01-03",
+    "slug": "anastasia",
+    "sujet": "Anastasia et la fausse princesse",
+    "type": "Mystère",
+    "duree_s": 80,
+    "plateforme": "buffer",
+    "description": "Pendant des décennies, elle a affirmé être Anastasia, la fille du dernier tsar. Histoire vraie : Anna Anderson, et l'ADN qui a révélé la vérité. Et toi, tu l'aurais crue ?\n\n#histoirevraie #histoire #anastasia #romanov #mystere",
+    "titre_youtube": "Elle prétendait être Anastasia, la fille du dernier tsar : l'ADN a parlé #shorts",
+    "buffer_asset_id": "6b30d0769da3e05b69439495",
+    "buffer_posts": {},
+    "musique": "mystere",
+    "video": "histoires-oubliees/videos/2027-01-03_anastasia.mp4",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anna_Anderson",
+      "https://www.history.com/this-day-in-history/February-6/anastasia-arrives-in-the-united-states",
+      "https://www.psu.edu/news/research/story/anastasia-story"
+    ],
+    "status": "prete",
+    "prete_a_publier": true,
+    "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
   }
 ]
