@@ -462,7 +462,7 @@
       "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
       "https://www.thecollector.com/cadaver-synod-pope-formosus/"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "youtube_heure": "19:30",
     "prete_a_publier": true,
     "note": "YouTube programmé à 19:30 (règle du 17/12, rappelée dans la tâche planifiée), 24 h après Phineas Gage (26/12 19:30), et non 23:10 comme le proposait une note précédente."
@@ -531,7 +531,11 @@
     "description": "Pour venger son mari exécuté par le roi de France, cette noble bretonne est devenue pirate. Histoire vraie : Jeanne de Clisson, la « lionne de Bretagne ». Et toi, tu serais allé jusqu'où pour venger quelqu'un ?\n\n#histoirevraie #histoire #jeannedeclisson #pirate #bretagne",
     "titre_youtube": "Pour venger son mari, elle est devenue pirate : Jeanne de Clisson #shorts",
     "buffer_asset_id": "6b30cfd39da3e05b694393c1",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b32277c71989f39880b6389",
+      "instagram": "6b32277c566862e1b5b9a0e0",
+      "youtube": "6b32277dc62895d0de5d9410"
+    },
     "musique": "aventure",
     "video": "histoires-oubliees/videos/2026-12-30_jeanne_de_clisson.mp4",
     "sources": [
@@ -539,10 +543,11 @@
       "https://en.wikipedia.org/wiki/Olivier_IV_de_Clisson",
       "https://www.slate.fr/story/208775/bonnes-feuilles-michele-flasaquier-illustres-inconnues-portraits-femmes-action-jeanne-de-clisson-premiere-pirate"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
-    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
+    "youtube_heure": "19:30"
   },
   {
     "date": "2026-12-31",
