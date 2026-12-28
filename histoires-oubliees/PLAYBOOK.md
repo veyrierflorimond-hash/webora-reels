@@ -133,9 +133,15 @@ Les anciennes vidéos (jusqu'au 13/12) ont été validées par lui à la main (`
   encore, ne pas publier cette vidéo (`status: "bloquee"`, avec la raison) et le dire à Florimond.
 - Puis appliquer tout de suite la **mise en file Buffer** (§8 bis) : elle programme les vidéos les plus proches
   (3 jours d'avance au maximum) ; les autres attendent et la tâche du matin (§11) les ajoute au fur et à mesure.
-- Couvertures : pour chaque vidéo, préparer 2 ou 3 images de couverture **sans aucun texte**, au format vertical
-  1080x1920 (recadrage 9:16 des images de la vidéo sur le sujet le plus fort : personnage, lieu emblématique), nommées
-  `Couverture <Sujet> 1.jpg`… Florimond écrit lui-même le titre et pose la couverture (demande du 10/12/2026).
+- Couvertures (modèle imposé par Florimond le 28/12/2026, remplace la règle « sans texte » du 10/12) : pour chaque
+  vidéo, **3 couvertures finies avec le titre**, 1080x1920, faites avec
+  `python3 histoires-oubliees/couverture.py <imgNN.png> <centre_x> "<LIGNE 1|LIGNE 2|LIGNE 3>" "Couverture <Sujet> 1.jpg"`.
+  Le modèle : illustration pleine (sans bandeau ni dégradé), pastille jaune arrondie « HISTOIRE VRAIE » (texte noir)
+  juste sous le milieu, puis le titre du sujet en MAJUSCULES, Poppins ExtraBold (`polices/`), centré, contour noir
+  épais, sur 2 ou 3 lignes : lignes blanches et **dernière ligne en jaune** (ex. « L'ENFANT / SAUVAGE DE /
+  L'AVEYRON »). Une illustration différente par couverture, cadrée sur le personnage ; le texte ne cache jamais un
+  visage (sinon changer le 5e argument `y_badge`, 990 par défaut). Regarder les 3 couvertures avant de les envoyer.
+  Ne plus envoyer de couvertures sans texte.
 - Message à Florimond (SendUserMessage), **pour information, sans attendre de réponse** : pour chaque vidéo la date
   de publication, le sujet, la durée et la description, puis les MP4 et les couvertures (SendUserFile). Terminer par :
   « Tout est programmé automatiquement. Si tu veux en annuler ou en faire refaire une, dis-le-moi. »
