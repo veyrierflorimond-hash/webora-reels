@@ -140,7 +140,10 @@ Les anciennes vidéos (jusqu'au 13/12) ont été validées par lui à la main (`
   juste sous le milieu, puis le titre du sujet en MAJUSCULES, Poppins ExtraBold (`polices/`), centré, contour noir
   épais, sur 2 ou 3 lignes : lignes blanches et **dernière ligne en jaune** (ex. « L'ENFANT / SAUVAGE DE /
   L'AVEYRON »). Une illustration différente par couverture, cadrée sur le personnage ; le texte ne cache jamais un
-  visage (sinon changer le 5e argument `y_badge`, 990 par défaut). Regarder les 3 couvertures avant de les envoyer.
+  visage (sinon changer le 5e argument `y_badge` ou le recadrage). **Taille du titre fixe (116)**, identique aux
+  couvertures déjà publiées sur Instagram (Pape Formose, Phineas Gage…) : ne jamais agrandir le texte pour remplir la
+  largeur ; si une ligne est trop longue, la couper autrement (correction de Florimond, 28/12/2026). Regarder les 3
+  couvertures avant de les envoyer.
   Ne plus envoyer de couvertures sans texte.
 - Message à Florimond (SendUserMessage), **pour information, sans attendre de réponse** : pour chaque vidéo la date
   de publication, le sujet, la durée et la description, puis les MP4 et les couvertures (SendUserFile). Terminer par :

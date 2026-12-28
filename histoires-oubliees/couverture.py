@@ -4,7 +4,7 @@ Usage : python3 couverture.py <image 16:9> <centre_x 0-1> "<LIGNE 1|LIGNE 2|LIGN
 - Pastille jaune arrondie « HISTOIRE VRAIE » (texte noir) au centre, un peu sous le milieu de l'image.
 - Dessous, le titre en MAJUSCULES, très gras, centré, contour noir épais : lignes blanches, DERNIÈRE ligne en jaune.
 - Pas de bandeau ni de dégradé visible : l'illustration reste pleine. Le texte ne cache jamais un visage
-  (changer y_badge, 990 par défaut, ou le recadrage si besoin).
+  (changer y_badge ou le recadrage si besoin). Taille du titre FIXE : toutes les couvertures doivent être pareilles.
 """
 import os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
@@ -14,7 +14,13 @@ YELLOW = (255, 214, 64)
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "polices", "Poppins-ExtraBold.ttf")
 
 src, cx, title, out = sys.argv[1:5]
-yb = int(sys.argv[5]) if len(sys.argv) > 5 else 990
+lines = [l.strip() for l in title.split("|") if l.strip()]
+# Mesures relevées sur les couvertures déjà publiées sur Instagram (Pape Formose, Phineas Gage, Mary Celeste…) :
+# titre en taille fixe 116 (hauteur des capitales ~82 px), interligne 138 px, pastille 74 px de haut,
+# 155 px entre le haut de la pastille et le haut des capitales. Le bloc est centré vers y = 1240 :
+# pastille à y = 1060 pour 2 lignes, 990 pour 3 lignes.
+SIZE, PITCH, MAXW = 116, 138, 960
+yb = int(sys.argv[5]) if len(sys.argv) > 5 else 1060 - (len(lines) - 2) * 69
 im = Image.open(src).convert("RGB")
 iw, ih = im.size
 cw = ih * 9 / 16
@@ -31,19 +37,15 @@ bw = d.textlength(badge, font=fb)
 d.rounded_rectangle(((W - bw) / 2 - 36, yb, (W + bw) / 2 + 36, yb + 74), radius=37, fill=YELLOW)
 d.text((W / 2, yb + 37), badge, font=fb, fill=(25, 25, 25), anchor="mm")
 
-# Titre
-lines = [l.strip() for l in title.split("|") if l.strip()]
-size = 150
-def widest(s):
-    f = ImageFont.truetype(FONT, s)
-    return max(d.textlength(l, font=f) for l in lines)
-while widest(size) > W - 190 and size > 70:
-    size -= 4
+# Titre : taille fixe (identique sur toutes les couvertures) ; réduite seulement si une ligne dépasse MAXW
+size = SIZE
+while max(d.textlength(l, font=ImageFont.truetype(FONT, size)) for l in lines) > MAXW and size > 70:
+    size -= 2
 f = ImageFont.truetype(FONT, size)
-y = yb + 74 + 50 + int(size * 0.74)
+y = yb + 155 + int(size * 0.71)
 for i, l in enumerate(lines):
     col = YELLOW if i == len(lines) - 1 else (255, 255, 255)
-    d.text((W / 2, y), l, font=f, fill=col, anchor="ms", stroke_width=max(8, size // 13), stroke_fill=(0, 0, 0))
-    y += int(size * 1.0)
+    d.text((W / 2, y), l, font=f, fill=col, anchor="ms", stroke_width=9, stroke_fill=(0, 0, 0))
+    y += PITCH
 im.save(out, quality=93)
-print(out)
+print(out, size)
