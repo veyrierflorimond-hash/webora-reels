@@ -488,7 +488,7 @@
       "https://www.worldhistory.org/trans/fr/2-2820/guerre-de-tranchees-sur-le-front-occidental-de-la/",
       "https://veterans.gc.ca/en/remembrance/military-history/first-world-war/life-trenches"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
     "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
@@ -559,17 +559,22 @@
     "description": "Neuf randonneurs ont fui leur tente en pleine nuit, dans la neige, sans leurs chaussures. Histoire vraie : le mystère du col Dyatlov, en 1959. Et toi, qu'est-ce que tu crois qu'il s'est passé ?\n\n#histoirevraie #histoire #coldyatlov #mystere #russie",
     "titre_youtube": "9 randonneurs fuient leur tente en pleine nuit : le mystère du col Dyatlov #shorts",
     "buffer_asset_id": "6b30cfd4060acb19829c258e",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b3379377cf40506c88e29a1",
+      "instagram": "6b3379382e0f5d2fa06c2211",
+      "youtube": "6b337939f01cea63a0eb79d0"
+    },
     "musique": "mystere",
     "video": "histoires-oubliees/videos/2026-12-31_col_dyatlov.mp4",
     "sources": [
       "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
       "https://history.howstuffworks.com/historical-events/dyatlov-pass.htm"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
-    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
+    "youtube_heure": "19:30"
   },
   {
     "date": "2027-01-01",
