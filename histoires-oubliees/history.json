@@ -544,11 +544,12 @@
       "https://en.wikipedia.org/wiki/Olivier_IV_de_Clisson",
       "https://www.slate.fr/story/208775/bonnes-feuilles-michele-flasaquier-illustres-inconnues-portraits-femmes-action-jeanne-de-clisson-premiere-pirate"
     ],
-    "status": "scheduled",
+    "status": "error",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
     "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
-    "youtube_heure": "19:30"
+    "youtube_heure": "19:30",
+    "erreur_youtube": "Buffer YouTube 30/12 19:30 : « This post would go over this channel's daily posting limit, so it wasn't published. » TikTok (18:34) et Instagram (18:47) envoyés. Non renvoyé automatiquement ; Florimond prévenu le 31/12."
   },
   {
     "date": "2026-12-31",
@@ -615,7 +616,10 @@
     "description": "Une Tamise transformée en égout géant, une odeur jusque dans le Parlement… Histoire vraie : la « Grande Puanteur » de Londres, en 1858. Et toi, tu aurais tenu combien de temps dans cette odeur ?\n\n#histoirevraie #histoire #londres #tamise #grandepuanteur",
     "titre_youtube": "Pourquoi c'était l'enfer de vivre à Londres en 1858 : la Grande Puanteur #shorts",
     "buffer_asset_id": "6b30d075a681f851eb6331ab",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b361c34897ea29066f97473",
+      "instagram": "6b361c34bb0f54f22dc61469"
+    },
     "musique": "leger",
     "video": "histoires-oubliees/videos/2027-01-02_grande_puanteur.mp4",
     "sources": [
@@ -623,10 +627,12 @@
       "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858",
       "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Londons-Great-Stink/"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
-    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
+    "youtube_heure": "19:30",
+    "erreur_youtube": "31/12 : create_post YouTube refusé deux fois par Buffer : « Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan. » TikTok et Instagram programmés le 02/01 à 18:30. YouTube non programmé ; Florimond prévenu le 31/12."
   },
   {
     "date": "2027-01-03",
