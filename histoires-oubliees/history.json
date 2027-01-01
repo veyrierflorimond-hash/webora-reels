@@ -572,11 +572,12 @@
       "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
       "https://history.howstuffworks.com/historical-events/dyatlov-pass.htm"
     ],
-    "status": "scheduled",
+    "status": "error",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
     "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
-    "youtube_heure": "19:30"
+    "youtube_heure": "19:30",
+    "erreur_youtube": "Buffer YouTube 31/12 19:30 : « This post would go over this channel's daily posting limit, so it wasn't published. » TikTok (18:35) et Instagram (18:39) envoyés. Non renvoyé automatiquement ; Florimond prévenu le 01/01."
   },
   {
     "date": "2027-01-01",
@@ -644,7 +645,10 @@
     "description": "Pendant des décennies, elle a affirmé être Anastasia, la fille du dernier tsar. Histoire vraie : Anna Anderson, et l'ADN qui a révélé la vérité. Et toi, tu l'aurais crue ?\n\n#histoirevraie #histoire #anastasia #romanov #mystere",
     "titre_youtube": "Elle prétendait être Anastasia, la fille du dernier tsar : l'ADN a parlé #shorts",
     "buffer_asset_id": "6b30d0769da3e05b69439495",
-    "buffer_posts": {},
+    "buffer_posts": {
+      "tiktok": "6b376db585d68a419c1c487d",
+      "instagram": "6b376db5392b2fb2d39a4478"
+    },
     "musique": "mystere",
     "video": "histoires-oubliees/videos/2027-01-03_anastasia.mp4",
     "sources": [
@@ -652,9 +656,11 @@
       "https://www.history.com/this-day-in-history/February-6/anastasia-arrives-in-the-united-states",
       "https://www.psu.edu/news/research/story/anastasia-story"
     ],
-    "status": "prete",
+    "status": "scheduled",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
-    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe)."
+    "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
+    "youtube_heure": "19:30",
+    "erreur_youtube": "01/01 : create_post YouTube refusé deux fois par Buffer : « Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan. » TikTok et Instagram programmés le 03/01 à 18:30. YouTube non programmé ; Florimond prévenu le 01/01."
   }
 ]
