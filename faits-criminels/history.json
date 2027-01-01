@@ -244,7 +244,8 @@
     },
     "status": "scheduled",
     "prete_a_publier": true,
-    "couvertures_envoyees": true
+    "couvertures_envoyees": true,
+    "couverture_du_jour": true
   },
   {
     "date": "2027-01-03",
