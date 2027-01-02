@@ -600,12 +600,13 @@
       "https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html",
       "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00280.html"
     ],
-    "status": "scheduled",
+    "status": "sent",
     "prete_a_publier": true,
     "controles": "faits vérifiés (2-3 sources), durée ≥ 61 s, planche regardée, mots horodatés = texte, lien raw 200, asset Buffer prêt, 5 hashtags, titre YouTube ≤ 100 car. #shorts : OK",
     "note": "Horodatage des mots tiré de l'alignement renvoyé par la génération de voix ElevenLabs (mêmes champs text/start/end que Scribe).",
     "youtube_heure": "19:30",
-    "erreur_youtube": "30/12 : create_post YouTube refusé deux fois par Buffer : « Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan. » TikTok et Instagram programmés le 01/01 à 18:30. YouTube non programmé ; Florimond prévenu le 30/12."
+    "erreur_youtube": "30/12 : create_post YouTube refusé deux fois par Buffer : « Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan. » TikTok et Instagram programmés le 01/01 à 18:30. YouTube non programmé ; Florimond prévenu le 30/12.",
+    "bilan": "02/01 : TikTok (envoyé 01/01 19:26) et Instagram (envoyé 01/01 18:38) publiés. YouTube jamais programmé (publication auto YouTube indisponible en gratuit sur Buffer)."
   },
   {
     "date": "2027-01-02",
