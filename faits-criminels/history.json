@@ -276,5 +276,23 @@
     "status": "scheduled",
     "prete_a_publier": true,
     "couvertures_envoyees": true
+  },
+  {
+    "date": "2027-01-04",
+    "slug": "seznec",
+    "sujet": "L'affaire Seznec (Morlaix, 1923-1924)",
+    "region": "Bretagne",
+    "duree_s": 74.2,
+    "description": "1923, en Bretagne : un marchand de bois disparaît sur la route de Paris. Son corps n'a jamais été retrouvé, et Guillaume Seznec a toujours clamé son innocence. Et toi, tu viens d'où ? 👇 #faitdivers #affairecriminelle #truecrime #bretagne #morlaix",
+    "titre_youtube": "L'affaire Seznec : un fait criminel dans ta région #shorts",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seznec_affair",
+      "https://www.herodote.net/L_affaire_Seznec_-synthese-2627.php",
+      "https://www.leclubdesjuristes.com/archives-cdj/un-siecle-apres-laffaire-seznec-que-peut-encore-faire-la-justice-2145/"
+    ],
+    "buffer_asset_id": null,
+    "buffer_posts": {},
+    "status": "prete",
+    "prete_a_publier": true
   }
 ]

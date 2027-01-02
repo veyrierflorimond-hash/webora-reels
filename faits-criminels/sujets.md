@@ -21,7 +21,7 @@ une accusation, jamais comme un crime prouvé. Alterner les régions : jamais la
 | 11 | Île-de-France | Le docteur Petiot (Paris, 1944-1946) | Paris 48.86, 2.35 | faite (01/01/2027) |
 | 12 | Auvergne-Rhône-Alpes | Joseph Vacher, « l'éventreur du Sud-Est » (1894-1897) — raconter l'enquête, aucun détail sur les victimes | Bourg-en-Bresse 46.21, 5.23 | à faire |
 | 13 | Occitanie | L'affaire Fualdès (Rodez, 1817) | Rodez 44.35, 2.57 | faite (30/12/2026) |
-| 14 | Bretagne | L'affaire Seznec (1923) — une condamnation contestée | Morlaix 48.58, -3.83 | à faire |
+| 14 | Bretagne | L'affaire Seznec (1923) — une condamnation contestée | Morlaix 48.58, -3.83 | faite (04/01/2027) |
 | 15 | Île-de-France | Eugen Weidmann (1937), dernier guillotiné en public | La Celle-Saint-Cloud 48.85, 2.14 | à faire |
 | 16 | Nouvelle-Aquitaine | Marie Besnard, « la bonne dame de Loudun » (accusée, acquittée en 1961) | Loudun 47.01, 0.08 | à faire |
 | 17 | Auvergne-Rhône-Alpes | La malle à Gouffé (Millery, 1889) et la naissance de la police scientifique | Millery 45.63, 4.78 | faite (03/01/2027) |
