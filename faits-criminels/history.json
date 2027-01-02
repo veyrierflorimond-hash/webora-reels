@@ -290,9 +290,14 @@
       "https://www.herodote.net/L_affaire_Seznec_-synthese-2627.php",
       "https://www.leclubdesjuristes.com/archives-cdj/un-siecle-apres-laffaire-seznec-que-peut-encore-faire-la-justice-2145/"
     ],
-    "buffer_asset_id": null,
-    "buffer_posts": {},
-    "status": "prete",
-    "prete_a_publier": true
+    "buffer_asset_id": "6b38d20928e81da6694db2ee",
+    "buffer_posts": {
+      "instagram": "6b38d21885d68a419cb8cad9",
+      "tiktok": "6b38d218392b2fb2d33705a4"
+    },
+    "status": "scheduled",
+    "prete_a_publier": true,
+    "couvertures_envoyees": true,
+    "erreur": "YouTube (02/01) : create_post refusé deux fois par Buffer : « Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan. » Instagram et TikTok programmés."
   }
 ]
